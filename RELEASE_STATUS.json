@@ -1,5 +1,6 @@
 {
-  "release": "direct-reference-20261201",
+  "release": "direct-reference-20261201-r2",
+  "supersedes": "direct-reference-20261201 (same results; adds the matched annular M51 comparison, its figure and the corresponding manuscript text)",
   "supersedes_candidates": ["direct-reference-20261125-candidate", "direct-reference-20261126-candidate"],
   "historical_tag": "paper-e9e9d9e-20261109",
   "level_1_tables_and_figures": "verified in PBS; see verification/verify_report.json",

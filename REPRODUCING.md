@@ -12,7 +12,9 @@ python reproduce.py --plots --output /fresh/output
 
 The first command checks every file against `FILE_SHA256.json`. The second
 rebuilds `numbers.tex`, `global_table.tex`, `disk_table.tex` and the four
-figures and requires them to be byte-identical to those in `paper/`.
+figures and requires them to be byte-identical to those in `paper/`. The fifth
+figure is rebuilt by
+`python scripts/plot_annuli.py --results results/radial/annular_comparison.json --output /fresh/output`.
 
 ## Level 2: statistics from cached direct solutions
 
@@ -30,7 +32,10 @@ This checks the archive hash, unpacks it, and runs
 - `scripts/submission_diagnostics.py`: failure rate versus density, projected
   elemental isotope ratios in the 2-6 kpc aperture, and the replay of the
   matched-aperture observational numbers, compared with
-  `results/diagnostics/submission_diagnostics.json`.
+  `results/diagnostics/submission_diagnostics.json`;
+- `scripts/radial_annuli.py`: annular means of the aligned M51 spectra and of
+  the model from pixel-count-weighted differences of the nested apertures,
+  compared with `results/radial/annular_comparison.json`.
 
 Without `--bundle`, `verify_release.py` runs level 1 and a syntax check of all
 released Python sources only.

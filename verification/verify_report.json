@@ -1,15 +1,20 @@
 {
   "bundle_payload_files_verified": 15,
-  "inventory": "Verified 188 candidate files.",
-  "inventory_sha256": "892a2df3cc4920bb301a3e7ae1310f05bc69d7c44468950042281f43d6b2208e",
+  "inventory": "Verified 194 candidate files.",
+  "inventory_sha256": "e15cc0923e0ad8d3ef1e3ec99cb67a423d995a0906fc5ea26660c8ecd4bc7fea",
   "level_1": {
     "PNGs_byte_identical": 4,
     "current_velocity_aligned_observations": true,
-    "files_verified": 188,
+    "files_verified": 194,
     "independent_chemistry_recomputed": false,
     "passed": true,
     "physical_accuracy_claim": false,
     "tables_byte_identical": 3
+  },
+  "level_1_annular_figure_PNG_byte_identical": true,
+  "level_2_annular_comparison": {
+    "passed": true,
+    "values_compared": 656
   },
   "level_2_independent_replay": {
     "chemistry_calls": 0,
@@ -27,6 +32,6 @@
   },
   "levels_3_and_4": "not executed: source provided, portable rerun not verified",
   "physical_accuracy_claim": false,
-  "python_sources_parsed": 99,
-  "release": "direct-reference-20261201"
+  "python_sources_parsed": 101,
+  "release": "direct-reference-20261201-r2"
 }

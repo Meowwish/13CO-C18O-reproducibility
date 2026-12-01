@@ -53,6 +53,10 @@ def main():
                   inventory_sha256=sha(ROOT / 'FILE_SHA256.json'))
     report['inventory'] = run('reproduce.py', '--verify-only')
     report['level_1'] = json.loads(run('reproduce.py', '--plots', '--output', args.output / 'level1'))
+    run('scripts/plot_annuli.py', '--results', ROOT / 'results/radial/annular_comparison.json',
+        '--output', args.output / 'level1')
+    assert sha(args.output / 'level1/annuli.png') == sha(ROOT / 'paper/figs/annuli.png'), 'annuli.png'
+    report['level_1_annular_figure_PNG_byte_identical'] = True
     sources = sorted(p for p in ROOT.rglob('*.py') if '.git' not in p.parts)
     for path in sources:
         ast.parse(path.read_text(), filename=str(path))
@@ -87,6 +91,14 @@ def main():
         compared = sum(close(new[k], old[k], k) for k in
                        ('inputs_sha256', 'A_failure_by_density', 'B_isotope_inputs', 'C_observational_replay'))
         report['level_2_submission_diagnostics'] = dict(passed=True, values_compared=compared)
+    if args.bundle:
+        run('scripts/radial_annuli.py', '--workflow', workflow, '--results', ROOT / 'results',
+            '--output', args.output / 'annular_comparison.json')
+        new = json.loads((args.output / 'annular_comparison.json').read_text())
+        old = json.loads((ROOT / 'results/radial/annular_comparison.json').read_text())
+        compared = sum(close(new[k], old[k], k) for k in
+                       ('pixel_counts_nested', 'observed', 'observed_contrast_4_6_minus_0p5_2', 'model'))
+        report['level_2_annular_comparison'] = dict(passed=True, values_compared=compared)
     report['levels_3_and_4'] = 'not executed: source provided, portable rerun not verified'
     report['physical_accuracy_claim'] = False
     (args.output / 'verify_report.json').write_text(json.dumps(report, indent=2, sort_keys=True) + '\n')

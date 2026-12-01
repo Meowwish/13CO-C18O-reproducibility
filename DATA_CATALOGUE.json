@@ -1,5 +1,5 @@
 {
-  "release": "direct-reference-20261201",
+  "release": "direct-reference-20261201-r2",
   "contact": "chuhan.zhang@anu.edu.au",
   "bundles": [
     {
@@ -10,7 +10,8 @@
       "payload_files": 15,
       "payload_manifest": "PAYLOAD_MANIFEST.json beside the archive",
       "content": "Cached direct solutions and qualification masks for both 2,048-draw probability samples (all five states; dispersion probes), solver inputs, inclusion probabilities and strata, projection and SFR kernels, matched-aperture kernels, aligned observational spectra, fixed SFR predictors.",
-      "supports": "Level 2"
+      "supports": "Level 2",
+      "note": "Archive unchanged from release direct-reference-20261201; same path and hash."
     }
   ],
   "not_distributed": "Upstream RoSE simulation code and raw snapshots. PAWS/CLAWS cubes are public at the IRAM archives.",

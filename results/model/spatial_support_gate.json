@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "policy": "Saved model kernels and CLAWS spectra may be reused only if every original aperture pixel also has >=.999PAWS beam support. Otherwise stop before comparing changed footprints.",
+  "rows": [
+    {
+      "PAWS_common_support_pixels": 3752,
+      "original_pixels": 3752,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "PAWS_common_support_pixels": 3673,
+      "original_pixels": 3673,
+      "region_kpc": [
+        1.0,
+        6.0
+      ]
+    },
+    {
+      "PAWS_common_support_pixels": 3357,
+      "original_pixels": 3357,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "PAWS_common_support_pixels": 2828,
+      "original_pixels": 2828,
+      "region_kpc": [
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "PAWS_common_support_pixels": 2096,
+      "original_pixels": 2096,
+      "region_kpc": [
+        4.0,
+        6.0
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Reproduction materials: stellar enrichment and 13CO/C18O emission
 
-Release `direct-reference-20261201`. It accompanies the manuscript *Stellar
+Release `direct-reference-20261201-r2`. It accompanies the manuscript *Stellar
 enrichment changes global 13CO/C18O emission, but spatial trends require a
 chemical and radiative interpretation* (Zhang & Krumholz); the matching source
 and PDF are in `paper/`. The manuscript repository is
@@ -14,8 +14,8 @@ RoSE output 575. No surrogate model enters any result.
 
 | Level | Content | Needs | Status |
 |---|---|---|---|
-| 1 | Rebuild the three TeX tables and four figures from the result tables in `results/` | this repository | verified, byte-identical |
-| 2 | Recompute the statistical estimates (profiles, paired responses, radial and SFR slopes, matched-disc intensities, submission diagnostics) from cached direct solutions, inclusion probabilities and projection kernels | the data bundle in `DATA_CATALOGUE.json` | verified |
+| 1 | Rebuild the three TeX tables and five figures from the result tables in `results/` | this repository | verified, byte-identical |
+| 2 | Recompute the statistical estimates (profiles, paired responses, radial and SFR slopes, matched-disc intensities, matched annular M51 comparison, submission diagnostics) from cached direct solutions, inclusion probabilities and projection kernels | the data bundle in `DATA_CATALOGUE.json` | verified |
 | 3 | Repeat the chemical and radiative solutions | bundle inputs, DESPOTIC build, sources in `workflow/` | source provided; portable rerun **not verified** |
 | 4 | Repeat the PAWS/CLAWS reduction from the public cubes | public cubes, sources in `workflow/` | source provided; portable rerun **not verified** |
 
@@ -35,9 +35,10 @@ calibrate the nominal sampling intervals.
   (matched-disc comparison), `audit/`, `sensitivity/` (dispersion probes,
   common-operator slope contrasts, second-stage coverage experiment),
   `diagnostics/` (failure rate versus density, projected isotope ratios,
-  observational replay).
-- `reproduce.py` level 1; `independent_replay.py` and
-  `scripts/submission_diagnostics.py` level 2; `verify_release.py` runs both.
+  observational replay), `radial/` (matched-beam annular comparison with M51).
+- `reproduce.py` and `scripts/plot_annuli.py` level 1; `independent_replay.py`,
+  `scripts/submission_diagnostics.py` and `scripts/radial_annuli.py` level 2;
+  `verify_release.py` runs all of them.
 - `workflow/chemTable_v4_full_direct/` the modified DESPOTIC runtime, extended
   GOW network, Visser shielding tables, LAMDA files and cloud template.
 - `workflow/sigmaNT_fullparent_20261124/` and the other `workflow/` directories:
@@ -53,7 +54,10 @@ quoting the release and bundle identifiers. Upstream RoSE simulation code and
 raw snapshots are not distributed. PAWS and CLAWS cubes are available from the
 IRAM archives.
 
-## Earlier release
+## Earlier releases
+
+The tag `direct-reference-20261201` holds the same results without the matched
+annular comparison and matches the manuscript commit before that addition.
 
 The tag `paper-e9e9d9e-20261109` holds the materials of a superseded analysis
 without subgrid clumping. It does not reproduce the present manuscript.
