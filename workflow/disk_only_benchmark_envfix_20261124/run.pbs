@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -P jh2
+#PBS -q normalsr
+#PBS -N iso_disk_bench
+#PBS -l ncpus=16
+#PBS -l mem=32GB
+#PBS -l walltime=01:00:00
+#PBS -l jobfs=2GB
+#PBS -l storage=scratch/jh2+gdata/jh2
+#PBS -j oe
+#PBS -o /scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/logs/
+set -euo pipefail
+cd "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124"
+module load python3/3.11.0
+export PYTHONPATH="/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124:/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/chemTable_temporal_550_575/final_test_600:/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/highres_snapshot563_lookup_v11/scripts:/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/chemTable_v4_full_direct/scripts:/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/chemTable_v4_full_direct/despotic_runtime:/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes:${PYTHONPATH:-}"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1 HDF5_USE_FILE_LOCKING=FALSE MPLBACKEND=Agg
+python3 -u disk_compare.py

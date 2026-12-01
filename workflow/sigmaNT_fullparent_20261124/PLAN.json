@@ -1,0 +1,16 @@
+{
+  "client_date": "2026-11-24",
+  "computation": "Reuse all existing sigma2 states and every exact Full/Uniform-off sigma1/4 call,including failures.32768 target calls:10240 reused and22528 fresh for11264 new physical states. Also20 exact reused native control calls with real parameter-routing contract.",
+  "initial_gate": "Repair only calibration plotting with unique module name,verify old outputs and replay112 summaries;then prepare inputs on PBS. Original failed job and data remain intact.",
+  "no_completion_wait": true,
+  "no_physical_baseline_promotion": true,
+  "no_surrogate_training": true,
+  "paper_changed": false,
+  "question": "Do the Full and Uniform/off radial and SFR parameter sensitivities survive when second-stage subsampling is removed?",
+  "reason": "Completed2000-replicate fixed-parent calibration gives Full512-draw SFR conditional95percent coverage~.78-.80;larger1536 draw coverage remains inadequate. Native outer slope coverage~.81 at768. Completing parent removes this stage of uncertainty;it does not validate first-stage normal intervals or physical adequacy.",
+  "schedule": "jh2/normalsr:prepare8CPU32GB30min ->controls8CPU32GB30min ->four parallel104CPU192GB12h parts ->review8CPU32GB1h.12h is requested job limit to avoid prior8h tail loss,not predicted runtime.",
+  "scope": "Two branches bracket the main necessity-of-isotope-pattern/exchange test. This extension does not establish all-four-control SFR robustness or re-estimate source/exchange amplitudes at enlarged sigma1/4 samples. Existing larger sigma2 reference remains unchanged.",
+  "selection": "All2048 existing draws from each of two separate original probability samples. No new draw,success selection,weighted adaptive selection,or pooling. Native shielding and clumping ON;Full and Uniform/off only at sigma1/2/4.",
+  "solver": "Unchanged AUTO None,smallabd1e-15,rtol1e-8,atol1e-15,current-state/clumping/cache refresh,complete9-temperature root scan,final12-decade continuation and dual Radau/BDF qualification.3600s per call unchanged;no retry of existing failures.",
+  "uncertainty": "Use full parent pi=M_h/N_h and original finite-population cross-bin/branch covariance. SFR common mask is two branches/all3sigmas;label difference from previous four-branch common mask. Normal intervals are provisional simulation-population summaries,not validated95percent coverage. Unknown light and physical/covariate errors remain outside intervals."
+}

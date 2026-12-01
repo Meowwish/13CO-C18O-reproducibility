@@ -1,0 +1,10 @@
+{
+  "chemistry_calls": 0,
+  "independent_scalar_estimates": 2075,
+  "inputs": "Archived direct labels,original inverse probabilities,strata,kernels and fixed SFR predictors.",
+  "maximum_absolute_difference": 1.4682699500667695e-14,
+  "old_statistical_code_imported": false,
+  "passed": true,
+  "scope": "Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.",
+  "surrogate_predictions": 0
+}

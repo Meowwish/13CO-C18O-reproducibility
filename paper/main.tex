@@ -1,0 +1,260 @@
+\documentclass[fleqn,usenatbib]{mnras}
+\usepackage{newtxtext,newtxmath}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,amsmath}
+\DeclareRobustCommand{\VAN}[3]{#2}
+\let\VANthebibliography\thebibliography
+\def\thebibliography{\DeclareRobustCommand{\VAN}[3]{##3}\VANthebibliography}
+\newcommand{\gizmo}{\textsc{gizmo}}
+\newcommand{\slug}{\textsc{slug}}
+\input{numbers}
+\title[Enrichment and CO isotope emission]{Stellar enrichment changes global $^{13}$CO/C$^{18}$O emission, but spatial trends require a chemical and radiative interpretation}
+\author[Chuhan Zhang et al.]{Chuhan Zhang$^{1}$\thanks{E-mail: chuhan.zhang@anu.edu.au}, Mark R. Krumholz$^{1}$\\
+$^{1}$Research School of Astronomy and Astrophysics, Australian National University, Canberra, ACT 2611, Australia}
+\date{Accepted XXX. Received YYY; in original form ZZZ}
+\pubyear{\the\year{}}
+\begin{document}
+\label{firstpage}
+\pagerange{\pageref{firstpage}--\pageref{lastpage}}
+\maketitle
+\raggedbottom
+\begin{abstract}
+Molecular isotope line ratios can retain stellar enrichment information while also responding to chemistry and excitation. We quantify these effects in an eight-fold mass-refined Milky Way-like RoSE disc by changing enrichment-source composition, spatial isotope ratios and carbon exchange at fixed gas structure. Direct chemical and radiative solutions with subgrid clumping give a full-field $^{13}$CO/C$^{18}$O intensity ratio of \RFull\ (nominal sampling interval 8.43--10.33). Removing the adopted old-population contribution lowers it to \RRemoved; enabling carbon exchange raises it by \ExchangePercent\ per cent. Spatial information is transformed more strongly: isotope availability, molecular number ratios and emitted intensity ratios have different radial profiles. Carbon exchange steepens the negative SFR association after radius control in exploratory paired comparisons; spatial isotope effects on this slope are not established. Velocity-aligned PAWS/CLAWS spectra give a 2--6~kpc ratio of \DiskObsThirteenEighteen\ in M51, compared with \DiskModelThirteenEighteen\ for the model. Its known-emission component is \DeficitTwelve--\DeficitThirteen\ times fainter in $^{12}$CO and $^{13}$CO, while the fiducial molecular mass-to-CO ratio is \DiskModelAlpha~M$_\odot$~pc$^{-2}$~(K~km~s$^{-1}$)$^{-1}$. The gas contents are unmatched, and baseline uncertainties remain. The global responses are therefore conditional theoretical results, rather than an observational calibration.
+\end{abstract}
+\begin{keywords}
+ISM: molecules -- astrochemistry -- galaxies: ISM -- methods: numerical
+\end{keywords}
+
+\section{Introduction}
+The $^{13}$CO/C$^{18}$O integrated-intensity ratio connects molecular gas to isotope production by stars. Massive stars return $^{18}$O rapidly, while intermediate-mass stars supply much of the $^{13}$C after a delay \citep{Henkel1993,Meier2004,Sukhbold2016,Karakas2016}. This motivates interpretations in terms of enrichment history and, for starbursts, the stellar initial mass function \citep{Zhang2018}. The observable, however, is a ratio of emitted intensities. Chemical partitioning, selective photodissociation, excitation and radiative trapping can alter the connection to the underlying isotope mixture.
+
+Nearby-galaxy surveys find environmental and radial variations in CO isotopologue ratios \citep{jimenez2017,denbrok2022,SWAN3}. Several explanations can coexist: changing source contributions, preferential destruction of the less shielded isotopologue, low-temperature carbon exchange, and variations in the gas that dominates the emission \citep{vanDishoeck1988,visser2009,Watson1976,Szhucs2014,cormier2018}. A spatial correlation alone cannot isolate these processes.
+
+We use the Ripples of Stellar Enrichment simulation \citep[RoSE;][]{RoSE} to pose two distinct questions. Does enrichment-source composition change the global line ratio at fixed dynamics? Do spatial isotope variations or carbon exchange account for its radial and star-formation associations? We alter these ingredients within one evolved gas distribution and follow the response through elemental budgets, molecular abundances and line emission. We then compare the adopted model with a defined disk observable in M51. This separates what the controlled model establishes from what can be transferred to observations.
+
+\section{Model and measurements}
+\label{sec:methods}
+\subsection{Gas distribution and isotope inputs}
+RoSE uses the \gizmo\ meshless finite-mass method \citep{gizmo} and stochastically sampled \slug\ stellar populations \citep{slug1,slug2} to follow star-by-star enrichment. Its isolated galaxy includes live stellar and gas discs, a stellar bulge and a dark-matter halo; it has no bar \citep{RoSE}. Stars form above $n_{\rm H}=10^3$~cm$^{-3}$ with efficiency per freefall time 0.01. The original gas particle mass is 286.4~M$_\odot$. An additional eight-fold split at output 550 gives a nominal 35.8~M$_\odot$. We analyse output 575, approximately 25~Myr later. The refined branch has evolved separately; a comparison with another output or resolution is not a resolution-convergence test.
+
+Local isotope inputs are the number abundances of $^{12}$C, $^{13}$C, $^{16}$O and $^{18}$O per H nucleus. SNII, Wolf--Rayet winds and young-population AGB return have separate isotope fields. SNIa and old-population AGB contributions are reconstructed from their advected source tracers using the fixed conversions in Appendix~\ref{app:implementation}. These are the adopted RoSE yield assumptions, not coefficients fitted to the CO data. A common oxygen multiplier sets the mass-weighted $^{16}$O/$^{12}$C number abundance to 2. Both oxygen isotopes receive the Full-model factor, 2.06494, in every control. The calibration preserves their isotope ratio but changes the chemical inputs.
+
+\subsection{Chemistry, clumping and controlled states}
+We extend the DESPOTIC implementation \citep{despotic} of the reduced GOW network \citep{GOW} to include $^{13}$C- and $^{18}$O-bearing species. Each particle supplies density, face-on shielding column, velocity gradient and isotope abundances. The UV field is fixed to the Solar-neighbourhood value and the primary cosmic-ray ionisation rate to $10^{-16}$~s$^{-1}$. Chemistry, thermal balance and CO isotopologue excitation are solved together. Rotational-line escape probabilities use the large-velocity-gradient (LVG) geometry.
+
+Our reference includes DESPOTIC subgrid clumping, with nonthermal dispersion $\sigma_{\rm NT}=2$~km~s$^{-1}$. The rate enhancement is
+\begin{equation}
+ C_n=\left(1+\frac{3\sigma_{\rm NT}^2}{4c_s^2}\right)^{1/2},
+ \label{eq:clump}
+\end{equation}
+where $c_s$ is evaluated using the current thermal and compositional state. The coupled calculation updates the chemistry and composition-dependent derived quantities as that state changes. This represents unresolved density fluctuations; it does not resolve cloud substructure or supply a new high-column component. We retain 1 and 4~km~s$^{-1}$ as parameter probes and a matched no-clumping model for the observational comparison. Changing $\sigma_{\rm NT}$ also affects H$_2$ shielding and other model rates, so these probes are not pure changes to equation~(\ref{eq:clump}) or calibrated turbulence priors.
+
+Five states define the principal experiment. Full contains all adopted sources and carbon exchange; source-removed omits SNIa and old-AGB contributions. The remaining states use actual or uniform isotope ratios with exchange on or off. Uniformisation preserves each particle's total C and O number budgets, while replacing their isotope ratios by common values. Carbon exchange is the reversible pair $^{13}{\rm C}^++{}^{12}{\rm CO}\rightleftarrows{}^{12}{\rm C}^++{}^{13}{\rm CO}$, favouring $^{13}$CO at low temperature with energy difference 34.8~K \citep{Loison2020}. Both directions are disabled together. Isotope-selective photodissociation remains active.
+
+All controls retain density, column, velocity gradient, source-independent gas structure and the oxygen calibration. Temperature, chemistry and excitation may respond. Source removal therefore changes a composition within a feedback-shaped galaxy; it is not a new dynamical simulation of a younger population.
+
+\subsection{Direct samples and uncertainties}
+The results use direct particle solutions rather than a line-emission surrogate. A global probability sample and an independent outer-disc probability sample contain 2,048 draws each. Their original strata, inclusion probabilities and parent-row identities are preserved; the frames are not pooled. We require the same numerical acceptance conditions in all five states, retaining 1,904 global and 1,911 outer draws on the common domain. Minimal two-state domains are reported separately in the result tables.
+
+Acceptance requires chemical continuation and energy checks, a complete finite-grid thermal-root search and agreement of the Radau and BDF routes (Appendix~\ref{app:implementation}). Unqualified states have unknown emission. They are excluded from the common-component estimates, without renormalising by the successful fraction. Their small number or mass fraction does not bound their missing luminosity. The excluded fraction rises steeply with density. In the global (outer) sample, 3 (2) per cent of draws with $n_{\rm H}<10^2$~cm$^{-3}$ lack a qualified solution in at least one of the five states, compared with 17 (15) per cent at $10^3$--$10^4$~cm$^{-3}$ and 39 (46) per cent above $10^4$~cm$^{-3}$; gas above $10^3$~cm$^{-3}$ carries about 0.5 per cent of the design-weighted mass. The exclusions are therefore not missing at random and may involve strongly emitting gas, while their luminosity remains unbounded.
+
+Totals use the original inverse inclusion probabilities. Ratios, paired responses, radial contrasts and regression coefficients propagate the full stratified covariance, including finite-population corrections and cross-bin correlations. Reported 95 per cent intervals are nominal first-stage normal approximations. In separate second-stage experiments, subsamples of 512 draws (SFR slopes) and 768 draws (outer slope) were taken repeatedly from the fixed 2,048-draw parents; their nominal intervals covered the parent values in only about 0.78--0.81 of cases. Those experiments describe a different sampling stage and do not calibrate the present first-stage intervals, and correlated cross-frame discrepancies provide an additional warning against treating nominal intervals as complete uncertainty bounds. No universal standard-error rescaling is applied. The nominal intervals also exclude unknown emission, uncertain physical parameters and model discrepancy. We describe interval directions as nominal support, not as total-error confidence statements.
+
+A separately trained surrogate is being tested for full-particle maps; it does not supply the results reported here (Appendix~\ref{app:surrogate}).
+
+\subsection{Projection and statistics}
+Locally escaped luminosities are projected through the frozen particle kernels over a 30~kpc square field. All five states use the same zero-padded Gaussian convolution, without finite-field boundary renormalisation. The theoretical measurements use a 125~pc beam and 62.5~pc triangular sampling lattice. The projection adds local luminosities; it includes no intercloud absorption or velocity overlap. For luminosity per H nucleus $\ell_s$, the particle luminosity is $L_s=\ell_sX_{\rm H}m/m_{\rm H}$ with $X_{\rm H}=0.76$. Surface luminosity density gives
+\begin{equation}
+ W_s=\frac{c^3\Sigma_{L,s}}{8\pi k_{\rm B}\nu_s^3(1~{\rm pc})^2\,10^5}
+ \label{eq:brightness}
+\end{equation}
+in K~km~s$^{-1}$ when $\Sigma_{L,s}$ is in erg~s$^{-1}$~pc$^{-2}$. The transition frequencies are 115.271202, 110.201354 and 109.782173~GHz for CO, $^{13}$CO and C$^{18}$O, respectively.
+
+The primary regional statistic is the ratio of sums,
+\begin{equation}
+ R_{13/18}(A)=\frac{\sum_{j\in A}W_{13,j}}{\sum_{j\in A}W_{18,j}}.
+ \label{eq:ratio}
+\end{equation}
+It differs from a median of pixel ratios or a ratio of median intensities. We also measure the molecular number ratio $R_{\rm mol}=\mathcal{N}_{13\rm CO}/\mathcal{N}_{\rm C18O}$ and isotope-availability proxy
+\begin{equation}
+ R_{\rm avail}=\frac{\mathcal{N}_{13\rm C}}{\mathcal{N}_{12\rm C}}
+                 \frac{\mathcal{N}_{16\rm O}}{\mathcal{N}_{18\rm O}},
+ \label{eq:availability}
+\end{equation}
+using projected sums on the same domain. Equation~(\ref{eq:availability}) is not the literal $^{13}$C/$^{18}$O number ratio; total C/O also enters that ratio. None of these molecular or elemental diagnostics is inferred from the observed intensity ratio.
+
+Radial bins are 1~kpc wide. The global sample supplies the 1--8~kpc measurements and whole-field controls; the outer sample supplies 8--15~kpc profiles. Outer slopes fit the seven annular log ratios and propagate their joint sampling covariance. Full adjacent-bin contrasts are retained, so visible oscillations need not be interpreted as independently detected features.
+
+For recent star formation, stored formation masses of surviving stellar entries over 1 and 10~Myr are placed at their current positions and smoothed to the same beam. We fit log ratios of sums in the fixed annulus/SFR bins over 1--8~kpc. Equal-weight bin regressions include annular intercepts; the additional column covariate is the bin mean of $\log N_{\rm H}$ after 125~pc smoothing. These are bin-level conditional associations, not regressions of individual pixels or causal effects. Predictor maps and bin definitions are held fixed, and their uncertainties are not included in the direct-sample intervals.
+
+\section{Controlled results}
+\subsection{Source composition and carbon exchange change the global ratio}
+Table~\ref{tab:global} follows the adopted isotope mixture into molecules and emission. The Full whole-field ratio is \RFull\ (nominal interval 8.43--10.33). The independent outer-disc sampling design gives 7.04 when used to estimate the same whole-field known component. These distinct estimates are not pooled or treated as uncertainty bounds; their difference highlights sampling sensitivity and possible interval undercoverage. Removing old-population contributions lowers it to \RRemoved, a change of \SourcePercent\ per cent, with nominal sampling interval $[\SourceLo,\SourceHi]$ per cent. The isotope mixture affects the global emission even though chemistry and radiation modify its amplitude. The response remains conditional on the fixed source-yield reconstruction and common solved component.
+
+\begin{table*}
+\centering
+\caption{Whole-field direct-reference ratios on the same five-state global domain. The field is a 30~kpc square, not the 2--6~kpc observational aperture. Elemental, molecular and emitted sums use the same projection. The first column of ratios is a literal elemental number ratio; $R_{\rm avail}$ is defined separately in equation~(\ref{eq:availability}). Machine-readable tables provide sampling covariance and intervals.}
+\label{tab:global}
+\input{global_table}
+\end{table*}
+
+Carbon exchange raises the actual-isotope intensity ratio by \ExchangePercent\ per cent, nominally $[\ExchangeLo,\ExchangeHi]$ per cent. With uniform isotope ratios, the exchange response is \UniformExchangePercent\ per cent. Exchange therefore changes the global ratio without requiring spatial isotope variations. These are coupled chemical and thermal responses, not an isolated correction applied to a fixed molecular abundance or temperature. In an earlier nested probability subsample (512 global and 768 outer draws, all five states), the source-removal and exchange responses kept their signs at $\sigma_{\rm NT}=1$, 2 and 4~km~s$^{-1}$. Their amplitudes at 1 and 4~km~s$^{-1}$ have not been re-estimated on the full samples, so the quoted percentages apply to the fiducial dispersion.
+
+The actual-to-uniform response with exchange enabled is only nominally \PatternPercent\ per cent, with an interval spanning zero. With exchange disabled, the actual-to-uniform response is 14.0 per cent, nominally [3.8,25.3] per cent. Thus the source-removal and spatial-uniformisation experiments answer different questions. A response to the source mixture does not establish that spatial isotope differences dominate the observed radial profile.
+
+\subsection{Radial information changes between isotope budgets and emission}
+\label{sec:radial}
+Figure~\ref{fig:radial} shows the five directly estimated intensity-ratio profiles. The Full outer-disc slope is $\OuterFull$~dex~kpc$^{-1}$, with nominal interval $[\OuterFullLo,\OuterFullHi]$. Source-removed and actual-isotope/exchange-off profiles also have nominally positive outer slopes. For the uniform-isotope/exchange-off state the point slope is positive, $\OuterUniform$~dex~kpc$^{-1}$, but its interval $[\OuterUniformLo,\OuterUniformHi]$ spans zero. This sample does not establish a universal outer rise across all controls. Nor does the interval establish a flat profile. The uniform/exchange-on point slope is 0.047 dex kpc$^{-1}$ (nominally $[-0.005,0.098]$). The paired uniform/off-minus-Full slope difference at the fiducial dispersion is $-0.0189$ dex kpc$^{-1}$, with interval $[-0.0487,0.0110]$. Different individual significance classifications therefore do not establish a difference between the slopes.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figs/radial.pdf}
+\caption{Direct-reference intensity ratios at 125~pc resolution. Curves share all five accepted-state conditions and one boundary operator within each probability frame. The inner and outer panels use independent global and outer samples, respectively; their estimates are not pooled. Shading shows pointwise nominal sampling intervals, excluding unknown light and physical-model errors. Cross-bin covariance is included in the reported slope and contrast estimates.}
+\label{fig:radial}
+\end{figure*}
+
+Figure~\ref{fig:chain} makes the transformation explicit. Uniform isotope ratios fix $R_{\rm avail}$, yet $R_{\rm mol}$ and $R_{13/18}$ vary. Spatially uniform isotope availability does not make the chemical or radiative state uniform: total abundances, density, column, temperature and excitation still vary. In the Full model the three radial profiles differ; neither a molecular number ratio nor an intensity ratio is a direct copy of the elemental proxy.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figs/chain.pdf}
+\caption{From isotope availability to molecules and emission, comparing Full (top) and uniform-isotope/exchange-off (bottom). All three layers use the same common-state domain and projected sums. The availability proxy is distinct from literal $^{13}$C/$^{18}$O. Shading shows nominal sampling intervals. A departure between layers identifies a chemical or emission-weighting transformation; it does not uniquely identify selective photodissociation, optical depth or excitation as the dominant process.}
+\label{fig:chain}
+\end{figure*}
+
+Even in the uniform/exchange-off state the whole-field molecular ratio, \UniformMol, exceeds its availability proxy, \UniformAvail, while the intensity ratio is \UniformLine. Chemistry and emission therefore modify different stages of the signal. Selective shielding remains a candidate contributor, but this comparison alone does not isolate it from the adopted thermal and radiative model or quantify its importance in observed galaxies.
+
+\subsection{SFR associations depend on what is controlled}
+The Full ratio decreases with recent-SFR surface density after allowing separate annular intercepts (Figure~\ref{fig:sfr}). Slopes are $\SFRFullOne$ and $\SFRFullTen$ dex per dex for 1 and 10~Myr, respectively, with nominally negative intervals. Some controls retain this direction, but the uniform-isotope/exchange-off intervals include zero at both ages. A negative association in every control is not established by the present common sample. Paired exchange-on-minus-off SFR-slope differences are $-0.0216$ and $-0.0248$ dex per dex for actual isotopes at 1 and 10 Myr, and $-0.0230$ and $-0.0168$ for uniform isotopes. All four nominal intervals exclude zero, but the last only marginally ($[-0.0333,-0.0002]$); these are exploratory comparisons within a family of 20 tests without multiplicity correction. The corresponding exchange differences all include zero after gas-column control. Spatial-isotope slope differences are not established.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figs/sfr.pdf}
+\caption{SFR coefficients of the annulus/SFR-bin ratio of sums. Left: annular intercepts remove between-annulus mixing. Right: the same fit also includes mean $\log N_{\rm H}$ at 125~pc resolution. Points and nominal sampling intervals use the five-state common domain and cross-bin covariance. Neither conditioning nor a change in whether an interval covers zero establishes a causal mechanism.}
+\label{fig:sfr}
+\end{figure*}
+
+Adding the gas-column covariate yields intervals that include zero for all five states and both ages. This limits evidence for an association independent of both radius and column. It does not prove that gas column causes the original relation: coefficient changes require paired tests, and the gas and SFR covariates may be physically coupled. The results also depend on the fixed UV/ionisation prescription and on the surviving-star/current-position SFR estimator.
+
+\section{A matched disk comparison with observations}
+\label{sec:observations}
+We compare the Full model with public PAWS $^{12}$CO(1--0) and CLAWS $^{13}$CO/C$^{18}$O(1--0) cubes of M51 \citep{PAWS2013,denbrok2022}. Each native cube is independently smoothed to a circular 33~arcsec beam and sampled on the C$^{18}$O sky grid. We adopt distance 8.58~Mpc, inclination $22^\circ$, position angle $173^\circ$, and centre $(202.4695833^\circ,47.1952778^\circ)$. The beam corresponds to about 1.37~kpc. Common coverage and positive off-line noise define the spatial mask; no rare-line detection or flux-sign cut is imposed.
+
+The primary comparison is 2--6~kpc, with 0.5--6, 1--6, 3--6 and 4--6~kpc retained to test the inner boundary. This focuses on disk application without selecting a cutoff for agreement. It also leaves the theoretical whole-field intervention in Section~3 unchanged. The simulation is not a realisation of M51; its gas distribution, history and central structure are unmatched.
+
+We use the matched-beam $^{12}$CO cube to estimate a velocity centroid at each position, then shift all three spectra by that same velocity before averaging. No rare-line detection enters the velocity selection. Flux-conserving channel overlap places the spectra on a 4~km~s$^{-1}$ relative grid. The reference integrates $-50$ to $+50$~km~s$^{-1}$ after an affine baseline fitted at relative speeds 100--160~km~s$^{-1}$. Noise intervals use joint moving-block resampling of the aperture-mean off-line residuals and Fieller ratios. They condition on the velocity field and baseline model; they exclude calibration, baseline nonstationarity, centroid errors and missed wings. Appendix~\ref{app:observation} compares windows, baselines and the previous unshifted estimator.
+
+The model uses the same beam, footprint and aperture mean, with two fixed projected orientations. Its four Full variants share 1,875 accepted draws from the global frame; this domain differs from the five-state experiment. Model luminosities are not rescaled to match observations. Table~\ref{tab:disk} gives the declared reference comparison.
+
+\begin{table*}
+\centering
+\caption{Primary 2--6~kpc disk comparison at 33~arcsec. Intensities are in K~km~s$^{-1}$; model values refer to the common known-emission component, clumping and 2~km~s$^{-1}$, orientation $0^\circ$. Observed brackets are conditional noise-only 95 per cent intervals from the velocity-aligned, 100~km~s$^{-1}$ integral and affine baseline. Model brackets are provisional sampling intervals. Neither includes physical errors or the unknown model light; the observed brackets also exclude baseline and window systematics. For integrated widths of 60, 100 and 164~km~s$^{-1}$ the observed $W_{13}/W_{18}$ point ratio is 5.49, 5.57 and 6.20; this is a window sensitivity, not a confidence interval.}
+\label{tab:disk}
+\input{disk_table}
+\end{table*}
+
+Excluding the centre does not remove the absolute brightness difference. In 2--6~kpc the model is fainter by factors \DeficitTwelve\ and \DeficitThirteen\ in $^{12}$CO and $^{13}$CO, and by about 28 in C$^{18}$O. The model $W_{12}/W_{13}=\DiskModelTwelveThirteen$ is close to the observed point estimate \DiskObsTwelveThirteen, whereas $W_{13}/W_{18}=\DiskModelThirteenEighteen$ exceeds the aligned value \DiskObsThirteenEighteen\ by about \DiskModelHighPercent\ per cent. The similar $W_{12}/W_{13}$ does not indicate similar isotope abundances. In this aperture the Full model's projected elemental ratios, taken as ratios of element totals over all sampled gas, are $^{12}$C/$^{13}$C~$\approx98$ and $^{16}$O/$^{18}$O~$\approx845$ (94 and 831 on the accepted domain). Values of $68\pm15$ and $560\pm25$ are commonly adopted for the local interstellar medium near the Solar circle \citep{Milam2005,Wilson1994}. Both rare isotopes are scarcer in the model by similar factors, which largely cancel in $R_{\rm avail}$. The local values are a reference point, not a calibration target for the simulated disc. These are discrepancies between the measured and known-model components, not significance tests with complete error budgets or unique constraints on optical depth.
+
+The aligned C$^{18}$O denominator is bounded by the conditional noise test. The 2--6~kpc ratio changes from 5.49 to 5.57 to 6.20 for actual integrated widths of 60, 100 and 164~km~s$^{-1}$; the released 33~arcsec moments give 5.54 on the identical aperture. The earlier broad-window ratio of 16.81 is therefore not a stable observational benchmark. Keeping its 300--680~km~s$^{-1}$ window fixed while changing only the baseline sidebands gives 6.01 (Appendix~\ref{app:observation}). This identifies a substantial baseline contribution without establishing that any one extraction recovers all of the line flux.
+
+The model's projected molecular surface density, including its associated helium, is \DiskModelMolSigma~M$_\odot$~pc$^{-2}$, giving $\alpha_{\rm CO,model}=\DiskModelAlpha$~M$_\odot$~pc$^{-2}$~(K~km~s$^{-1}$)$^{-1}$. Molecular mass includes the model helium factor $1/X_{\rm H}=1.316$, rather than the conventional 1.36. For the fiducial clumping model, the large brightness deficit therefore does not correspond to a comparably large mass-to-light anomaly in the known component. This statement depends on the subgrid prescription: at the same aperture and orientation, $\alpha_{\rm CO}$ ranges from 2.51 to 4.62 for the 1--4~km~s$^{-1}$ clumping probes, and is 16.04 without clumping. These are parameter sensitivities, not a calibrated interval. The model's total sampled gas surface density in this aperture is 5.06~M$_\odot$~pc$^{-2}$. Even if all of it were molecular with $\alpha_{\rm CO}=4.35$ \citep[whose helium factor differs from the model's by 3 per cent]{Bolatto2013}, it would emit only about 1.2~K~km~s$^{-1}$, roughly nine times below the measured CO brightness. This illustration is conditional on an assumed conversion factor: without an independent molecular-mass estimate for M51, the deficit cannot be divided into gas-content and emissivity factors. Unknown chemistry or unmatched draws represent 5.1 per cent of this aperture's gas mass, but their missing emission remains unbounded.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figs/disk.pdf}
+\caption{Sensitivity to the inner boundary with outer radius fixed at 6~kpc. Upper panels show absolute intensities; lower panels show two intensity ratios and the model molecular mass-to-CO ratio, including associated helium. Black points use aligned spectra and conditional noise-only intervals. Open points include more of M51's centre; the dashed line marks the primary boundary. Grey ratio bands span the 60--164~km~s$^{-1}$ window choices and are not confidence intervals. Model curves show the four Full variants at two orientations; the green ratio band is their reference's provisional sampling interval. The no-clumping variant retains the same 2~km~s$^{-1}$ dispersion as the reference in its chemistry, thermal and excitation calculations. No independent observed $\alpha_{\rm CO}$ is inferred. Nested apertures are correlated.}
+\label{fig:disk}
+\end{figure*}
+
+Post-convolution aperture cuts retain beam mixing. In the model, particles at true $R<2$~kpc supply only \CenterTwelve, \CenterThirteen\ and \CenterEighteen\ per cent of the known 2--6~kpc emission in the three lines. Their fractions drop below 0.4 per cent at an inner boundary of 3~kpc. Thus residual model light from central particles is small while the brightness discrepancy remains. These fractions do not measure mixing in the observed galaxy or exclude indirect effects of central dynamics.
+
+\section{Interpretation and limitations}
+The principal controlled result is a global response to composition and carbon exchange within one gas distribution. The response links the adopted enrichment inputs to line emission even though the intermediate molecular and radiative transformations alter the signal. The radial and SFR results establish less. The Full outer slope and radius-controlled SFR slopes have nominal support, but the paired outer-slope difference between Full and the uniform-isotope/exchange-off control is not established at the fiducial dispersion, so the controls do not isolate a cause of the outer rise. The paired comparisons indicate that carbon exchange steepens the radius-controlled SFR slope; this exploratory result is not established once gas column is also controlled. Neither an elemental abundance gradient nor its removal supplies a unique explanation for every emission feature.
+
+For observations, the useful distinction is between sensitivity and identification. An isotope line ratio can be sensitive to enrichment without its spatial variation uniquely identifying enrichment. Velocity alignment makes M51's disk ratio measurable, but the model remains higher and substantially fainter. A common beam, footprint and aperture statistic do not equate the galaxies' gas content or emitting phases, and a finite observed velocity window is not identical to the model's total line luminosity. The present comparison cannot uniquely assign the remaining differences to shielding, clumping, excitation or galaxy structure.
+
+Observed $^{13}$CO/C$^{18}$O ratios increase with galactocentric radius and decrease with SFR surface density across the EMPIRE discs \citep{jimenez2017} and, at about 125~pc resolution, within M51 \citep{SWAN3}. The Full model's rise over 8--15~kpc and its negative radius-controlled SFR slopes have the same signs. This correspondence is qualitative. The model's 1--8~kpc profile is not monotonic; the high-resolution M51 field covers the inner disc rather than the radii where the model slope is measured; and the beams, radial normalisations, stacking and detection criteria of those surveys are not matched here. The matched 2--6~kpc comparison is an aperture-averaged amplitude, \DiskModelThirteenEighteen\ against \DiskObsThirteenEighteen, not a test of radial shape. A common sign does not identify a common mechanism, and the model has not been shown to reproduce the observed radial shape or amplitude.
+
+Three limitations govern the scope. First, physical inputs remain conditional. The projected shielding column, fixed radiation fields, subgrid clumping and independent-cloud LVG transfer approximate unresolved gas. The Visser carbon-ratio interpolation is clipped to 35--69 and its oxygen table fixes $^{16}$O/$^{18}$O to 557, while the model ratios extend outside these values. The uniform state is entirely outside the carbon range. These are relevant approximations in selective photodissociation, not an error bound supplied by the direct calculation. Their net effect on the paired responses has not been determined. Dust abundance and opacity retain the solar template values rather than following each particle's enrichment; the radial model therefore does not include a dust-to-gas metallicity gradient. We have no self-consistent oxygen-847 table and do not describe a column-proxy rescaling as one. Equilibrium chemistry is a physical assumption; numerical stationarity does not establish that real clouds attain it.
+
+Second, the probability estimates describe the common numerically accepted component. Unknown states retain unknown light, and the nominal normal intervals have uncalibrated coverage. More accepted particles or a successful root solve does not by itself remove these limitations. The single refined output and its adjustment after splitting also do not establish temporal generality or resolution convergence.
+
+Third, the observational comparison has spectral-window, baseline and calibration uncertainties. Joint residual resampling retains empirical spectral covariance, but does not establish cross-survey noise or calibration covariance. A wider window does not necessarily improve a weak-line measurement, and finite-window completeness is not established by the model luminosity. The surviving-star SFR estimator, fixed predictor maps and bin-level regression introduce additional scope restrictions for the simulated associations. These limits are separate from numerical solver accuracy.
+
+The appropriate application is therefore a controlled theoretical case study with an explicit observational benchmark. The source and exchange responses need not be discarded because M51 is brighter, but their numerical amplitudes and spatial interpretation should not be promoted to universal observational calibrations.
+
+\section{Conclusions}
+Within the adopted clumping and equilibrium model and its common numerically accepted domain, removing old-population isotope contributions lowers the whole-field $^{13}$CO/C$^{18}$O ratio by about \SourcePercent\ per cent; carbon exchange raises it by about \ExchangePercent\ per cent. These interventions demonstrate a composition- and chemistry-sensitive global signal at fixed dynamics.
+
+Isotope availability, molecular number ratios and emitted intensity ratios have different spatial structures. The Full model has a nominally positive outer slope and negative radius-controlled SFR slopes. These are exploratory: the paired outer-slope difference from the uniform-isotope/exchange-off control is not established. Carbon exchange makes the radius-controlled SFR slope more negative in all four paired comparisons; three nominal intervals exclude zero clearly and one only marginally, without multiplicity correction, and none does once gas column is also controlled. Spatial isotope effects on these slopes, and an SFR association independent of gas column, are not established.
+
+A 2--6~kpc comparison removes most direct model central-light mixing but leaves large absolute CO brightness differences from M51. The velocity-aligned observed ratio is \DiskObsThirteenEighteen, below the model value \DiskModelThirteenEighteen; baseline and window effects remain distinct from its conditional noise error. The resulting scientific scope is a conditional enrichment-to-emission experiment, with observable spatial trends requiring additional chemical, gas-structure and radiative information.
+
+\section*{Acknowledgements}
+% AUTHOR INPUT REQUIRED: retain funding, computing-resource and personal acknowledgement placeholder.
+This work makes use of public data from PAWS \citep{PAWS2013} and CLAWS, the IRAM 30-m CO M51 Large Program \citep{denbrok2022}.
+
+\section*{Data Availability}
+Code, configurations and machine-readable result tables for this revision are released at \url{https://github.com/Meowwish/13CO-C18O-reproducibility} under the tag \texttt{direct-reference-20261201}, with checksum records. That release supports two verified levels of reproduction: rebuilding the tables and figures from the included result tables, and replaying the statistical estimates from the cached direct solutions, inclusion probabilities and projection operators. The cached data are held on NCI Gadi under the same release identifier and may be requested from \href{mailto:chuhan.zhang@anu.edu.au}{chuhan.zhang@anu.edu.au}. The release also contains the chemistry-network extension, runtime patches, solver protocol and observational reduction scripts as source; a portable end-to-end repetition of the chemical solutions and of the observational reduction has not been verified. Upstream RoSE simulation code and raw snapshots are excluded. The public observational cubes are available from the PAWS and CLAWS IRAM archives. Earlier contents of the repository, tagged \texttt{paper-e9e9d9e-20261109}, belong to a superseded no-clumping analysis and do not reproduce this manuscript.
+
+\bibliographystyle{mnras}
+\bibliography{example}
+
+\appendix
+\section{Implementation details required by the direct reference}
+\label{app:implementation}
+For isotope $s$, the adopted mass fraction is
+\begin{equation}
+ Z_s=\sum_{a\in\{{\rm WR,SNII,AGB}\}}Z_{a,s}
+       +q_{{\rm Ia},s}Z_{\rm Ia}+q_{{\rm oldAGB},s}Z_{\rm oldAGB}.
+\end{equation}
+Number abundances divide these mass fractions by the atomic mass number and $X_{\rm H}$. Table~\ref{tab:yields} records the fixed tracer conversions used here. Their upstream meaning is described in RoSE; the present experiment does not refit the yields.
+\begin{table}
+\centering
+\caption{Fixed old-population tracer-to-isotope mass conversions.}
+\label{tab:yields}
+\begin{tabular}{lll}
+\hline
+Isotope & SNIa & Old AGB\\
+\hline
+$^{12}$C & $3.04\,10^{-3}/1.4$ & $1.00\,10^{-7}/1.93\,10^{-5}$\\
+$^{13}$C & $1.74\,10^{-8}/1.4$ & $2.76\,10^{-9}/1.93\,10^{-5}$\\
+$^{16}$O & $1.01\,10^{-1}/1.4$ & $1.15\,10^{-7}/1.93\,10^{-5}$\\
+$^{18}$O & $3.53\,10^{-9}/1.4$ & $1.70\,10^{-10}/1.93\,10^{-5}$\\
+\hline
+\end{tabular}
+\end{table}
+
+The isotope extension increases the GOW network from 12 to 20 tracked species by adding eight rare species. Two additional neutral rare species are derived from conservation rather than integrated as tracked species. It adds six cosmic-ray channels, five photoreactions and 27 two-body analogues using the main-isotope rates; the carbon exchange pair brings the two-body total to 65. Neutral species follow elemental conservation and electrons include rare-isotope ions. No oxygen-exchange pair is added.
+
+The exchange rates are $k_f=k_{\rm cap}/(1+e^{-34.8/T})$ and $k_r=k_{\rm cap}e^{-34.8/T}/(1+e^{-34.8/T})$, with $k_{\rm cap}=4.6\times10^{-10}(T/300~{\rm K})^{-0.26}$~cm$^3$~s$^{-1}$ \citep{Loison2020}. Photodissociation is $2.4\times10^{-10}\chi e^{-3.88A_V}\Theta_s$~s$^{-1}$, using separate Visser shielding factors \citep{visser2009}. Their interpolation uses $b_{\rm CO}=0.3$~km~s$^{-1}$, gas kinetic temperature (not rotational excitation temperature) clipped to 5--100~K, and cloud-centre columns $N_{12\rm CO}=(N_{\rm H}/2)X_{\rm CO}$ and $N_{\rm H2}=(N_{\rm H}/2)X_{\rm H2}$. These UV shielding factors are distinct from rotational-line escape probabilities. The runtime implementation applies the main-carbon atomic photoionisation shielding factor to $^{13}$C as well; this patch is part of the required solver implementation. Rotational excitation uses the LAMDA isotopologue data files with the adopted CO--para/ortho-H$_2$ collision rates \citep{Yang2010}; the cloud template has an ortho-to-para ratio of 0.25. The exchange coefficients above match reaction 5 of Table 2 and the forward/reverse formulae of \citet{Loison2020}, with symmetry factor unity.
+
+The full face-on $N_{\rm H}$ is derived on a $3000\times3000$ grid over 30~kpc and sampled at each particle. The velocity gradient is the stored norm, with floor $10^{-3}$~km~s$^{-1}$~pc$^{-1}$. Selected particles lie in the 30~kpc field, have stored ionised-H fraction at most 0.1, and finite positive gas and main-isotope inputs. The star-formation density threshold does not specify an upper density bound for these inputs.
+
+The numerical protocol retains automatic initial time estimation (\texttt{tEqGuess=None}) and abundance cutoff $10^{-15}$. Chemical integration uses relative tolerance $10^{-8}$ and absolute tolerance $10^{-15}$. A nine-temperature canonical grid spanning 2.73--30,000~K, with bracket refinement and near-zero guards, must identify one qualified thermal root with no unresolved grid points. Uniqueness is conditional on this finite search. Final fixed-temperature continuation spans $10^7$--$10^{18}$~s; drift, energy and reaction-flux checks and agreement of independent Radau/BDF solutions are required at the declared $10^{-3}$ criteria. The numerical horizon is not a cloud lifetime. The release records accepted masks and failures without replacing them by successful retries chosen for the final statistic.
+
+For a weighted total $T=\sum_i y_i/\pi_i$, the linearised ratio score is
+\begin{equation}
+ u_i=\frac{1}{\ln10}\left(\frac{y_{13,i}/\pi_i}{T_{13}}-
+                              \frac{y_{18,i}/\pi_i}{T_{18}}\right).
+\end{equation}
+Within stratum $h$, covariance is estimated from the centred score vectors with factor $m_h(1-m_h/N_h)/(m_h-1)$. The same construction propagates paired-control, radial and SFR covariance. Parent-row indices refer to rows in each declared reference sample; source provenance retains snapshot-file number and file-local gas row. Neither a file-local row alone nor a duplicate stored particle ID is used as a unique cross-file join key.
+
+\section{Full-particle reconstruction status}
+\label{app:surrogate}
+A replacement for the earlier no-clumping surrogate is under independent evaluation and supplies none of this paper's scientific results. The candidate uses 26,304 training particles; the fixed 1,024-particle guiding set informed adaptive sampling, model choice and the direct-solution fallback at $12\leq R/{\rm kpc}<15$ and $n_{\rm H}\geq10^3$~cm$^{-3}$, so its diagnostics are not independent validation. The raw candidate has larger errors in that fallback region. The 8,192-particle test set is a stratified probability sample, with recorded inclusion probabilities, of the particles outside the earlier direct-reference cohorts. By snapshot-file and file-local row identity it shares no particle with the training or guiding sets, whose labels include ones inherited from earlier stages of the campaign. The candidate was frozen before test solving began. The test is not a spatial-block holdout; spatially unrepresented cells and physical-input domain departures will be reported separately. Full projected-estimator acceptance remains locked pending a frozen evaluation implementation, and no full-particle accuracy or completion is claimed. Unqualified direct solutions retain unknown emission.
+
+\section{Observational estimator and reproducibility checks}
+\label{app:observation}
+The PAWS cube stores relative velocities referenced to its tuning frequency, not directly to the laboratory CO frequency. We reconstruct the frequency axis from the original header, then express it as radio LSR velocity with $\nu_0=115.2712018$~GHz. The reference is 471.252~km~s$^{-1}$ and the native band is approximately 174--768~km~s$^{-1}$. CLAWS velocities are read in their original physical units; the legacy unit spelling is normalised only in an in-memory WCS header copy. Matched-beam CO emission above four times its noise seeds contiguous two-noise channels within 300--680~km~s$^{-1}$; its intensity-weighted centroid shifts all three lines by the same amount. The supplied PAWS moment-one file has an inconsistent brightness-unit header, so its numerical values are not interpreted as a velocity prior. The prior is independently derived from the cube. No rare-line detection is used. The centroid and common relative-band support retain every pixel of the earlier five comparison apertures.
+
+The aligned spectra have 4~km~s$^{-1}$ channels. Requested symmetric widths of 30, 60, 100 and 160~km~s$^{-1}$ integrate 28, 60, 100 and 164~km~s$^{-1}$ of channels. Constant and affine fits use relative velocities $[-160,-100]$ and $[100,160]$~km~s$^{-1}$. Residual moving blocks of one, two and four channels generate 2,000 noise realisations, using common indices for the three lines within each aperture. Apertures are not independent, and this resampling does not supply a joint aperture covariance. The declared primary uses the affine fit and four-channel blocks. Its $R_{13/18}$ interval is $[5.41,5.73]$; the constant-fit interval is $[4.99,6.30]$, despite identical point estimates for the symmetric window. Detrending changes the residuals available for resampling. Neither interval includes general baseline uncertainty. Exploratory alternative sidebands and quadratic baselines give point ratios 5.45--5.88 at fixed 100~km~s$^{-1}$ width; this range is not a confidence interval.
+
+On identical 2--6~kpc spatial support, unshifted integration over 300--680~km~s$^{-1}$ with affine sidebands $[180,300)$ and $(680,760]$ gives 16.81. Using far sidebands $[-200,100]$ and $[900,1150]$ at the same integration window gives 6.01; widening that window to 200--800~km~s$^{-1}$ gives 4.37. Thus the earlier large value is materially affected by baseline extraction, with additional window sensitivity. The released 33~arcsec prior-masked moments give 5.54. These controls do not identify which extraction is unbiased or recover the original survey's full stacked-bin table.
+
+Published ratio summaries also use different statistics. Equation~8 of \citet{denbrok2022} defines a CO(2--1)-weighted median of local ratios, while their stacked-table summary describes significant stacked bins. Using the native released moments, dual five-noise rare-line detections and 0--6~kpc coverage gives a local weighted C$^{18}$O/$^{13}$CO median of 0.2303; a nominal half-beam hexagonal reconstruction gives 0.2314. These recover the reported scalar near 0.23, without reproducing its full original sampling and stacked-table selection. The aperture ratio of sums used here need not equal the reciprocal of that median.
+
+All aperture pixels retain common finite beam support at least 0.999. Independent least-squares fitting and channel summation reproduce all 112 aligned integrals to an absolute difference below $4\times10^{-14}$~K~km~s$^{-1}$, and exact pixel-mask comparisons reproduce all five model-comparison apertures. Three real-particle forward projections agree with the aperture-adjoint operator at both simulated orientations; the existing model intensities and molecular-mass estimates also replay. These verify implementation consistency, not physical adequacy. Machine-readable records retain spectra, operator identities, sampling covariances and estimator choices.
+
+\label{lastpage}
+\end{document}

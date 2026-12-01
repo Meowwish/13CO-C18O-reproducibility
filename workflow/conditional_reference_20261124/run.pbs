@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -P jh2
+#PBS -q normalsr
+#PBS -N iso_ref_export
+#PBS -l ncpus=4
+#PBS -l mem=16GB
+#PBS -l walltime=00:30:00
+#PBS -l jobfs=2GB
+#PBS -l storage=scratch/jh2+gdata/jh2
+#PBS -j oe
+#PBS -o /scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/logs/
+set -euo pipefail
+cd "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124"
+module load python3/3.11.0
+export PYTHONPATH="$PWD:${PYTHONPATH:-}"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1 HDF5_USE_FILE_LOCKING=FALSE MPLBACKEND=Agg
+python3 -u export.py

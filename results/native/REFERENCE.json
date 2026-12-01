@@ -1,0 +1,23 @@
+{
+  "clumping": true,
+  "data_frames": "Separate originalGLOBAL2048andOUTER2048;parentrow primaryidentity,originalpi/FPC;no pooling orsuccess-fraction renormalization.",
+  "mass_refinement": 8,
+  "paper_replacement_complete": false,
+  "production_approved": false,
+  "projection": "125pc Gaussian,62.5pc hexagonal lattice,same unnormalized boundary operator1for allfivebranches. Observational33arcsec products remain aseparate aperture/domain.",
+  "scope": "Controlled composition/spatial-isotope/exchange experiments inone fixed gas distribution. Direct qualified-component evidence;unknownlight andphysicalmodel errors remain. Neither resolution convergence,fullobservational fit noruniquemechanism implied.",
+  "selection_reason": "Use the pre-existing native2km/s reference with coupled chemistry/thermal/excitation clumping. No selecting dispersion orobservational estimator tofitM51. Retaincompleted1/4km/s probes asparameter sensitivity,not calibratedpriors.",
+  "shielding": "Existing Visser table implementation unchanged:carbon isotope ratio clipped35..69,fixedoxygen557. Model isotope ratios extend beyondthese tables;clipped-light fractions are noterror bounds. No unavailable oxygen847grid is assumed.",
+  "sigmaNT_km_s": 2.0,
+  "snapshot": 575,
+  "solver": {
+    "atol": 1e-15,
+    "protocol": "Full canonical9-temperature2.73..30000Ksearch;current-state clumping plusmu/muH/qIon cache refresh;final1e7..1e18s continuation/energy/drift anddualRadau/BDFqualification. Numerical horizon is notcloud lifetime.",
+    "rtol": 1e-08,
+    "smallabd": 1e-15,
+    "tEqGuess": null
+  },
+  "source": "derived_cache_population_20261120/current-state/cache-corrected native clump2 states,bitwise reused in sigmaNT_fullparent_20261124.",
+  "status": "Conditional theoretical reference selected for manuscript-product reconstruction,not empirical physical validation or full-particle production approval.",
+  "surrogate_training": false
+}

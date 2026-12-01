@@ -1,0 +1,32 @@
+#!/bin/bash
+#PBS -P jh2
+#PBS -q normalsr
+#PBS -l ncpus=8
+#PBS -l mem=32GB
+#PBS -l walltime=01:20:00
+#PBS -l jobfs=4GB
+#PBS -l storage=scratch/jh2+gdata/jh2
+#PBS -j oe
+#PBS -o /scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/sigmaNT_fullparent_20261124/logs/
+set -euo pipefail
+ISO=/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes
+cd "$ISO/sigmaNT_fullparent_20261124"
+module load python3/3.11.0
+export PYTHONPATH="$PWD:$ISO/clumping_recheck_population_20261117:$ISO/clumping_ode_tolerance_20261116:$ISO/clumping_recovery_refinement_20261116:$ISO/clumping_table_20261115_resume:$ISO/x8_full_direct_575_20261028:$ISO/x8_bounded_reference_20261101:$ISO/x8_reference_recovery_20261101:$ISO/x8_failure_diagnostics_20261102:$ISO/x8_sfr_validation_20261102:$ISO/highres_snapshot575_temporal:$ISO/highres_snapshot563_lookup_v11/scripts:$ISO/chemTable_temporal_550_575/final_test_600:$ISO/chemTable_v4_full_direct/scripts:$ISO/chemTable_v4_full_direct/despotic_runtime:$ISO:${PYTHONPATH:-}"
+export CHEMTABLE_V4_CONFIG="$PWD/workflow.json"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 NUMBA_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1 HDF5_USE_FILE_LOCKING=FALSE MPLBACKEND=Agg
+if [[ "$STAGE" == "controls" || "$STAGE" == "solve" ]]; then
+  export FULL575_STAGE="$PBS_JOBFS/full575"
+  mkdir -p "$FULL575_STAGE/LAMDA" "$FULL575_STAGE/visser"
+  cp -aL "$ISO/chemTable_v4_full_direct/LAMDA/." "$FULL575_STAGE/LAMDA/"
+  cp -aL "$ISO/chemTable_v4_full_direct/data/visser_co_shielding/." "$FULL575_STAGE/visser/"
+  cp "$ISO/chemTable_v4_full_direct/cloudfiles/MilkyWayGMC.desp" "$FULL575_STAGE/MilkyWayGMC.desp"
+  export DESPOTIC_HOME="$FULL575_STAGE"
+fi
+case "$STAGE" in
+ prepare) python3 -u ../sampling_calibration_finalize_20261124/finish.py; python3 -u prepare_full.py ;;
+ controls|solve) python3 -u run_tasks.py ;;
+ review) python3 -u review.py ;;
+ *) exit 2 ;;
+esac

@@ -1,0 +1,61 @@
+{
+  "footprint": [
+    {
+      "current_pixels": 3752,
+      "differing_pixels": 0,
+      "identical": true,
+      "previous_pixels": 3752,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "current_pixels": 3673,
+      "differing_pixels": 0,
+      "identical": true,
+      "previous_pixels": 3673,
+      "region_kpc": [
+        1.0,
+        6.0
+      ]
+    },
+    {
+      "current_pixels": 3357,
+      "differing_pixels": 0,
+      "identical": true,
+      "previous_pixels": 3357,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "current_pixels": 2828,
+      "differing_pixels": 0,
+      "identical": true,
+      "previous_pixels": 2828,
+      "region_kpc": [
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "current_pixels": 2096,
+      "differing_pixels": 0,
+      "identical": true,
+      "previous_pixels": 2096,
+      "region_kpc": [
+        4.0,
+        6.0
+      ]
+    }
+  ],
+  "maximum_absolute_difference": 3.552713678800501e-14,
+  "note": "Independent least-squares arithmetic and exact aperture-mask replay; not a validation of noise stationarity.",
+  "passed": true,
+  "point_estimates": 112,
+  "source_inputs_verified": 39,
+  "source_outputs_verified": 8,
+  "uncertainty_validation": false
+}

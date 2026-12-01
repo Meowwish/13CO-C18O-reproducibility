@@ -1,0 +1,83 @@
+{
+  "limitation": "Near sidebands overlap the wider line window, so that combination is not defined. Far-band results can include baseline curvature/noise; no estimator is declared truth.",
+  "rows": [
+    {
+      "baseline": "near",
+      "mean_W13_W18": [
+        1.2560891269516914,
+        0.07473040699390815
+      ],
+      "ratio": 16.808273599447745,
+      "region_kpc": [
+        2,
+        6
+      ],
+      "sidebands": [
+        [
+          180.0,
+          299.999
+        ],
+        [
+          680.001,
+          760.0
+        ]
+      ],
+      "window_km_s": [
+        300.0,
+        680.0
+      ]
+    },
+    {
+      "baseline": "far",
+      "mean_W13_W18": [
+        1.1875543732060678,
+        0.19762368498007624
+      ],
+      "ratio": 6.009170273926393,
+      "region_kpc": [
+        2,
+        6
+      ],
+      "sidebands": [
+        [
+          -200.0,
+          100.0
+        ],
+        [
+          900.0,
+          1150.0
+        ]
+      ],
+      "window_km_s": [
+        300.0,
+        680.0
+      ]
+    },
+    {
+      "baseline": "far",
+      "mean_W13_W18": [
+        1.1465714960435953,
+        0.26245698405294926
+      ],
+      "ratio": 4.368607298376487,
+      "region_kpc": [
+        2,
+        6
+      ],
+      "sidebands": [
+        [
+          -200.0,
+          100.0
+        ],
+        [
+          900.0,
+          1150.0
+        ]
+      ],
+      "window_km_s": [
+        200.0,
+        800.0
+      ]
+    }
+  ]
+}

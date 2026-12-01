@@ -1,0 +1,567 @@
+{
+  "paired_slope_differences": [
+    {
+      "conditioning": "radius_only",
+      "effect": "remove_old_population",
+      "slope_difference": {
+        "interval_95": [
+          -0.021993053159332063,
+          0.0090484835976525
+        ],
+        "point": -0.006472284780839783,
+        "standard_error": 0.007918759376781777
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "remove_old_population",
+      "slope_difference": {
+        "interval_95": [
+          -0.0114407031516695,
+          0.05472304954463109
+        ],
+        "point": 0.021641173196480797,
+        "standard_error": 0.01687850834089301
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "remove_old_population",
+      "slope_difference": {
+        "interval_95": [
+          -0.005608551675235206,
+          0.027665412655444088
+        ],
+        "point": 0.01102843049010444,
+        "standard_error": 0.008488256206805942
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "remove_old_population",
+      "slope_difference": {
+        "interval_95": [
+          0.012883129302324145,
+          0.08020626920288959
+        ],
+        "point": 0.04654469925260687,
+        "standard_error": 0.01717427038279731
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "exchange_actual",
+      "slope_difference": {
+        "interval_95": [
+          -0.03293256687728817,
+          -0.010253696556352911
+        ],
+        "point": -0.02159313171682054,
+        "standard_error": 0.005785426102279402
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "exchange_actual",
+      "slope_difference": {
+        "interval_95": [
+          -0.051571886850953735,
+          0.0030673797648958882
+        ],
+        "point": -0.024252253543028925,
+        "standard_error": 0.013938588422410619
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "exchange_actual",
+      "slope_difference": {
+        "interval_95": [
+          -0.0391617347921047,
+          -0.010531842766238699
+        ],
+        "point": -0.024846788779171698,
+        "standard_error": 0.007303543884149489
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "exchange_actual",
+      "slope_difference": {
+        "interval_95": [
+          -0.054804659038660386,
+          0.0077186719111529516
+        ],
+        "point": -0.02354299356375372,
+        "standard_error": 0.015949829323931974
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "exchange_uniform",
+      "slope_difference": {
+        "interval_95": [
+          -0.04038118952867874,
+          -0.005670603358422132
+        ],
+        "point": -0.023025896443550437,
+        "standard_error": 0.00885474136996342
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "exchange_uniform",
+      "slope_difference": {
+        "interval_95": [
+          -0.05402011036704335,
+          0.023963275554785057
+        ],
+        "point": -0.015028417406129148,
+        "standard_error": 0.019893720898425615
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "exchange_uniform",
+      "slope_difference": {
+        "interval_95": [
+          -0.0333290978187351,
+          -0.00019204611256549986
+        ],
+        "point": -0.0167605719656503,
+        "standard_error": 0.008453329516880001
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "exchange_uniform",
+      "slope_difference": {
+        "interval_95": [
+          -0.039466890079663815,
+          0.04888698758926404
+        ],
+        "point": 0.004710048754800112,
+        "standard_error": 0.022539254507379557
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "actual_minus_uniform_on",
+      "slope_difference": {
+        "interval_95": [
+          -0.03616581977704965,
+          0.023133874747962826
+        ],
+        "point": -0.006515972514543413,
+        "standard_error": 0.015127473093115427
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "actual_minus_uniform_on",
+      "slope_difference": {
+        "interval_95": [
+          -0.11931834602186414,
+          0.0452377272615578
+        ],
+        "point": -0.03704030938015317,
+        "standard_error": 0.041978590123321925
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "actual_minus_uniform_on",
+      "slope_difference": {
+        "interval_95": [
+          -0.0437923196046717,
+          0.0034953281365672807
+        ],
+        "point": -0.02014849573405221,
+        "standard_error": 0.012063175444193618
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "actual_minus_uniform_on",
+      "slope_difference": {
+        "interval_95": [
+          -0.0860183008240703,
+          0.017664280660139885
+        ],
+        "point": -0.03417701008196521,
+        "standard_error": 0.026449638133727093
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "actual_minus_uniform_off",
+      "slope_difference": {
+        "interval_95": [
+          -0.03523465191037545,
+          0.019337177427828815
+        ],
+        "point": -0.007948737241273315,
+        "standard_error": 0.013921385035256188
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "actual_minus_uniform_off",
+      "slope_difference": {
+        "interval_95": [
+          -0.10183215952072074,
+          0.04619921303421397
+        ],
+        "point": -0.02781647324325338,
+        "standard_error": 0.03776310524360579
+      },
+      "window_Myr": 1
+    },
+    {
+      "conditioning": "radius_only",
+      "effect": "actual_minus_uniform_off",
+      "slope_difference": {
+        "interval_95": [
+          -0.03413956128403526,
+          0.010015003442973626
+        ],
+        "point": -0.012062278920530816,
+        "standard_error": 0.011263919573216553
+      },
+      "window_Myr": 10
+    },
+    {
+      "conditioning": "NH_125pc",
+      "effect": "actual_minus_uniform_off",
+      "slope_difference": {
+        "interval_95": [
+          -0.04357939815739406,
+          0.031731462630571305
+        ],
+        "point": -0.005923967763411376,
+        "standard_error": 0.019211954282644227
+      },
+      "window_Myr": 10
+    }
+  ],
+  "rows": [
+    {
+      "branch": "Full",
+      "conditioning": "radius_only",
+      "direction": "nominal_negative",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.09841299823606,
+          -0.0202892696703695
+        ],
+        "point": -0.05935113395321476,
+        "standard_error": 0.019929522593288396
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Full",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.1344875196679017,
+          0.05277580959560508
+        ],
+        "point": -0.04085585503614831,
+        "standard_error": 0.0477712574651803
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Full",
+      "conditioning": "radius_only",
+      "direction": "nominal_negative",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.0974585228069205,
+          -0.012113562280988421
+        ],
+        "point": -0.05478604254395446,
+        "standard_error": 0.0217716736035541
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Full",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.10805494996938525,
+          0.059672054274544306
+        ],
+        "point": -0.024191447847420472,
+        "standard_error": 0.04278750108263509
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Source_removed",
+      "conditioning": "radius_only",
+      "direction": "nominal_negative",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.10945020431202479,
+          -0.022196633156084368
+        ],
+        "point": -0.06582341873405458,
+        "standard_error": 0.022258564070392964
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Source_removed",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.12311102681287692,
+          0.08468166313354195
+        ],
+        "point": -0.01921468183966748,
+        "standard_error": 0.05300833927204563
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Source_removed",
+      "conditioning": "radius_only",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.09264851485909323,
+          0.005133290751393141
+        ],
+        "point": -0.043757612053850044,
+        "standard_error": 0.0249443381659404
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Source_removed",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.06574434599918393,
+          0.11045084880955662
+        ],
+        "point": 0.022353251405186347,
+        "standard_error": 0.044947753777739935
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Actual_exchange_off",
+      "conditioning": "radius_only",
+      "direction": "nominal_negative",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.07515574747635488,
+          -0.00036025699643364717
+        ],
+        "point": -0.037758002236394264,
+        "standard_error": 0.01908048226528603
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Actual_exchange_off",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.10671600336992186,
+          0.07350880038368308
+        ],
+        "point": -0.016603601493119385,
+        "standard_error": 0.04597571524326657
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Actual_exchange_off",
+      "conditioning": "radius_only",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.0695758361832455,
+          0.009697328653680032
+        ],
+        "point": -0.029939253764782736,
+        "standard_error": 0.02022274613186876
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Actual_exchange_off",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.07254126433368274,
+          0.07124435576634919
+        ],
+        "point": -0.0006484542836667741,
+        "standard_error": 0.036680005127559166
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Uniform_exchange_on",
+      "conditioning": "radius_only",
+      "direction": "nominal_negative",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.08955396834585566,
+          -0.016116354531487076
+        ],
+        "point": -0.05283516143867137,
+        "standard_error": 0.01873408515672668
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Uniform_exchange_on",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.10548072781761325,
+          0.097849636505623
+        ],
+        "point": -0.003815545655995117,
+        "standard_error": 0.05186999089878476
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Uniform_exchange_on",
+      "conditioning": "radius_only",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.07052428159188279,
+          0.0012491879720782917
+        ],
+        "point": -0.03463754680990225,
+        "standard_error": 0.01830955856223497
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Uniform_exchange_on",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.06524377770978583,
+          0.08521490217887516
+        ],
+        "point": 0.00998556223454466,
+        "standard_error": 0.03838231629812781
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Uniform_exchange_off",
+      "conditioning": "radius_only",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.0603277205350621,
+          0.0007091905448202845
+        ],
+        "point": -0.029809264995120908,
+        "standard_error": 0.01557064058160265
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Uniform_exchange_off",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.07572634468542574,
+          0.09815208818569379
+        ],
+        "point": 0.011212871750134024,
+        "standard_error": 0.04435674307936723
+      },
+      "window_Myr": 1
+    },
+    {
+      "branch": "Uniform_exchange_off",
+      "conditioning": "radius_only",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.04669945989878822,
+          0.0109455102102844
+        ],
+        "point": -0.017876974844251912,
+        "standard_error": 0.014705349517620567
+      },
+      "window_Myr": 10
+    },
+    {
+      "branch": "Uniform_exchange_off",
+      "conditioning": "NH_125pc",
+      "direction": "includes_zero",
+      "domain": "five_branch_common",
+      "slope_dex_per_dex": {
+        "interval_95": [
+          -0.051747303330397655,
+          0.062298330289886704
+        ],
+        "point": 0.005275513479744525,
+        "standard_error": 0.029093273882725604
+      },
+      "window_Myr": 10
+    }
+  ],
+  "scope": "Same original125pc kernels,fixed SFR/NH covariates andfive-branch common qualified domain. Association,notcausation. NH coefficient significance andpaired coefficientchange aredifferent questions. No all-dispersion/four-control assertion."
+}

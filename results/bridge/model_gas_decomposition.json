@@ -1,0 +1,2332 @@
+{
+  "common_draws": 1875,
+  "identity": "Wobs/Wmodel=(Sigma_mol_obs/Sigma_mol_model)*(alpha_model/alpha_obs), matching aperture,He and inclination conventions.",
+  "independent_previous_point_replays": 160,
+  "interpretation": "A CO-derived observed gas mass assuming alphaCO is not an independent gas/emissivity decomposition. No numerical X-times/Y-times attribution is claimed without matched independent dust/HI constraints.",
+  "mean_surface_units": "Msun/pc2 projected sky; multiply Sigma by cos22deg for face-on. W is observed Kkm/s; alpha=Sigma_sky/W=Sigma_faceon/(Wcosi).",
+  "observational_independent_molecular_mass_available": false,
+  "raw_draws": 2048,
+  "rows": [
+    {
+      "W12": {
+        "nominal_SE": 0.04246737139692425,
+        "nominal_interval_95": [
+          0.3436916907465825,
+          0.5101637866225256
+        ],
+        "point": 0.426927738684554
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11272322829830025,
+        "nominal_interval_95": [
+          5.609204686884095,
+          6.051079741813432
+        ],
+        "point": 5.830142214348763
+      },
+      "alpha_CO_with_model_He": 4.669393694166145,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.03411084004830734,
+        "nominal_interval_95": [
+          1.448197958572802,
+          1.5819124515621668
+        ],
+        "point": 1.5150552050674844
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09782647784010741,
+        "nominal_interval_95": [
+          2.4503155925569606,
+          2.8337953856901814
+        ],
+        "point": 2.642055489123571
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.04488268427408861,
+        "nominal_interval_95": [
+          1.9055236297010552,
+          2.0814637520554826
+        ],
+        "point": 1.9934936908782688
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.042694922188687735,
+        "nominal_interval_95": [
+          0.585578444987939,
+          0.752942539967595
+        ],
+        "point": 0.669260492477767
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05906044283932672
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.04276761129943945,
+        "nominal_interval_95": [
+          0.3305801105314495,
+          0.49822914682525216
+        ],
+        "point": 0.4144046286783508
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11565931855209446,
+        "nominal_interval_95": [
+          5.34689073339511,
+          5.800275262119321
+        ],
+        "point": 5.5735829977572156
+      },
+      "alpha_CO_with_model_He": 4.556564556710121,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.034067527255503646,
+        "nominal_interval_95": [
+          1.3683063433902305,
+          1.5018510502318048
+        ],
+        "point": 1.4350786968110176
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09944538733693162,
+        "nominal_interval_95": [
+          2.3515692693973946,
+          2.741395187758166
+        ],
+        "point": 2.5464822285777804
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.044825693757241644,
+        "nominal_interval_95": [
+          1.800403083408198,
+          1.9761198029365852
+        ],
+        "point": 1.8882614431723916
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04428773021869193,
+        "nominal_interval_95": [
+          0.5718335764422992,
+          0.7454414788995715
+        ],
+        "point": 0.6586375276709353
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.057261226819175774
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.03639979532425077,
+        "nominal_interval_95": [
+          0.29535600912375715,
+          0.43804320679482023
+        ],
+        "point": 0.3666996079592887
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.1268753718843304,
+        "nominal_interval_95": [
+          4.8159463517502505,
+          5.3132978095368255
+        ],
+        "point": 5.064622080643538
+      },
+      "alpha_CO_with_model_He": 4.620178061531519,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.035843444811853066,
+        "nominal_interval_95": [
+          1.217352135906711,
+          1.3578584395691748
+        ],
+        "point": 1.287605287737943
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10631021891860006,
+        "nominal_interval_95": [
+          2.144085396492113,
+          2.560821454653025
+        ],
+        "point": 2.352453425572569
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.04716242738401718,
+        "nominal_interval_95": [
+          1.6017791261930405,
+          1.786655841538388
+        ],
+        "point": 1.6942174838657142
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.043228938831214266,
+        "nominal_interval_95": [
+          0.5799299934665102,
+          0.7493874336848702
+        ],
+        "point": 0.6646587135756902
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05142859726231602
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.021275202162370305,
+        "nominal_interval_95": [
+          0.22630698385683956,
+          0.3097057763333312
+        ],
+        "point": 0.2680063800950854
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14963598954539747,
+        "nominal_interval_95": [
+          4.439604997128341,
+          5.026178076146299
+        ],
+        "point": 4.73289153663732
+      },
+      "alpha_CO_with_model_He": 5.635196922919481,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.03893598162639906,
+        "nominal_interval_95": [
+          1.0714897096225648,
+          1.224118757598049
+        ],
+        "point": 1.147804233610307
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.118702208977889,
+        "nominal_interval_95": [
+          2.071080426273152,
+          2.536393085466477
+        ],
+        "point": 2.3037367558698145
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.05123155477157772,
+        "nominal_interval_95": [
+          1.4098548810823217,
+          1.6106825757869065
+        ],
+        "point": 1.5102687284346141
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.036354401510577665,
+        "nominal_interval_95": [
+          0.6796544701814594,
+          0.8221637241029239
+        ],
+        "point": 0.7509090971421917
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03737204438481694
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.021140170508076334,
+        "nominal_interval_95": [
+          0.18745006322350394,
+          0.27031953161516314
+        ],
+        "point": 0.22888479741933354
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.19228314272637836,
+        "nominal_interval_95": [
+          4.311913079411956,
+          5.0656629988993584
+        ],
+        "point": 4.688788039155657
+      },
+      "alpha_CO_with_model_He": 6.4268868179009395,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.04433689453417639,
+        "nominal_interval_95": [
+          1.0310723691007184,
+          1.2048729956746898
+        ],
+        "point": 1.117972682387704
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.14830903624708328,
+        "nominal_interval_95": [
+          2.0411745306289464,
+          2.622545952717513
+        ],
+        "point": 2.3318602416732297
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.05833801912391632,
+        "nominal_interval_95": [
+          1.3566741698693658,
+          1.585359204835118
+        ],
+        "point": 1.471016687352242
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04270691324725967,
+        "nominal_interval_95": [
+          0.7242951017749462,
+          0.8917062017042041
+        ],
+        "point": 0.8080006517395751
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.028625919152655825
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.05123878393217428,
+        "nominal_interval_95": [
+          0.6466947532308164,
+          0.8475507862449395
+        ],
+        "point": 0.747122769737878
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11272322829830025,
+        "nominal_interval_95": [
+          5.609204686884095,
+          6.051079741813432
+        ],
+        "point": 5.830142214348763
+      },
+      "alpha_CO_with_model_He": 3.3219321542531017,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05392500730167477,
+        "nominal_interval_95": [
+          1.7805442611835562,
+          1.9919302898061215
+        ],
+        "point": 1.8862372754948389
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10357784007747738,
+        "nominal_interval_95": [
+          2.070204896466626,
+          2.476230029570338
+        ],
+        "point": 2.273217463018482
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.07095395697588783,
+        "nominal_interval_95": [
+          2.342821396294153,
+          2.620960907639633
+        ],
+        "point": 2.481891151966893
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.031050641991755796,
+        "nominal_interval_95": [
+          0.4605315000540427,
+          0.5822500166617254
+        ],
+        "point": 0.5213907583578841
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05906044283932672
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.05120238852296912,
+        "nominal_interval_95": [
+          0.6216193835552775,
+          0.8223327465653163
+        ],
+        "point": 0.7219760650602969
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11565931855209446,
+        "nominal_interval_95": [
+          5.34689073339511,
+          5.800275262119321
+        ],
+        "point": 5.5735829977572156
+      },
+      "alpha_CO_with_model_He": 3.2524723770829453,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05399199550195125,
+        "nominal_interval_95": [
+          1.6788131672941538,
+          1.8904617896618026
+        ],
+        "point": 1.7846374784779782
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10534978138481862,
+        "nominal_interval_95": [
+          1.992709153665956,
+          2.4056802966944453
+        ],
+        "point": 2.1991947251802006
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.07104209934467266,
+        "nominal_interval_95": [
+          2.2089646938080967,
+          2.4874497232392137
+        ],
+        "point": 2.348207208523655
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.032173711868525634,
+        "nominal_interval_95": [
+          0.4491531415681182,
+          0.5752740920927387
+        ],
+        "point": 0.5122136168304284
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.057261226819175774
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.048500457826276405,
+        "nominal_interval_95": [
+          0.5516539883567613,
+          0.7417757830357647
+        ],
+        "point": 0.646714885696263
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.1268753718843304,
+        "nominal_interval_95": [
+          4.8159463517502505,
+          5.3132978095368255
+        ],
+        "point": 5.064622080643538
+      },
+      "alpha_CO_with_model_He": 3.253127901480351,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05641265005294367,
+        "nominal_interval_95": [
+          1.4883543475067342,
+          1.7094919357142735
+        ],
+        "point": 1.5989231416105039
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1127322960170636,
+        "nominal_interval_95": [
+          1.8222971527740623,
+          2.2642077531609517
+        ],
+        "point": 2.043252452967507
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.07422717112229435,
+        "nominal_interval_95": [
+          1.9583609835614926,
+          2.249331494360886
+        ],
+        "point": 2.1038462389611894
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03453733848173758,
+        "nominal_interval_95": [
+          0.44460795511592505,
+          0.5799943219643364
+        ],
+        "point": 0.5123011385401307
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05142859726231602
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.043948189854676176,
+        "nominal_interval_95": [
+          0.41954340058658396,
+          0.5918203048169146
+        ],
+        "point": 0.5056818527017493
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14963598954539747,
+        "nominal_interval_95": [
+          4.439604997128341,
+          5.026178076146299
+        ],
+        "point": 4.73289153663732
+      },
+      "alpha_CO_with_model_He": 3.757088886380738,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.06159625551203959,
+        "nominal_interval_95": [
+          1.3231890075073267,
+          1.5646463291145218
+        ],
+        "point": 1.4439176683109243
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1261491546737791,
+        "nominal_interval_95": [
+          1.7624662495041434,
+          2.2569709358253576
+        ],
+        "point": 2.0097185926647505
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.08104770462110471,
+        "nominal_interval_95": [
+          1.7410381677727982,
+          2.0587451698875285
+        ],
+        "point": 1.8998916688301635
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.040770746681733236,
+        "nominal_interval_95": [
+          0.4949408063630427,
+          0.654762133355437
+        ],
+        "point": 0.5748514698592398
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03737204438481694
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.049550482519015844,
+        "nominal_interval_95": [
+          0.3527254553645964,
+          0.5469633468391385
+        ],
+        "point": 0.4498444011018674
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.19228314272637836,
+        "nominal_interval_95": [
+          4.311913079411956,
+          5.0656629988993584
+        ],
+        "point": 4.688788039155657
+      },
+      "alpha_CO_with_model_He": 4.140755883967854,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.0709863781114191,
+        "nominal_interval_95": [
+          1.2765155454583588,
+          1.5547821476551218
+        ],
+        "point": 1.4156488465567403
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.155470046397587,
+        "nominal_interval_95": [
+          1.7317297248818864,
+          2.341172306760427
+        ],
+        "point": 2.036451015821157
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09340312909397246,
+        "nominal_interval_95": [
+          1.6796257177083669,
+          2.045765983756739
+        ],
+        "point": 1.8626958507325528
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.05123541777748446,
+        "nominal_interval_95": [
+          0.5166582088160144,
+          0.7175010465037536
+        ],
+        "point": 0.617079627659884
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.028625919152655825
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07871646464876736,
+        "nominal_interval_95": [
+          1.0627246295779313,
+          1.3712931710010992
+        ],
+        "point": 1.2170089002895152
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11272322829830025,
+        "nominal_interval_95": [
+          5.609204686884095,
+          6.051079741813432
+        ],
+        "point": 5.830142214348763
+      },
+      "alpha_CO_with_model_He": 2.5967593910830917,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07514125678027697,
+        "nominal_interval_95": [
+          2.254535397763121,
+          2.5490891243418066
+        ],
+        "point": 2.4018122610524637
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1094228290696664,
+        "nominal_interval_95": [
+          1.5459168669751555,
+          1.9748543569282477
+        ],
+        "point": 1.7603856119517016
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09887007471089079,
+        "nominal_interval_95": [
+          2.966493944425159,
+          3.354064637291851
+        ],
+        "point": 3.160279290858505
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.030570050358025062,
+        "nominal_interval_95": [
+          0.3545144122037066,
+          0.47434900960716486
+        ],
+        "point": 0.41443171090543574
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05906044283932672
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07854010941432837,
+        "nominal_interval_95": [
+          1.016360938292649,
+          1.3242381671968162
+        ],
+        "point": 1.1702995527447326
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11565931855209446,
+        "nominal_interval_95": [
+          5.34689073339511,
+          5.800275262119321
+        ],
+        "point": 5.5735829977572156
+      },
+      "alpha_CO_with_model_He": 2.5564746190285645,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07517336819042342,
+        "nominal_interval_95": [
+          2.1264594368185863,
+          2.4211390401250465
+        ],
+        "point": 2.2737992384718164
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11120719885190007,
+        "nominal_interval_95": [
+          1.4947132013334348,
+          1.930645420832883
+        ],
+        "point": 1.7126793110831589
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09891232656634662,
+        "nominal_interval_95": [
+          2.7979729431823506,
+          3.185709263322429
+        ],
+        "point": 2.9918411032523897
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03182409561926725,
+        "nominal_interval_95": [
+          0.345266257945073,
+          0.47001671277260065
+        ],
+        "point": 0.4076414853588368
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.057261226819175774
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07860112324994725,
+        "nominal_interval_95": [
+          0.9134698789888929,
+          1.221586282128686
+        ],
+        "point": 1.0675280805587894
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.1268753718843304,
+        "nominal_interval_95": [
+          4.8159463517502505,
+          5.3132978095368255
+        ],
+        "point": 5.064622080643538
+      },
+      "alpha_CO_with_model_He": 2.5144164938946942,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07787614019797084,
+        "nominal_interval_95": [
+          1.8873625274360777,
+          2.1926369970121233
+        ],
+        "point": 2.0399997622241006
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11865377181637803,
+        "nominal_interval_95": [
+          1.37198586880073,
+          1.8371086543209318
+        ],
+        "point": 1.604547261560831
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.10246860552364585,
+        "nominal_interval_95": [
+          2.4833717466264185,
+          2.8850486802791098
+        ],
+        "point": 2.684210213452764
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03516154285812064,
+        "nominal_interval_95": [
+          0.33152059287173236,
+          0.46935384087556525
+        ],
+        "point": 0.4004372168736488
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05142859726231602
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.0755040249176888,
+        "nominal_interval_95": [
+          0.7341033436561621,
+          1.0300791213335023
+        ],
+        "point": 0.8820912324948322
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14963598954539747,
+        "nominal_interval_95": [
+          4.439604997128341,
+          5.026178076146299
+        ],
+        "point": 4.73289153663732
+      },
+      "alpha_CO_with_model_He": 2.7918018306007846,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.08534748363083132,
+        "nominal_interval_95": [
+          1.7043131094869115,
+          2.0388752453197703
+        ],
+        "point": 1.8715941774033409
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1331895912075304,
+        "nominal_interval_95": [
+          1.3232404186785542,
+          1.8453436162120735
+        ],
+        "point": 1.584292017445314
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.11229932056688335,
+        "nominal_interval_95": [
+          2.2425172493248837,
+          2.6827305859470663
+        ],
+        "point": 2.462623917635975
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04142613107730683,
+        "nominal_interval_95": [
+          0.3646893707749142,
+          0.527079804597957
+        ],
+        "point": 0.4458845876864356
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03737204438481694
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.08869585625216535,
+        "nominal_interval_95": [
+          0.6498042609814965,
+          0.9974920174899846
+        ],
+        "point": 0.8236481392357405
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.19228314272637836,
+        "nominal_interval_95": [
+          4.311913079411956,
+          5.0656629988993584
+        ],
+        "point": 4.688788039155657
+      },
+      "alpha_CO_with_model_He": 2.9486303147025055,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09930865631121195,
+        "nominal_interval_95": [
+          1.6511167763491237,
+          2.0404067090890745
+        ],
+        "point": 1.845761742719099
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.16118695802947888,
+        "nominal_interval_95": [
+          1.2928258953196472,
+          1.9246787707952044
+        ],
+        "point": 1.6087523330574258
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.13066928462001576,
+        "nominal_interval_95": [
+          2.1725220741435836,
+          2.6847456698540455
+        ],
+        "point": 2.4286338719988145
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.05164282289979208,
+        "nominal_interval_95": [
+          0.3684003932969053,
+          0.5708402590640903
+        ],
+        "point": 0.4696203261804978
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.028625919152655825
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.007905593400590551,
+        "nominal_interval_95": [
+          0.07692702748876659,
+          0.10791695361908155
+        ],
+        "point": 0.09242199055392407
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11272322829830025,
+        "nominal_interval_95": [
+          5.609204686884095,
+          6.051079741813432
+        ],
+        "point": 5.830142214348763
+      },
+      "alpha_CO_with_model_He": 16.632590782616408,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.020962764718405327,
+        "nominal_interval_95": [
+          1.1271980137826014,
+          1.2093720514787505
+        ],
+        "point": 1.168285032630676
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09617159396385647,
+        "nominal_interval_95": [
+          2.798758265969273,
+          3.175750914307591
+        ],
+        "point": 2.987254590138432
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.027582585155796487,
+        "nominal_interval_95": [
+          1.4831552812928965,
+          1.591279015103619
+        ],
+        "point": 1.5372171481982577
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03717408342705986,
+        "nominal_interval_95": [
+          1.1480986990373496,
+          1.2938211060714242
+        ],
+        "point": 1.220959902554387
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05906044283932672
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.007976403011597497,
+        "nominal_interval_95": [
+          0.07496935306506855,
+          0.10623685287053072
+        ],
+        "point": 0.09060310296779964
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11565931855209446,
+        "nominal_interval_95": [
+          5.34689073339511,
+          5.800275262119321
+        ],
+        "point": 5.5735829977572156
+      },
+      "alpha_CO_with_model_He": 16.090937747657758,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.020808943406439923,
+        "nominal_interval_95": [
+          1.0672100270189904,
+          1.1487810851722347
+        ],
+        "point": 1.1079955560956125
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09764283432105489,
+        "nominal_interval_95": [
+          2.6806832740344584,
+          3.0634431845729937
+        ],
+        "point": 2.872063229303726
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.027380188692684115,
+        "nominal_interval_95": [
+          1.4042237197618292,
+          1.511554059437151
+        ],
+        "point": 1.4578888895994901
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03826139516340345,
+        "nominal_interval_95": [
+          1.1315890201297745,
+          1.281573689170316
+        ],
+        "point": 1.2065813546500452
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.057261226819175774
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.006718263882475334,
+        "nominal_interval_95": [
+          0.06842381712736548,
+          0.09475941154666878
+        ],
+        "point": 0.08159161433701713
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.1268753718843304,
+        "nominal_interval_95": [
+          4.8159463517502505,
+          5.3132978095368255
+        ],
+        "point": 5.064622080643538
+      },
+      "alpha_CO_with_model_He": 16.042274822804035,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.021800651480234263,
+        "nominal_interval_95": [
+          0.9520461994260474,
+          1.0375047532285657
+        ],
+        "point": 0.9947754763273066
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10414673038517196,
+        "nominal_interval_95": [
+          2.4397874629242207,
+          2.848042646034095
+        ],
+        "point": 2.643915054479158
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.02868506773715034,
+        "nominal_interval_95": [
+          1.252692367665852,
+          1.365137833195481
+        ],
+        "point": 1.3089151004306665
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03606469231352334,
+        "nominal_interval_95": [
+          1.1345791551022775,
+          1.275952748971289
+        ],
+        "point": 1.2052659520367832
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05142859726231602
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.004032966729815677,
+        "nominal_interval_95": [
+          0.05183488657214974,
+          0.06764411615302719
+        ],
+        "point": 0.05973950136258847
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14963598954539747,
+        "nominal_interval_95": [
+          4.439604997128341,
+          5.026178076146299
+        ],
+        "point": 4.73289153663732
+      },
+      "alpha_CO_with_model_He": 19.333280305363452,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.02318634929425375,
+        "nominal_interval_95": [
+          0.832324754493892,
+          0.9232152437273667
+        ],
+        "point": 0.8777699991106294
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11595794355324766,
+        "nominal_interval_95": [
+          2.3451683749430776,
+          2.7997235136718084
+        ],
+        "point": 2.572445944307443
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.030508354334544394,
+        "nominal_interval_95": [
+          1.0951641506498577,
+          1.2147568996412719
+        ],
+        "point": 1.1549605251455648
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03013176257063555,
+        "nominal_interval_95": [
+          1.2272472930089866,
+          1.345363802285878
+        ],
+        "point": 1.2863055476474323
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03737204438481694
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.0036990576917316272,
+        "nominal_interval_95": [
+          0.04216451934078948,
+          0.05666482549237746
+        ],
+        "point": 0.04941467241658347
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.19228314272637836,
+        "nominal_interval_95": [
+          4.311913079411956,
+          5.0656629988993584
+        ],
+        "point": 4.688788039155657
+      },
+      "alpha_CO_with_model_He": 22.66865929399645,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.026266999918681675,
+        "nominal_interval_95": [
+          0.7998416037427251,
+          0.9028082434239572
+        ],
+        "point": 0.8513249235833411
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.14594185104425228,
+        "nominal_interval_95": [
+          2.3111048159785526,
+          2.8831968720720216
+        ],
+        "point": 2.597150844025287
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.034561841998265376,
+        "nominal_interval_95": [
+          1.0524231628193748,
+          1.1879055834525751
+        ],
+        "point": 1.120164373135975
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.0340205244507273,
+        "nominal_interval_95": [
+          1.2887456072257046,
+          1.4221060630725557
+        ],
+        "point": 1.3554258351491302
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 0.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.028625919152655825
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.04250479911242364,
+        "nominal_interval_95": [
+          0.34350944082908463,
+          0.5101282533497853
+        ],
+        "point": 0.42681884708943496
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11012371681361847,
+        "nominal_interval_95": [
+          5.6160011139953845,
+          6.047686083904768
+        ],
+        "point": 5.831843598950076
+      },
+      "alpha_CO_with_model_He": 4.668713697685748,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.034110244051110315,
+        "nominal_interval_95": [
+          1.4475921200158548,
+          1.581304276696207
+        ],
+        "point": 1.514448198356031
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09621509275165943,
+        "nominal_interval_95": [
+          2.450208199393705,
+          2.8273713629802097
+        ],
+        "point": 2.6387897811869574
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.0448819000672504,
+        "nominal_interval_95": [
+          1.9047264737050722,
+          2.080663521968694
+        ],
+        "point": 1.992694997836883
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04273926840647698,
+        "nominal_interval_95": [
+          0.5854282761711742,
+          0.7529662083245641
+        ],
+        "point": 0.6691972422478691
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.06021267832182645
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.042750955265639906,
+        "nominal_interval_95": [
+          0.3303189213297254,
+          0.49790266597103383
+        ],
+        "point": 0.4141107936503796
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.112925932749618,
+        "nominal_interval_95": [
+          5.353618154937529,
+          5.796287811316031
+        ],
+        "point": 5.57495298312678
+      },
+      "alpha_CO_with_model_He": 4.557743657909871,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.0340618977258144,
+        "nominal_interval_95": [
+          1.3676709214657548,
+          1.5011935605509472
+        ],
+        "point": 1.434432241008351
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09772670709416079,
+        "nominal_interval_95": [
+          2.3514308585160966,
+          2.734519550325207
+        ],
+        "point": 2.5429752044206517
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.044818286481334735,
+        "nominal_interval_95": [
+          1.7995670019286247,
+          1.975254684935457
+        ],
+        "point": 1.887410843432041
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.044306396523734054,
+        "nominal_interval_95": [
+          0.5719093582331157,
+          0.7455904326061532
+        ],
+        "point": 0.6587498954196345
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05847797445044698
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.03607150287396069,
+        "nominal_interval_95": [
+          0.293191903968441,
+          0.43459219523436693
+        ],
+        "point": 0.363892049601404
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.12389149151191578,
+        "nominal_interval_95": [
+          4.813006663336251,
+          5.298661310062961
+        ],
+        "point": 5.055833986699606
+      },
+      "alpha_CO_with_model_He": 4.63858887989146,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.03574210517696618,
+        "nominal_interval_95": [
+          1.2127841410722542,
+          1.3528931933659616
+        ],
+        "point": 1.2828386672191079
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10434672441450638,
+        "nominal_interval_95": [
+          2.1414457374556894,
+          2.5504848971605547
+        ],
+        "point": 2.345965317308122
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.047029085759166034,
+        "nominal_interval_95": [
+          1.5957686066740187,
+          1.7801226228499494
+        ],
+        "point": 1.687945614761984
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04320376119283943,
+        "nominal_interval_95": [
+          0.5817065105815139,
+          0.7510652544574444
+        ],
+        "point": 0.6663858825194792
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05271544476323875
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.021212714055329613,
+        "nominal_interval_95": [
+          0.22411167791075864,
+          0.30726551700765076
+        ],
+        "point": 0.2656885974592047
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14579160040268135,
+        "nominal_interval_95": [
+          4.426311165359648,
+          4.997814238938158
+        ],
+        "point": 4.712062702148903
+      },
+      "alpha_CO_with_model_He": 5.658446867638392,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.03883871643032053,
+        "nominal_interval_95": [
+          1.0664485729623805,
+          1.2186963413692369
+        ],
+        "point": 1.1425724571658087
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1159771525386114,
+        "nominal_interval_95": [
+          2.060641693502265,
+          2.5152721314536217
+        ],
+        "point": 2.2879569124779433
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.05110357425042173,
+        "nominal_interval_95": [
+          1.4032218065294477,
+          1.603547817591101
+        ],
+        "point": 1.5033848120602744
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03657367577915297,
+        "nominal_interval_95": [
+          0.6810128377253291,
+          0.8243816467796088
+        ],
+        "point": 0.7526972422524689
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03900910838474669
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.021392484744645387,
+        "nominal_interval_95": [
+          0.18858799449831617,
+          0.2724465346973261
+        ],
+        "point": 0.23051726459782113
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.18844445464868256,
+        "nominal_interval_95": [
+          4.332127948523198,
+          5.070830210746033
+        ],
+        "point": 4.701479079634615
+      },
+      "alpha_CO_with_model_He": 6.384853891546939,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.04465954761632743,
+        "nominal_interval_95": [
+          1.031049767663475,
+          1.2061151943194783
+        ],
+        "point": 1.1185824809914766
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1458412431121983,
+        "nominal_interval_95": [
+          2.046150534914733,
+          2.61784820791455
+        ],
+        "point": 2.3319993714146414
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.05876256265306241,
+        "nominal_interval_95": [
+          1.3566444311361514,
+          1.586993676736156
+        ],
+        "point": 1.4718190539361538
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.042918151226715516,
+        "nominal_interval_95": [
+          0.7210313870868575,
+          0.8892705398955824
+        ],
+        "point": 0.80515096349122
+      },
+      "model": "clump_sigma1",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03105276350079337
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.05109108752074697,
+        "nominal_interval_95": [
+          0.6463648557441549,
+          0.8466419188254831
+        ],
+        "point": 0.746503387284819
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11012371681361847,
+        "nominal_interval_95": [
+          5.6160011139953845,
+          6.047686083904768
+        ],
+        "point": 5.831843598950076
+      },
+      "alpha_CO_with_model_He": 3.3225836964010647,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05377080516655178,
+        "nominal_interval_95": [
+          1.7796524096380972,
+          1.9904339658909804
+        ],
+        "point": 1.8850431877645388
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1023316378355267,
+        "nominal_interval_95": [
+          2.0699613249111466,
+          2.4711013452264114
+        ],
+        "point": 2.270531335068779
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.0707510594296734,
+        "nominal_interval_95": [
+          2.3416479074185492,
+          2.618992060382869
+        ],
+        "point": 2.480319983900709
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.030991513824211284,
+        "nominal_interval_95": [
+          0.4607325626027817,
+          0.58221929679369
+        ],
+        "point": 0.5214759296982359
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.06021267832182645
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.05105602448793648,
+        "nominal_interval_95": [
+          0.6211553789895576,
+          0.8212949949822685
+        ],
+        "point": 0.7212251869859131
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.112925932749618,
+        "nominal_interval_95": [
+          5.353618154937529,
+          5.796287811316031
+        ],
+        "point": 5.57495298312678
+      },
+      "alpha_CO_with_model_He": 3.2535165533753982,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05381539858031159,
+        "nominal_interval_95": [
+          1.6778755630557398,
+          1.8888319254905614
+        ],
+        "point": 1.7833537442731506
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10402344127133514,
+        "nominal_interval_95": [
+          1.9924307138696453,
+          2.400202603653279
+        ],
+        "point": 2.196316658761462
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.07080973497409421,
+        "nominal_interval_95": [
+          2.2077310040207103,
+          2.48530516511916
+        ],
+        "point": 2.346518084569935
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03212255743176088,
+        "nominal_interval_95": [
+          0.44939280813057997,
+          0.5753132332630826
+        ],
+        "point": 0.5123530206968313
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05847797445044698
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.047883462225340435,
+        "nominal_interval_95": [
+          0.5477691304494153,
+          0.7354723023727497
+        ],
+        "point": 0.6416207164110825
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.12389149151191578,
+        "nominal_interval_95": [
+          4.813006663336251,
+          5.298661310062961
+        ],
+        "point": 5.055833986699606
+      },
+      "alpha_CO_with_model_He": 3.2662003137409963,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.05612943065333085,
+        "nominal_interval_95": [
+          1.4826892727053682,
+          1.702716640866425
+        ],
+        "point": 1.5927029567858966
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11119684205436522,
+        "nominal_interval_95": [
+          1.8202625214600139,
+          2.2561541423131257
+        ],
+        "point": 2.03820833188657
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.07385451401754058,
+        "nominal_interval_95": [
+          1.950906937770221,
+          2.24041663271898
+        ],
+        "point": 2.0956617852446007
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03444348433064391,
+        "nominal_interval_95": [
+          0.44653358690090145,
+          0.5815520454770255
+        ],
+        "point": 0.5140428161889635
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05271544476323875
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.04312391580092235,
+        "nominal_interval_95": [
+          0.4153807295467806,
+          0.5844264794863963
+        ],
+        "point": 0.49990360451658844
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14579160040268135,
+        "nominal_interval_95": [
+          4.426311165359648,
+          4.997814238938158
+        ],
+        "point": 4.712062702148903
+      },
+      "alpha_CO_with_model_He": 3.782031579151561,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.061261960814332744,
+        "nominal_interval_95": [
+          1.3168214831021148,
+          1.556968369494299
+        ],
+        "point": 1.436894926298207
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.12393370653647118,
+        "nominal_interval_95": [
+          1.7528036279229555,
+          2.2386237575459225
+        ],
+        "point": 1.995713692734439
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.08060784317675362,
+        "nominal_interval_95": [
+          1.7326598461869933,
+          2.0486425914398674
+        ],
+        "point": 1.8906512188134303
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04060925101735063,
+        "nominal_interval_95": [
+          0.4981310187958198,
+          0.6573192827838342
+        ],
+        "point": 0.577725150789827
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03900910838474669
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.04900141205750656,
+        "nominal_interval_95": [
+          0.35537579085652665,
+          0.5474613261219523
+        ],
+        "point": 0.4514185584892395
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.18844445464868256,
+        "nominal_interval_95": [
+          4.332127948523198,
+          5.070830210746033
+        ],
+        "point": 4.701479079634615
+      },
+      "alpha_CO_with_model_He": 4.124243363820829,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07092473978161085,
+        "nominal_interval_95": [
+          1.2759251055856993,
+          1.553950085529614
+        ],
+        "point": 1.4149375955576566
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1539342388181291,
+        "nominal_interval_95": [
+          1.7361971277874726,
+          2.3396193439545385
+        ],
+        "point": 2.0379082358710057
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09332202602843535,
+        "nominal_interval_95": [
+          1.6788488231390777,
+          2.0446711651705445
+        ],
+        "point": 1.861759994154811
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.05064968106431844,
+        "nominal_interval_95": [
+          0.5160709093796558,
+          0.7146176591517841
+        ],
+        "point": 0.61534428426572
+      },
+      "model": "clump_sigma2",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03105276350079337
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07901559777093214,
+        "nominal_interval_95": [
+          1.0632599954220328,
+          1.3730011386840868
+        ],
+        "point": 1.2181305670530598
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11012371681361847,
+        "nominal_interval_95": [
+          5.6160011139953845,
+          6.047686083904768
+        ],
+        "point": 5.831843598950076
+      },
+      "alpha_CO_with_model_He": 2.59245521494374,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07473692585334497,
+        "nominal_interval_95": [
+          2.2535568205171446,
+          2.546525569862257
+        ],
+        "point": 2.4000411951897007
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10858862994654817,
+        "nominal_interval_95": [
+          1.5454394234454352,
+          1.971106852835904
+        ],
+        "point": 1.7582731381406695
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09833806033334865,
+        "nominal_interval_95": [
+          2.9652063427857165,
+          3.350691539292443
+        ],
+        "point": 3.1579489410390797
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.030596915630988517,
+        "nominal_interval_95": [
+          0.3537413079862294,
+          0.47368121725970436
+        ],
+        "point": 0.41371126262296687
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.06021267832182645
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.0788343053500183,
+        "nominal_interval_95": [
+          1.0164623714407872,
+          1.3254928484128587
+        ],
+        "point": 1.170977609926823
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.112925932749618,
+        "nominal_interval_95": [
+          5.353618154937529,
+          5.796287811316031
+        ],
+        "point": 5.57495298312678
+      },
+      "alpha_CO_with_model_He": 2.5528137925088092,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07471500005181494,
+        "nominal_interval_95": [
+          2.1254173228369906,
+          2.4183001230401056
+        ],
+        "point": 2.271858722938548
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11031853727607183,
+        "nominal_interval_95": [
+          1.4942294438499202,
+          1.926678109972122
+        ],
+        "point": 1.710453776911021
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.09830921059449327,
+        "nominal_interval_95": [
+          2.796601740574987,
+          3.181973846105401
+        ],
+        "point": 2.989287793340194
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.031859302611408465,
+        "nominal_interval_95": [
+          0.34457490450797634,
+          0.46946337074469746
+        ],
+        "point": 0.4070191376263369
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05847797445044698
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07843115768493011,
+        "nominal_interval_95": [
+          0.909100882520262,
+          1.216551020645188
+        ],
+        "point": 1.062825951582725
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.12389149151191578,
+        "nominal_interval_95": [
+          4.813006663336251,
+          5.298661310062961
+        ],
+        "point": 5.055833986699606
+      },
+      "alpha_CO_with_model_He": 2.5159002508839743,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.07727125000478803,
+        "nominal_interval_95": [
+          1.8807610494476779,
+          2.183664349466447
+        ],
+        "point": 2.0322126994570624
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11760678637463332,
+        "nominal_interval_95": [
+          1.3705534819136467,
+          1.8315720845022094
+        ],
+        "point": 1.601062783207928
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.10167269737472107,
+        "nominal_interval_95": [
+          2.474685591378523,
+          2.8732425650874296
+        ],
+        "point": 2.6739640782329763
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03521584042198398,
+        "nominal_interval_95": [
+          0.33167037120376286,
+          0.4697164656579401
+        ],
+        "point": 0.4006934184308515
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05271544476323875
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.07554418928672071,
+        "nominal_interval_95": [
+          0.7288013281530371,
+          1.0249345501569822
+        ],
+        "point": 0.8768679391550097
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14579160040268135,
+        "nominal_interval_95": [
+          4.426311165359648,
+          4.997814238938158
+        ],
+        "point": 4.712062702148903
+      },
+      "alpha_CO_with_model_He": 2.793752246948197,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.08458122800123323,
+        "nominal_interval_95": [
+          1.6960321423388516,
+          2.0275905561036858
+        ],
+        "point": 1.8618113492212687
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.13153812539325313,
+        "nominal_interval_95": [
+          1.3152205758791506,
+          1.830850027420703
+        ],
+        "point": 1.5730353016499268
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.11129108947530691,
+        "nominal_interval_95": [
+          2.2316212399195416,
+          2.667882310662745
+        ],
+        "point": 2.4497517752911433
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.04161038559166134,
+        "nominal_interval_95": [
+          0.3646315340091736,
+          0.5277442455284861
+        ],
+        "point": 0.44618788976882984
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03900910838474669
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.08981677992406349,
+        "nominal_interval_95": [
+          0.6548960645589053,
+          1.006977841861234
+        ],
+        "point": 0.8309369532100697
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.18844445464868256,
+        "nominal_interval_95": [
+          4.332127948523198,
+          5.070830210746033
+        ],
+        "point": 4.701479079634615
+      },
+      "alpha_CO_with_model_He": 2.920154111638323,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09845680549430583,
+        "nominal_interval_95": [
+          1.6511372711569015,
+          2.0370879486945803
+        ],
+        "point": 1.8441126099257408
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.1604653534776312,
+        "nominal_interval_95": [
+          1.2966439057668153,
+          1.9256680913991295
+        ],
+        "point": 1.6111559985829724
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.1295484282819814,
+        "nominal_interval_95": [
+          2.1725490409959223,
+          2.6803788798612898
+        ],
+        "point": 2.426463960428606
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.05161307129555056,
+        "nominal_interval_95": [
+          0.3642441522803628,
+          0.566567391758921
+        ],
+        "point": 0.4654057720196419
+      },
+      "model": "clump_sigma4",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03105276350079337
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.007910389814303696,
+        "nominal_interval_95": [
+          0.07688315824508965,
+          0.10789188631716012
+        ],
+        "point": 0.09238752228112489
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.11012371681361847,
+        "nominal_interval_95": [
+          5.6160011139953845,
+          6.047686083904768
+        ],
+        "point": 5.831843598950076
+      },
+      "alpha_CO_with_model_He": 16.632466511821672,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.020945437484223655,
+        "nominal_interval_95": [
+          1.1267875440736728,
+          1.2088936590118295
+        ],
+        "point": 1.1678406015427512
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09440371151410185,
+        "nominal_interval_95": [
+          2.7987960904487923,
+          3.1688586395840717
+        ],
+        "point": 2.983827365016432
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.02755978616345218,
+        "nominal_interval_95": [
+          1.4826151895706223,
+          1.5906495513313548
+        ],
+        "point": 1.5366323704509885
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03719871084889035,
+        "nominal_interval_95": [
+          1.1480471844369644,
+          1.2938661309646147
+        ],
+        "point": 1.2209566577007895
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        0.5,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.06021267832182645
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.007973229620428027,
+        "nominal_interval_95": [
+          0.07491260901369465,
+          0.1061676691257725
+        ],
+        "point": 0.09054013906973357
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.112925932749618,
+        "nominal_interval_95": [
+          5.353618154937529,
+          5.796287811316031
+        ],
+        "point": 5.57495298312678
+      },
+      "alpha_CO_with_model_He": 16.0947889217695,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.020783436848391908,
+        "nominal_interval_95": [
+          1.0667550285061655,
+          1.1482261009518617
+        ],
+        "point": 1.1074905647290136
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.09575448972312588,
+        "nominal_interval_95": [
+          2.6807371186959457,
+          3.056094718410599
+        ],
+        "point": 2.8684159185532723
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.027346627432094612,
+        "nominal_interval_95": [
+          1.4036250375081123,
+          1.510823817041923
+        ],
+        "point": 1.4572244272750177
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.038259931083796106,
+        "nominal_interval_95": [
+          1.1316958204955363,
+          1.2816747503440171
+        ],
+        "point": 1.2066852854197767
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        1.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05847797445044698
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.006649016118293396,
+        "nominal_interval_95": [
+          0.06796129679306846,
+          0.09402543997677858
+        ],
+        "point": 0.08099336838492352
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.12389149151191578,
+        "nominal_interval_95": [
+          4.813006663336251,
+          5.298661310062961
+        ],
+        "point": 5.055833986699606
+      },
+      "alpha_CO_with_model_He": 16.098645182565917,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.021670350921116962,
+        "nominal_interval_95": [
+          0.9484775720196097,
+          1.033425347630388
+        ],
+        "point": 0.9909514598249989
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.10198961054525914,
+        "nominal_interval_95": [
+          2.4365876421621695,
+          2.836386915499585
+        ],
+        "point": 2.6364872788308773
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.02851361963304863,
+        "nominal_interval_95": [
+          1.2479968052889603,
+          1.3597701942505107
+        ],
+        "point": 1.3038834997697355
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03593735759560307,
+        "nominal_interval_95": [
+          1.1363521076603968,
+          1.277226549435161
+        ],
+        "point": 1.2067893285477789
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        2.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.05271544476323875
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.004012302740419226,
+        "nominal_interval_95": [
+          0.051468626985583896,
+          0.06719685372802726
+        ],
+        "point": 0.05933274035680558
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.14579160040268135,
+        "nominal_interval_95": [
+          4.426311165359648,
+          4.997814238938158
+        ],
+        "point": 4.712062702148903
+      },
+      "alpha_CO_with_model_He": 19.37342303853052,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.023042402336636257,
+        "nominal_interval_95": [
+          0.8284403834356349,
+          0.9187666005952491
+        ],
+        "point": 0.873603492015442
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.11300655892405845,
+        "nominal_interval_95": [
+          2.334114904705845,
+          2.7771006156881537
+        ],
+        "point": 2.5556077601969993
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.030318950442942454,
+        "nominal_interval_95": [
+          1.0900531360995196,
+          1.2089034218358539
+        ],
+        "point": 1.1494782789676867
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.03014994989162458,
+        "nominal_interval_95": [
+          1.2281124600469173,
+          1.3463002636220858
+        ],
+        "point": 1.2872063618345015
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        3.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03900910838474669
+    },
+    {
+      "W12": {
+        "nominal_SE": 0.0037272295298273798,
+        "nominal_interval_95": [
+          0.042391897546756645,
+          0.05700263730367997
+        ],
+        "point": 0.04969726742521831
+      },
+      "all_sampled_gas_Sigma_sky": {
+        "nominal_SE": 0.18844445464868256,
+        "nominal_interval_95": [
+          4.332127948523198,
+          5.070830210746033
+        ],
+        "point": 4.701479079634615
+      },
+      "alpha_CO_with_model_He": 22.564427518017432,
+      "known_H2_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.026400838509589693,
+        "nominal_interval_95": [
+          0.8005110519027032,
+          0.9040023388602949
+        ],
+        "point": 0.8522566953814991
+      },
+      "known_HI_hydrogen_only_Sigma_sky": {
+        "nominal_SE": 0.14303916741427758,
+        "nominal_interval_95": [
+          2.316608306731406,
+          2.877321842995374
+        ],
+        "point": 2.59696507486339
+      },
+      "known_molecular_gas_with_model_He_Sigma_sky": {
+        "nominal_SE": 0.034737945407354844,
+        "nominal_interval_95": [
+          1.0533040156614515,
+          1.1894767616582826
+        ],
+        "point": 1.121390388659867
+      },
+      "log10_alpha_CO_with_model_He": {
+        "nominal_SE": 0.034061504147116686,
+        "nominal_interval_95": [
+          1.2866637713843667,
+          1.420184867641064
+        ],
+        "point": 1.3534243195127154
+      },
+      "model": "no_clump_sigma2",
+      "region_kpc": [
+        4.0,
+        6.0
+      ],
+      "rotation_deg": 90.0,
+      "unknown_or_unmatched_gas_mass_fraction": 0.03105276350079337
+    }
+  ],
+  "uncertainties": "Qualified component only. Missing H2/light unbounded. Nominal first-stage intervals uncalibrated; physical errors excluded."
+}

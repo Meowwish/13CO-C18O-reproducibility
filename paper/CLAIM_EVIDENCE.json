@@ -1,0 +1,215 @@
+{
+  "all_NH_and_Uniform_off_SFR_intervals_contain_zero": true,
+  "exact_observation_model_footprints_verified": true,
+  "numeric_macros": {
+    "CenterEighteen": {
+      "locator": "2-6kpc/clump_sigma2/rotation0/centralfraction/line2",
+      "printed": "3.63",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json",
+      "value": 3.634364000991433
+    },
+    "CenterThirteen": {
+      "locator": "2-6kpc/clump_sigma2/rotation0/centralfraction/line1",
+      "printed": "3.65",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json",
+      "value": 3.650305641721781
+    },
+    "CenterTwelve": {
+      "locator": "2-6kpc/clump_sigma2/rotation0/centralfraction/line0",
+      "printed": "4.08",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json",
+      "value": 4.078854322615849
+    },
+    "DeficitThirteen": {
+      "locator": "2-6kpc/aligned100km_s/observeddividedbymodel/clump_sigma2/rotation0/line1",
+      "printed": "17.5",
+      "supporting_tables": [
+        "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+        "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json"
+      ],
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+      "value": 17.526406878356017
+    },
+    "DeficitTwelve": {
+      "locator": "2-6kpc/aligned100km_s/observeddividedbymodel/clump_sigma2/rotation0/line0",
+      "printed": "16.0",
+      "supporting_tables": [
+        "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+        "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json"
+      ],
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+      "value": 15.950212452855988
+    },
+    "DiskModelAlpha": {
+      "locator": "clump_sigma2/rotation0/2-6kpc/alpha_CO_with_model_He",
+      "printed": "3.25",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/model_gas_decomposition.json",
+      "value": 3.253127901480351
+    },
+    "DiskModelHighPercent": {
+      "locator": "ratio_of_model_and_observed_point_ratios_percent",
+      "printed": "60",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+      "value": 60.4396750034877
+    },
+    "DiskModelMolSigma": {
+      "locator": "clump_sigma2/rotation0/2-6kpc/Sigma_mol_sky_with_model_He",
+      "printed": "2.10",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/model_gas_decomposition.json",
+      "value": 2.1038462389611894
+    },
+    "DiskModelThirteenEighteen": {
+      "locator": "2-6kpc/clump_sigma2/rotation0/CO13_to_18",
+      "printed": "8.94",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json",
+      "value": 8.93505035889056
+    },
+    "DiskModelTwelveThirteen": {
+      "locator": "2-6kpc/clump_sigma2/rotation0/CO12_to_13",
+      "printed": "10.23",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/disk_only_benchmark_envfix_20261124/model_three_line_profiles.json",
+      "value": 10.226607799181954
+    },
+    "DiskObsThirteenEighteen": {
+      "locator": "33arcsec/2-6kpc/100km_s/affine/block4/CO13_to_18",
+      "printed": "5.57",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+      "value": 5.569102753852079
+    },
+    "DiskObsTwelveThirteen": {
+      "locator": "2-6kpc/aligned100km_s/affine/block4/CO12_to_13",
+      "printed": "9.31",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/stacking_results.json",
+      "value": 9.306902903779129
+    },
+    "ExchangeHi": {
+      "locator": "exchange_actual/percent_interval_95",
+      "printed": "23.8",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 23.783226620555364
+    },
+    "ExchangeLo": {
+      "locator": "exchange_actual/percent_interval_95",
+      "printed": "16.0",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 16.010572474807528
+    },
+    "ExchangePercent": {
+      "locator": "exchange_actual/percent_response(magnitude)",
+      "printed": "19.8",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 19.83389747074682
+    },
+    "OuterFull": {
+      "locator": "Full/outer_8_15_slope_dex_kpc/point",
+      "printed": "0.039",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": 0.03909612350580042
+    },
+    "OuterFullHi": {
+      "locator": "Full/outer_8_15_slope_dex_kpc/interval_95",
+      "printed": "0.065",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": 0.06520955201451117
+    },
+    "OuterFullLo": {
+      "locator": "Full/outer_8_15_slope_dex_kpc/interval_95",
+      "printed": "0.013",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": 0.012982694997089657
+    },
+    "OuterUniform": {
+      "locator": "Uniform_exchange_off/outer_8_15_slope_dex_kpc/point",
+      "printed": "0.021",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": 0.02105292183078335
+    },
+    "OuterUniformHi": {
+      "locator": "Uniform_exchange_off/outer_8_15_slope_dex_kpc/interval_95",
+      "printed": "0.045",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": 0.044700615231033455
+    },
+    "OuterUniformLo": {
+      "locator": "Uniform_exchange_off/outer_8_15_slope_dex_kpc/interval_95",
+      "printed": "-0.003",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/radial_covariance_and_shapes.json",
+      "value": -0.0025947715694667577
+    },
+    "PatternPercent": {
+      "locator": "actual_minus_uniform_on/percent_response",
+      "printed": "7.4",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 7.3987456175756305
+    },
+    "RFull": {
+      "locator": "global/Full/full_field/log_R_W",
+      "printed": "9.33",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/profiles.json",
+      "value": 9.333269967944737
+    },
+    "RRemoved": {
+      "locator": "global/Source_removed/full_field/log_R_W",
+      "printed": "7.10",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/profiles.json",
+      "value": 7.10485747162806
+    },
+    "SFRFullOne": {
+      "locator": "Full/radius_only/1Myr",
+      "printed": "-0.059",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/SFR_controls.json",
+      "value": -0.05935113395321476
+    },
+    "SFRFullTen": {
+      "locator": "Full/radius_only/10Myr",
+      "printed": "-0.055",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/SFR_controls.json",
+      "value": -0.05478604254395446
+    },
+    "SourceHi": {
+      "locator": "remove_old_population/percent_interval_95",
+      "printed": "-19.5",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": -19.48633629955512
+    },
+    "SourceLo": {
+      "locator": "remove_old_population/percent_interval_95",
+      "printed": "-28.0",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": -28.026355457177655
+    },
+    "SourcePercent": {
+      "locator": "remove_old_population/percent_response(magnitude)",
+      "printed": "23.9",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 23.876010272607505
+    },
+    "UniformAvail": {
+      "locator": "global/Uniform_exchange_off/full_field/log_R_availability",
+      "printed": "8.22",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/profiles.json",
+      "value": 8.222188148129527
+    },
+    "UniformExchangePercent": {
+      "locator": "exchange_uniform/percent_response",
+      "printed": "27.2",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/controls.json",
+      "value": 27.222737497921944
+    },
+    "UniformLine": {
+      "locator": "global/Uniform_exchange_off/full_field/log_R_W",
+      "printed": "6.83",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/profiles.json",
+      "value": 6.830773468994975
+    },
+    "UniformMol": {
+      "locator": "global/Uniform_exchange_off/full_field/log_R_molecular",
+      "printed": "9.14",
+      "table": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/conditional_reference_20261124/profiles.json",
+      "value": 9.140088374415216
+    }
+  },
+  "observational_systematic_uncertainties_included": false,
+  "observed_disk_C18O_Fieller_reference_bounded": true,
+  "scope": "Nativeglobalfive-common1904/outer1911andobservationalFull1875areseparateestimands. Cross-bin/pairedcovariance retained. No literal13C/18O versusavailability confusion."
+}

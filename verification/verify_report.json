@@ -1,0 +1,32 @@
+{
+  "bundle_payload_files_verified": 15,
+  "inventory": "Verified 188 candidate files.",
+  "inventory_sha256": "892a2df3cc4920bb301a3e7ae1310f05bc69d7c44468950042281f43d6b2208e",
+  "level_1": {
+    "PNGs_byte_identical": 4,
+    "current_velocity_aligned_observations": true,
+    "files_verified": 188,
+    "independent_chemistry_recomputed": false,
+    "passed": true,
+    "physical_accuracy_claim": false,
+    "tables_byte_identical": 3
+  },
+  "level_2_independent_replay": {
+    "chemistry_calls": 0,
+    "independent_scalar_estimates": 2075,
+    "inputs": "Archived direct labels,original inverse probabilities,strata,kernels and fixed SFR predictors.",
+    "maximum_absolute_difference": 1.4682699500667695e-14,
+    "old_statistical_code_imported": false,
+    "passed": true,
+    "scope": "Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.",
+    "surrogate_predictions": 0
+  },
+  "level_2_submission_diagnostics": {
+    "passed": true,
+    "values_compared": 420
+  },
+  "levels_3_and_4": "not executed: source provided, portable rerun not verified",
+  "physical_accuracy_claim": false,
+  "python_sources_parsed": 99,
+  "release": "direct-reference-20261201"
+}

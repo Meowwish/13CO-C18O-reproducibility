@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite the associated manuscript when using these reproduction materials."
-title: "Reproduction materials for From stellar enrichment to 13CO/C18O line ratios"
+title: "Reproduction materials for Stellar enrichment changes global 13CO/C18O emission, but spatial trends require a chemical and radiative interpretation"
 type: software
-version: "2026.11.09"
-date-released: "2026-11-09"
+version: "direct-reference-20261201"
+date-released: "2026-12-01"
 authors:
   - family-names: Zhang
     given-names: Chuhan

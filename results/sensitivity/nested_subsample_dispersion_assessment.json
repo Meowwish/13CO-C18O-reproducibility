@@ -1,0 +1,37 @@
+{
+  "audit_exit_status": 0,
+  "audit_job": "184999383.gadi-pbs",
+  "client_date": "2026-11-24",
+  "cloud_integrations": 0,
+  "coverage_rows": 30,
+  "estimates_replayed": 5838,
+  "finding": "Independent numerical replay passes,but512-draw subset SFR slopes differ substantially from2048-parent slopes under identical sigma2 physics. Successful-domain changes have comparatively smaller,unestablished effects in the checked Full contrasts.",
+  "fixed_sigma2_successful_domains": {
+    "parent_native": 1940,
+    "parent_previous": 1798,
+    "subset_current": 445,
+    "subset_native": 486,
+    "subset_previous": 455
+  },
+  "independent_audit_complete": true,
+  "interpretation": "Do not promote standalone NH-conditioned significance or attribute parent/subset shifts to dispersion physics. Several variance estimates are concentrated in sparse2/3-draw strata;normal-interval adequacy requires calibration. Paired-dispersion intervals cannot be directly validated with a sigma2-only parent.",
+  "next_folder": "/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/sampling_calibration_20261123",
+  "next_job": "185001221.gadi-pbs",
+  "output_hashes_verified": 11,
+  "physics": "Under adopted native shielding,source-removal and exchange responses keep their directions at sigma1/2/4 in the completed survey. Exact amplitudes,outer control significance and SFR implications remain conditional on sampling precision,successful-state domain and physical prescription.",
+  "production_approved": false,
+  "review_sha256": "e450668058ff529d2dcbb5bf7804820825d662b8804e9a75b0deeb383a9b82a1",
+  "source_reference_bitwise_reproduced": true,
+  "surrogate_training": false,
+  "visual_review": {
+    "figures": [
+      "radial_sigma_response",
+      "global_sigma_response",
+      "SFR_sigma_response",
+      "SFR_reference_domains"
+    ],
+    "inspected": true,
+    "legible": true,
+    "scope": "Diagnostic figures;not final paper plots. Intervals exclude unknown light and model uncertainty."
+  }
+}

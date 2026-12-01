@@ -1,0 +1,19 @@
+{
+  "disk_path_literal_only_change": {
+    "observational_bridge_unitfix_20261125/model_gas_decomposition.json": "results/bridge/model_gas_decomposition.json"
+  },
+  "module_data_locations_package_relative": true,
+  "numeric_or_plot_logic_changed": false,
+  "source_build_sha256": "432731298c96d2a0175d4c2a849d25ed36a612b16ae4a7ed2b71d7e0f61c518a",
+  "unchanged_function_AST": [
+    "aligned_observations",
+    "arrays",
+    "load",
+    "manuscript_numbers",
+    "plot_reference",
+    "save",
+    "select",
+    "sha",
+    "store"
+  ]
+}

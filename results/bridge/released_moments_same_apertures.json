@@ -1,0 +1,61 @@
+{
+  "rare_line_detection_selection": false,
+  "rows": [
+    {
+      "mean_W13_W18": [
+        1.519729597558488,
+        0.2978721158613018
+      ],
+      "ratio_of_sums": 5.101953209565005,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "mean_W13_W18": [
+        1.4162946820396842,
+        0.27180126249027864
+      ],
+      "ratio_of_sums": 5.210773007687336,
+      "region_kpc": [
+        1.0,
+        6.0
+      ]
+    },
+    {
+      "mean_W13_W18": [
+        1.147562506642868,
+        0.20716649841182047
+      ],
+      "ratio_of_sums": 5.539324724027824,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "mean_W13_W18": [
+        0.9463509190516719,
+        0.16874699005087812
+      ],
+      "ratio_of_sums": 5.6081054765263785,
+      "region_kpc": [
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "mean_W13_W18": [
+        0.8578312297329922,
+        0.14921221156426065
+      ],
+      "ratio_of_sums": 5.749068529579118,
+      "region_kpc": [
+        4.0,
+        6.0
+      ]
+    }
+  ],
+  "scope": "Same original spatial support; survey CO-prior velocity mask differs from a global broad integral."
+}

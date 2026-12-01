@@ -1,0 +1,158 @@
+\begin{thebibliography}{}
+\makeatletter
+\relax
+\def\mn@urlcharsother{\let\do\@makeother \do\$\do\&\do\#\do\^\do\_\do\%\do\~}
+\def\mn@doi{\begingroup\mn@urlcharsother \@ifnextchar [ {\mn@doi@}
+  {\mn@doi@[]}}
+\def\mn@doi@[#1]#2{\def\@tempa{#1}\ifx\@tempa\@empty \href
+  {http://dx.doi.org/#2} {doi:#2}\else \href {http://dx.doi.org/#2} {#1}\fi
+  \endgroup}
+\def\mn@eprint#1#2{\mn@eprint@#1:#2::\@nil}
+\def\mn@eprint@arXiv#1{\href {http://arxiv.org/abs/#1} {{\tt arXiv:#1}}}
+\def\mn@eprint@dblp#1{\href {http://dblp.uni-trier.de/rec/bibtex/#1.xml}
+  {dblp:#1}}
+\def\mn@eprint@#1:#2:#3:#4\@nil{\def\@tempa {#1}\def\@tempb {#2}\def\@tempc
+  {#3}\ifx \@tempc \@empty \let \@tempc \@tempb \let \@tempb \@tempa \fi \ifx
+  \@tempb \@empty \def\@tempb {arXiv}\fi \@ifundefined
+  {mn@eprint@\@tempb}{\@tempb:\@tempc}{\expandafter \expandafter \csname
+  mn@eprint@\@tempb\endcsname \expandafter{\@tempc}}}
+
+\bibitem[\protect\citeauthoryear{{Bolatto}, {Wolfire}  \& {Leroy}}{{Bolatto}
+  et~al.}{2013}]{Bolatto2013}
+{Bolatto} A.~D.,  {Wolfire} M.,   {Leroy} A.~K.,  2013, \mn@doi [\araa]
+  {10.1146/annurev-astro-082812-140944}, \href
+  {https://ui.adsabs.harvard.edu/abs/2013ARA&A..51..207B} {51, 207}
+
+\bibitem[\protect\citeauthoryear{{Cormier} et~al.,}{{Cormier}
+  et~al.}{2018}]{cormier2018}
+{Cormier} D.,  et~al., 2018, \mn@doi [\mnras] {10.1093/mnras/sty059}, \href
+  {https://ui.adsabs.harvard.edu/abs/2018MNRAS.475.3909C} {475, 3909}
+
+\bibitem[\protect\citeauthoryear{{Gali{\'c}} et~al.,}{{Gali{\'c}}
+  et~al.}{2025}]{SWAN3}
+{Gali{\'c}} I.,  et~al., 2025, \mn@doi [\aap] {10.1051/0004-6361/202453583},
+  \href {https://ui.adsabs.harvard.edu/abs/2025A&A...702A.250G} {702, A250}
+
+\bibitem[\protect\citeauthoryear{{Gong}, {Ostriker}  \& {Wolfire}}{{Gong}
+  et~al.}{2017}]{GOW}
+{Gong} M.,  {Ostriker} E.~C.,   {Wolfire} M.~G.,  2017, \mn@doi [\apj]
+  {10.3847/1538-4357/aa7561}, \href
+  {https://ui.adsabs.harvard.edu/abs/2017ApJ...843...38G} {843, 38}
+
+\bibitem[\protect\citeauthoryear{{Henkel} \& {Mauersberger}}{{Henkel} \&
+  {Mauersberger}}{1993}]{Henkel1993}
+{Henkel} C.,  {Mauersberger} R.,  1993, \aap, \href
+  {https://ui.adsabs.harvard.edu/abs/1993A&A...274..730H} {274, 730}
+
+\bibitem[\protect\citeauthoryear{{Hopkins}}{{Hopkins}}{2015}]{gizmo}
+{Hopkins} P.~F.,  2015, \mn@doi [\mnras] {10.1093/mnras/stv195}, \href
+  {https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H} {450, 53}
+
+\bibitem[\protect\citeauthoryear{{Jim{\'e}nez-Donaire}
+  et~al.,}{{Jim{\'e}nez-Donaire} et~al.}{2017}]{jimenez2017}
+{Jim{\'e}nez-Donaire} M.~J.,  et~al., 2017, \mn@doi [\apjl]
+  {10.3847/2041-8213/836/2/L29}, \href
+  {https://ui.adsabs.harvard.edu/abs/2017ApJ...836L..29J} {836, L29}
+
+\bibitem[\protect\citeauthoryear{{Karakas} \& {Lugaro}}{{Karakas} \&
+  {Lugaro}}{2016}]{Karakas2016}
+{Karakas} A.~I.,  {Lugaro} M.,  2016, \mn@doi [\apj]
+  {10.3847/0004-637X/825/1/26}, \href
+  {https://ui.adsabs.harvard.edu/abs/2016ApJ...825...26K} {825, 26}
+
+\bibitem[\protect\citeauthoryear{{Krumholz}}{{Krumholz}}{2014}]{despotic}
+{Krumholz} M.~R.,  2014, \mn@doi [\mnras] {10.1093/mnras/stt2000}, \href
+  {https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.1662K} {437, 1662}
+
+\bibitem[\protect\citeauthoryear{{Krumholz}, {Fumagalli}, {da Silva}, {Rendahl}
+   \& {Parra}}{{Krumholz} et~al.}{2015}]{slug2}
+{Krumholz} M.~R.,  {Fumagalli} M.,  {da Silva} R.~L.,  {Rendahl} T.,   {Parra}
+  J.,  2015, \mn@doi [\mnras] {10.1093/mnras/stv1374}, \href
+  {https://ui.adsabs.harvard.edu/abs/2015MNRAS.452.1447K} {452, 1447}
+
+\bibitem[\protect\citeauthoryear{{Loison}, {Wakelam}, {Gratier}  \&
+  {Hickson}}{{Loison} et~al.}{2020}]{Loison2020}
+{Loison} J.-C.,  {Wakelam} V.,  {Gratier} P.,   {Hickson} K.~M.,  2020, \mn@doi
+  [\mnras] {10.1093/mnras/staa2700}, 498, 4663
+
+\bibitem[\protect\citeauthoryear{{Meier} \& {Turner}}{{Meier} \&
+  {Turner}}{2004}]{Meier2004}
+{Meier} D.~S.,  {Turner} J.~L.,  2004, \mn@doi [\aj] {10.1086/382904}, \href
+  {https://ui.adsabs.harvard.edu/abs/2004AJ....127.2069M} {127, 2069}
+
+\bibitem[\protect\citeauthoryear{{Milam}, {Savage}, {Brewster}, {Ziurys}  \&
+  {Wyckoff}}{{Milam} et~al.}{2005}]{Milam2005}
+{Milam} S.~N.,  {Savage} C.,  {Brewster} M.~A.,  {Ziurys} L.~M.,   {Wyckoff}
+  S.,  2005, \mn@doi [\apj] {10.1086/497123}, \href
+  {https://ui.adsabs.harvard.edu/abs/2005ApJ...634.1126M} {634, 1126}
+
+\bibitem[\protect\citeauthoryear{Schinnerer, Meidt, Pety, Hughes, Colombo,
+  Garcia-Burillo  et~al.}{Schinnerer et~al.}{2013}]{PAWS2013}
+Schinnerer E.,  Meidt S.~E.,  Pety J.,  Hughes A.,  Colombo D.,  Garcia-Burillo
+  S.,   et~al., 2013, \mn@doi [\apj] {10.1088/0004-637X/779/1/42}, 779, 42
+
+\bibitem[\protect\citeauthoryear{{Sukhbold}, {Ertl}, {Woosley}, {Brown}  \&
+  {Janka}}{{Sukhbold} et~al.}{2016}]{Sukhbold2016}
+{Sukhbold} T.,  {Ertl} T.,  {Woosley} S.~E.,  {Brown} J.~M.,   {Janka} H.~T.,
+  2016, \mn@doi [\apj] {10.3847/0004-637X/821/1/38}, \href
+  {https://ui.adsabs.harvard.edu/abs/2016ApJ...821...38S} {821, 38}
+
+\bibitem[\protect\citeauthoryear{{Sz{\H{u}}cs}, {Glover}  \&
+  {Klessen}}{{Sz{\H{u}}cs} et~al.}{2014}]{Szhucs2014}
+{Sz{\H{u}}cs} L.,  {Glover} S. C.~O.,   {Klessen} R.~S.,  2014, \mn@doi
+  [\mnras] {10.1093/mnras/stu2013}, \href
+  {https://ui.adsabs.harvard.edu/abs/2014MNRAS.445.4055S} {445, 4055}
+
+\bibitem[\protect\citeauthoryear{{Visser}, {van Dishoeck}  \& {Black}}{{Visser}
+  et~al.}{2009}]{visser2009}
+{Visser} R.,  {van Dishoeck} E.~F.,   {Black} J.~H.,  2009, \mn@doi [\aap]
+  {10.1051/0004-6361/200912129}, \href
+  {https://ui.adsabs.harvard.edu/abs/2009A&A...503..323V} {503, 323}
+
+\bibitem[\protect\citeauthoryear{{Watson}, {Anicich}  \& {Huntress}}{{Watson}
+  et~al.}{1976}]{Watson1976}
+{Watson} W.~D.,  {Anicich} V.~G.,   {Huntress} Jr. W.~T.,  1976, \mn@doi
+  [\apjl] {10.1086/182115}, \href
+  {https://ui.adsabs.harvard.edu/abs/1976ApJ...205L.165W} {205, L165}
+
+\bibitem[\protect\citeauthoryear{{Wilson} \& {Rood}}{{Wilson} \&
+  {Rood}}{1994}]{Wilson1994}
+{Wilson} T.~L.,  {Rood} R.,  1994, \mn@doi [\araa]
+  {10.1146/annurev.aa.32.090194.001203}, \href
+  {https://ui.adsabs.harvard.edu/abs/1994ARA&A..32..191W} {32, 191}
+
+\bibitem[\protect\citeauthoryear{{Yang}, {Stancil}, {Balakrishnan}  \&
+  {Forrey}}{{Yang} et~al.}{2010}]{Yang2010}
+{Yang} B.,  {Stancil} P.~C.,  {Balakrishnan} N.,   {Forrey} R.~C.,  2010,
+  \mn@doi [ApJ] {10.1088/0004-637X/718/2/1062}, 718, 1062
+
+\bibitem[\protect\citeauthoryear{{Zhang}, {Romano}, {Ivison}, {Papadopoulos}
+  \& {Matteucci}}{{Zhang} et~al.}{2018}]{Zhang2018}
+{Zhang} Z.-Y.,  {Romano} D.,  {Ivison} R.~J.,  {Papadopoulos} P.~P.,
+  {Matteucci} F.,  2018, \mn@doi [\nat] {10.1038/s41586-018-0196-x}, \href
+  {https://ui.adsabs.harvard.edu/abs/2018Natur.558..260Z} {558, 260}
+
+\bibitem[\protect\citeauthoryear{{Zhang}, {Krumholz}, {Ness}, {Ting}, {Li}  \&
+  {Hu}}{{Zhang} et~al.}{2026}]{RoSE}
+{Zhang} C.,  {Krumholz} M.~R.,  {Ness} M.~K.,  {Ting} Y.-s.,  {Li} Z.,   {Hu}
+  Z.,  2026, \mn@doi [\mnras] {10.1093/mnras/stag1687}, \href
+  {https://ui.adsabs.harvard.edu/abs/2026arXiv260329242Z} {552}
+
+\bibitem[\protect\citeauthoryear{{da Silva}, {Fumagalli}  \& {Krumholz}}{{da
+  Silva} et~al.}{2012}]{slug1}
+{da Silva} R.~L.,  {Fumagalli} M.,   {Krumholz} M.,  2012, \mn@doi [\apj]
+  {10.1088/0004-637X/745/2/145}, \href
+  {https://ui.adsabs.harvard.edu/abs/2012ApJ...745..145D} {745, 145}
+
+\bibitem[\protect\citeauthoryear{{den Brok} et~al.,}{{den Brok}
+  et~al.}{2022}]{denbrok2022}
+{den Brok} J.~S.,  et~al., 2022, \mn@doi [\aap] {10.1051/0004-6361/202142247},
+  \href {https://ui.adsabs.harvard.edu/abs/2022A&A...662A..89D} {662, A89}
+
+\bibitem[\protect\citeauthoryear{{van Dishoeck} \& {Black}}{{van Dishoeck} \&
+  {Black}}{1988}]{vanDishoeck1988}
+{van Dishoeck} E.~F.,  {Black} J.~H.,  1988, \mn@doi [\apj] {10.1086/166877},
+  \href {https://ui.adsabs.harvard.edu/abs/1988ApJ...334..771V} {334, 771}
+
+\makeatother
+\end{thebibliography}

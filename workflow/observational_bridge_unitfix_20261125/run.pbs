@@ -1,0 +1,17 @@
+#!/bin/bash
+#PBS -P jh2
+#PBS -q normalsr
+#PBS -l ncpus=8
+#PBS -l mem=32GB
+#PBS -l walltime=01:00:00
+#PBS -l jobfs=2GB
+#PBS -l storage=scratch/jh2+gdata/jh2
+#PBS -j oe
+#PBS -o /scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes/observational_bridge_unitfix_20261125/logs/
+set -euo pipefail
+ISO=/scratch/jh2/cz4203/2025_simulation/analysis/2026_isotopes
+cd "$ISO/observational_bridge_unitfix_20261125"
+module load python3/3.11.0
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+export MPLBACKEND=Agg HDF5_USE_FILE_LOCKING=FALSE
+python3 -u analyze.py

@@ -1,28 +1,62 @@
-# Reproducing the CO isotope line-ratio paper
+# Reproduction materials: stellar enrichment and 13CO/C18O emission
 
-This repository contains only the analysis and chemistry extensions, frozen
-settings, result tables, numerical audits and figure recipes needed for
-*From stellar enrichment to 13CO/C18O line ratios: controlled experiments in a
-Milky Way-like disc*. The manuscript repository is
+Release `direct-reference-20261201`. It accompanies the manuscript *Stellar
+enrichment changes global 13CO/C18O emission, but spatial trends require a
+chemical and radiative interpretation* (Zhang & Krumholz); the matching source
+and PDF are in `paper/`. The manuscript repository is
 https://github.com/Meowwish/13CO-C18O.
 
-RoSE simulation source, raw snapshots and unrelated project/development files
-are excluded. Large paper-derived numerical inputs, reference labels, projection
-operators and frozen models are managed separately on NCI Gadi. Their catalogue
-provides checksums and request instructions; contact chuhan.zhang@anu.edu.au
-for the required paper-derived bundles. The repository does not promise access
-to RoSE upstream data.
+All results use direct chemical and radiative solutions of probability-sampled
+particles (subgrid clumping on, nonthermal dispersion 2 km/s) in the mass-refined
+RoSE output 575. No surrogate model enters any result.
 
-The numerical release is pinned to manuscript commit
-`e9e9d9efd3440be0dde9a739ec34bddeb35a54f6`. Run `python reproduce.py --plots`
-for small-table reconstruction; see [REPRODUCING.md](REPRODUCING.md) for cached
-reference/model replay and [DATA_ACCESS.md](DATA_ACCESS.md) for the requested
-Gadi bundles. `FILE_SHA256.json` identifies the committed files.
+## What can be reproduced
 
-All four Gadi data archives passed payload and checksum verification. A clean
-requested-data replay passed the global-integral reconstruction, 1064 and 1220
-independent interval checks, six frozen models on 32,768 particles, and all
-2352 selected-statistic records. See `results/clean_replay_report.json` and
-`RELEASE_STATUS.json`. These are numerical reproduction checks, not physical
-accuracy claims. Pending new scientific follow-ups are labelled under `ongoing/`
-and do not change the accepted numerical results of this release.
+| Level | Content | Needs | Status |
+|---|---|---|---|
+| 1 | Rebuild the three TeX tables and four figures from the result tables in `results/` | this repository | verified, byte-identical |
+| 2 | Recompute the statistical estimates (profiles, paired responses, radial and SFR slopes, matched-disc intensities, submission diagnostics) from cached direct solutions, inclusion probabilities and projection kernels | the data bundle in `DATA_CATALOGUE.json` | verified |
+| 3 | Repeat the chemical and radiative solutions | bundle inputs, DESPOTIC build, sources in `workflow/` | source provided; portable rerun **not verified** |
+| 4 | Repeat the PAWS/CLAWS reduction from the public cubes | public cubes, sources in `workflow/` | source provided; portable rerun **not verified** |
+
+Levels 3 and 4 are provenance: the scripts are the ones that produced the
+results, but they retain the original directory layout and scheduler settings.
+See `REPRODUCING.md` for commands and `RELEASE_STATUS.json` for what was checked.
+
+These are numerical reproduction checks. They do not validate the physical
+model, bound the emission of particles without an accepted solution, or
+calibrate the nominal sampling intervals.
+
+## Layout
+
+- `paper/` manuscript source, PDF, tables, figures.
+- `results/` machine-readable results: `native/` (five-state estimates, paired
+  responses, covariances, paired slope differences), `model/` and `bridge/`
+  (matched-disc comparison), `audit/`, `sensitivity/` (dispersion probes,
+  common-operator slope contrasts, second-stage coverage experiment),
+  `diagnostics/` (failure rate versus density, projected isotope ratios,
+  observational replay).
+- `reproduce.py` level 1; `independent_replay.py` and
+  `scripts/submission_diagnostics.py` level 2; `verify_release.py` runs both.
+- `workflow/chemTable_v4_full_direct/` the modified DESPOTIC runtime, extended
+  GOW network, Visser shielding tables, LAMDA files and cloud template.
+- `workflow/sigmaNT_fullparent_20261124/` and the other `workflow/` directories:
+  the executed solver protocol, including the runtime patches
+  (`physical_patch.py`, `current_state.py`, `cache_hook.py`) that are applied on
+  top of `GOW.py`, the statistics code and the observational reduction.
+
+## Data not in this repository
+
+Cached direct solutions and projection operators (about 50 MB) are held on NCI
+Gadi; see `DATA_CATALOGUE.json`. Request them from chuhan.zhang@anu.edu.au,
+quoting the release and bundle identifiers. Upstream RoSE simulation code and
+raw snapshots are not distributed. PAWS and CLAWS cubes are available from the
+IRAM archives.
+
+## Earlier release
+
+The tag `paper-e9e9d9e-20261109` holds the materials of a superseded analysis
+without subgrid clumping. It does not reproduce the present manuscript.
+
+Absolute paths inside archived JSON records and original job scripts are
+provenance from the working system and are not needed for levels 1 and 2.

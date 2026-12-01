@@ -1,0 +1,331 @@
+{
+  "exploratory": true,
+  "note": "Alternative bands/curvature are diagnostics, not post-hoc selection of a preferred measurement. Symmetric windows make constant and affine point estimates equal; their residual-resampling variances can differ. Conditional noise intervals do not include these baseline alternatives.",
+  "primary_unchanged": true,
+  "rows": [
+    {
+      "actual_width": 60.0,
+      "degree": 0,
+      "mean_W": [
+        9.411192340421978,
+        1.013378477261089,
+        0.18456641732583723
+      ],
+      "ratio": 5.490589739692733,
+      "requested_width": 60.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 1,
+      "mean_W": [
+        9.411192340421978,
+        1.013378477261089,
+        0.1845664173258373
+      ],
+      "ratio": 5.490589739692731,
+      "requested_width": 60.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 2,
+      "mean_W": [
+        9.371289041067195,
+        0.9947419837931236,
+        0.18374223523448685
+      ],
+      "ratio": 5.413790588340568,
+      "requested_width": 60.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 0,
+      "mean_W": [
+        10.315239823279875,
+        1.1083429074016982,
+        0.19901642264278055
+      ],
+      "ratio": 5.569102753852078,
+      "requested_width": 100.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 1,
+      "mean_W": [
+        10.31523982327987,
+        1.1083429074016986,
+        0.19901642264278066
+      ],
+      "ratio": 5.569102753852077,
+      "requested_width": 100.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 2,
+      "mean_W": [
+        10.250827996602187,
+        1.0782599166077451,
+        0.19768602954553544
+      ],
+      "ratio": 5.454406257673238,
+      "requested_width": 100.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 0,
+      "mean_W": [
+        10.47843283987782,
+        1.1042377374962715,
+        0.17802682015644036
+      ],
+      "ratio": 6.202648210679307,
+      "requested_width": 160.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 1,
+      "mean_W": [
+        10.478432839877817,
+        1.1042377374962722,
+        0.1780268201564405
+      ],
+      "ratio": 6.202648210679305,
+      "requested_width": 160.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 2,
+      "mean_W": [
+        10.381862207486849,
+        1.0591352525175266,
+        0.1760322034943103
+      ],
+      "ratio": 6.016713030305048,
+      "requested_width": 160.0,
+      "sidebands": "100-160"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 0,
+      "mean_W": [
+        9.409290004328632,
+        1.0106406695347983,
+        0.1849912567976969
+      ],
+      "ratio": 5.463180730968364,
+      "requested_width": 60.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 1,
+      "mean_W": [
+        9.409290004328628,
+        1.0106406695347983,
+        0.18499125679769687
+      ],
+      "ratio": 5.463180730968365,
+      "requested_width": 60.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 2,
+      "mean_W": [
+        9.306661182182255,
+        0.990720233561557,
+        0.1787437556992209
+      ],
+      "ratio": 5.542684440561272,
+      "requested_width": 60.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 0,
+      "mean_W": [
+        10.31206926312429,
+        1.1037798945245472,
+        0.19972448842921334
+      ],
+      "ratio": 5.526512563409321,
+      "requested_width": 100.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 1,
+      "mean_W": [
+        10.312069263124288,
+        1.1037798945245476,
+        0.19972448842921328
+      ],
+      "ratio": 5.526512563409325,
+      "requested_width": 100.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 2,
+      "mean_W": [
+        10.147417936644128,
+        1.0718207807155704,
+        0.18970138457264565
+      ],
+      "ratio": 5.650041949509965,
+      "requested_width": 100.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 0,
+      "mean_W": [
+        10.473233121222666,
+        1.096754396377744,
+        0.1791880480461901
+      ],
+      "ratio": 6.120689456335998,
+      "requested_width": 160.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 1,
+      "mean_W": [
+        10.473233121222663,
+        1.0967543963777444,
+        0.1791880480461901
+      ],
+      "ratio": 6.120689456336001,
+      "requested_width": 160.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 2,
+      "mean_W": [
+        10.230900143274942,
+        1.0497171365665836,
+        0.16443609519062638
+      ],
+      "ratio": 6.383739137989592,
+      "requested_width": 160.0,
+      "sidebands": "100-140"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 0,
+      "mean_W": [
+        9.42353546949402,
+        1.0175512226825563,
+        0.18423794776188665
+      ],
+      "ratio": 5.523027340695647,
+      "requested_width": 60.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 1,
+      "mean_W": [
+        9.423535469494018,
+        1.0175512226825565,
+        0.18423794776188665
+      ],
+      "ratio": 5.523027340695648,
+      "requested_width": 60.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 60.0,
+      "degree": 2,
+      "mean_W": [
+        9.45742698468426,
+        1.0047130516019578,
+        0.17671982355285304
+      ],
+      "ratio": 5.685344356975719,
+      "requested_width": 60.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 0,
+      "mean_W": [
+        10.335811705066607,
+        1.1152974831041442,
+        0.19846897336952957
+      ],
+      "ratio": 5.619505478206766,
+      "requested_width": 100.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 1,
+      "mean_W": [
+        10.335811705066606,
+        1.115297483104144,
+        0.19846897336952957
+      ],
+      "ratio": 5.619505478206765,
+      "requested_width": 100.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 100.0,
+      "degree": 2,
+      "mean_W": [
+        10.390749581841138,
+        1.0944869098123544,
+        0.18628215377609741
+      ],
+      "ratio": 5.875425464147668,
+      "requested_width": 100.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 0,
+      "mean_W": [
+        10.512170726008062,
+        1.115643241648283,
+        0.17712900334830875
+      ],
+      "ratio": 6.298478626080608,
+      "requested_width": 160.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 1,
+      "mean_W": [
+        10.512170726008062,
+        1.1156432416482827,
+        0.1771290033483087
+      ],
+      "ratio": 6.298478626080607,
+      "requested_width": 160.0,
+      "sidebands": "120-160"
+    },
+    {
+      "actual_width": 164.0,
+      "degree": 2,
+      "mean_W": [
+        10.595566701588544,
+        1.0840526858432145,
+        0.15862934939574289
+      ],
+      "ratio": 6.833872104831989,
+      "requested_width": 160.0,
+      "sidebands": "120-160"
+    }
+  ]
+}

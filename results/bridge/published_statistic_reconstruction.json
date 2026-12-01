@@ -1,0 +1,281 @@
+{
+  "exact_publication_reproduction": false,
+  "no_assumption_that_reconstruction_must_equal_target": true,
+  "published_definition": "denBrok2022eq8: CO21-weighted MEDIAN of local ratios, not total-flux ratio; Table6 summarizes significant stacked points.",
+  "remaining_differences": "Original half-beam hex grid phase is unspecified; both native pixels and nominal hex reconstruction retained. Release masks use CO21 whereas paper describes HI beyond0.23r25. Original per-bin stack/selection table not supplied; local-ratio and stacked-bin summaries remain distinct.",
+  "rows": [
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.13317021122601347,
+        0.21130656931081956,
+        0.2593453362310471
+      ],
+      "detection_threshold": null,
+      "grid": "native_cartesian",
+      "pixels": 3037,
+      "positive_ratio_pixels": 2926,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.983100655323102,
+      "region_kpc": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20607547030507045,
+        0.23029789231251105,
+        0.2635377822271027
+      ],
+      "detection_threshold": 5.0,
+      "grid": "native_cartesian",
+      "pixels": 564,
+      "positive_ratio_pixels": 564,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.251886662801622,
+      "region_kpc": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.13150953704782234,
+        0.21037364311745976,
+        0.259865829343948
+      ],
+      "detection_threshold": null,
+      "grid": "native_cartesian",
+      "pixels": 3010,
+      "positive_ratio_pixels": 2899,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.999087917417807,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20566356723114437,
+        0.23288448823107422,
+        0.26584572045982446
+      ],
+      "detection_threshold": 5.0,
+      "grid": "native_cartesian",
+      "pixels": 537,
+      "positive_ratio_pixels": 537,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.226744560007405,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20457734254848967,
+        0.22987628167706728,
+        0.26013978310096747
+      ],
+      "detection_threshold": null,
+      "grid": "native_cartesian",
+      "pixels": 396,
+      "positive_ratio_pixels": 396,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.32426328501036,
+      "region_kpc": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20849872680157364,
+        0.23187405343407896,
+        0.2615022445267535
+      ],
+      "detection_threshold": 5.0,
+      "grid": "native_cartesian",
+      "pixels": 359,
+      "positive_ratio_pixels": 359,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.258682765077683,
+      "region_kpc": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.11265692128911962,
+        0.1878101010756408,
+        0.2593791545759246
+      ],
+      "detection_threshold": null,
+      "grid": "native_cartesian",
+      "pixels": 2614,
+      "positive_ratio_pixels": 2503,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 5.466795391088804,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.19938131381330387,
+        0.23491002736281677,
+        0.2921462082573224
+      ],
+      "detection_threshold": 5.0,
+      "grid": "native_cartesian",
+      "pixels": 178,
+      "positive_ratio_pixels": 178,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.107565144677985,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.14076454974568248,
+        0.21113481584600136,
+        0.2563122758479176
+      ],
+      "detection_threshold": null,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 296,
+      "positive_ratio_pixels": 285,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.975677881572546,
+      "region_kpc": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20992486176837072,
+        0.23136428922135158,
+        0.2622750983157328
+      ],
+      "detection_threshold": 5.0,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 56,
+      "positive_ratio_pixels": 56,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.2449156883046575,
+      "region_kpc": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.14076454974568248,
+        0.21143654613232357,
+        0.2563122758479176
+      ],
+      "detection_threshold": null,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 295,
+      "positive_ratio_pixels": 284,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.977171034483089,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.21060779372773727,
+        0.23136428922135158,
+        0.2622750983157328
+      ],
+      "detection_threshold": 5.0,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 55,
+      "positive_ratio_pixels": 55,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.228807255599982,
+      "region_kpc": [
+        0.5,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.21113481584600136,
+        0.23136428922135158,
+        0.2511113442309829
+      ],
+      "detection_threshold": null,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 38,
+      "positive_ratio_pixels": 38,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 4.302723705541134,
+      "region_kpc": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.21194613982551633,
+        0.23136428922135158,
+        0.2511113442309829
+      ],
+      "detection_threshold": 5.0,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 36,
+      "positive_ratio_pixels": 36,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.264031286346412,
+      "region_kpc": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.11998060289449125,
+        0.18662534460502647,
+        0.25836259082671276
+      ],
+      "detection_threshold": null,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 257,
+      "positive_ratio_pixels": 246,
+      "positivity_is_additional_selection": true,
+      "ratio_of_sums": 5.445923524470584,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    },
+    {
+      "C18O_to_13CO_CO21_weighted_quantiles": [
+        0.20316129529979313,
+        0.22683453959120034,
+        0.2846508996611
+      ],
+      "detection_threshold": 5.0,
+      "grid": "half_beam_hex_reconstruction",
+      "pixels": 19,
+      "positive_ratio_pixels": 19,
+      "positivity_is_additional_selection": false,
+      "ratio_of_sums": 4.102218037481751,
+      "region_kpc": [
+        2.0,
+        6.0
+      ]
+    }
+  ],
+  "target_C18O_to_13CO": 0.23
+}

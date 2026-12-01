@@ -1,85 +1,12 @@
 {
-  "release": "paper-e9e9d9e-20261109",
-  "lightweight_reproduction": "passed",
-  "large_data_packaging": "passed: all four durable bundles and payload hashes verified",
-  "clean_cached_reference_model_replay": "passed in a fresh PBS job filesystem without RoSE upstream inputs",
-  "science_followup": "submitted, results require assessment",
-  "upstream_RoSE_included": false,
-  "storage_jobs": [
-    {
-      "job_id": "183572185.gadi-pbs",
-      "stage": "archive",
-      "bundle": "cached-validation",
-      "variables": {
-        "STAGE": "archive",
-        "BUNDLE": "cached-validation"
-      },
-      "ncpus": 8,
-      "mem_GB": 32,
-      "jobfs_GB": 2,
-      "walltime": "04:00:00",
-      "dependencies": []
-    },
-    {
-      "job_id": "183572186.gadi-pbs",
-      "stage": "archive",
-      "bundle": "derived-particle-inputs",
-      "variables": {
-        "STAGE": "archive",
-        "BUNDLE": "derived-particle-inputs"
-      },
-      "ncpus": 8,
-      "mem_GB": 32,
-      "jobfs_GB": 2,
-      "walltime": "04:00:00",
-      "dependencies": []
-    },
-    {
-      "job_id": "183572187.gadi-pbs",
-      "stage": "archive",
-      "bundle": "maps",
-      "variables": {
-        "STAGE": "archive",
-        "BUNDLE": "maps"
-      },
-      "ncpus": 8,
-      "mem_GB": 32,
-      "jobfs_GB": 2,
-      "walltime": "04:00:00",
-      "dependencies": []
-    },
-    {
-      "job_id": "183572188.gadi-pbs",
-      "stage": "archive",
-      "bundle": "models-training",
-      "variables": {
-        "STAGE": "archive",
-        "BUNDLE": "models-training"
-      },
-      "ncpus": 8,
-      "mem_GB": 32,
-      "jobfs_GB": 2,
-      "walltime": "04:00:00",
-      "dependencies": []
-    },
-    {
-      "job_id": "183572189.gadi-pbs",
-      "stage": "replay",
-      "bundle": null,
-      "variables": {
-        "STAGE": "replay"
-      },
-      "ncpus": 8,
-      "mem_GB": 64,
-      "jobfs_GB": 20,
-      "walltime": "04:00:00",
-      "dependencies": [
-        "183572185.gadi-pbs",
-        "183572186.gadi-pbs",
-        "183572187.gadi-pbs",
-        "183572188.gadi-pbs"
-      ]
-    }
-  ],
-  "clean_replay_report": "results/clean_replay_report.json"
+  "release": "direct-reference-20261201",
+  "supersedes_candidates": ["direct-reference-20261125-candidate", "direct-reference-20261126-candidate"],
+  "historical_tag": "paper-e9e9d9e-20261109",
+  "level_1_tables_and_figures": "verified in PBS; see verification/verify_report.json",
+  "level_2_cached_state_statistics": "verified in PBS against the Gadi bundle; see verification/verify_report.json",
+  "level_3_chemical_solutions": "source provided; portable rerun not verified",
+  "level_4_observational_reduction": "source provided; portable rerun not verified",
+  "surrogate_models_used": false,
+  "raw_RoSE_included": false,
+  "physical_accuracy_claim": false
 }

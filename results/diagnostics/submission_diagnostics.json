@@ -1,0 +1,707 @@
+{
+  "inputs_sha256": {
+    "sample.h5": "9ec134db1f3cb80654f53b540ecacd6bb0451a8675660ef5ebafe820a0f7bdb4",
+    "population_sigma.npz": "6c51197fb90182aec722ebf73a346e7c782c82115b084ea6ab7a993451a3c914",
+    "geometry.npz": "97255a18d42103350ebc7c9395dc784daffc65f53fca4c1d19e774e4da0577af",
+    "population_diagnostic.npz": "f3b3502dce296fe2fbdaef863f57b2ef77500ef543a870d3969e0628998b2c9d",
+    "model_three_line_profiles.json": "72f9bbe12f0271e4722b10d5e9b756a8b020f991b88efdad5f3e9adc2c790032",
+    "stacking_results.json": "7fbd1951df7d196fcbebb04fdb32038ec3c696e360592ec522bbae59ee045c36",
+    "model_gas_decomposition.json": "b1d1c6bc4dd4a0fe717e87c6b151165dd8330bc288fd115e2847e40de94328a4"
+  },
+  "scope": "Existing direct reference only; sigma_NT=2 km/s; no independent-test data; no imputation; no qualified-fraction renormalisation.",
+  "A_failure_by_density": {
+    "global": {
+      "draws": 2048,
+      "five_state_common": 1904,
+      "per_branch_qualified": [
+        1998,
+        1998,
+        1996,
+        1997,
+        2000
+      ],
+      "rows": [
+        {
+          "n_H_range_cm3": [
+            0.0,
+            100.0
+          ],
+          "draws": 1467,
+          "bin_share_of_design_weighted_nuclei": 0.96550973964382,
+          "bin_share_of_design_weighted_mass": 0.9655097396438199,
+          "any_of_five_unqualified": {
+            "draws": 47,
+            "fraction_of_draws_in_bin": 0.032038173142467624,
+            "fraction_of_weighted_nuclei_in_bin": 0.01583583498177045,
+            "fraction_of_weighted_mass_in_bin": 0.015835834981770453
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 20,
+              "fraction_of_draws_in_bin": 0.013633265167007498
+            },
+            "Source_removed": {
+              "draws": 17,
+              "fraction_of_draws_in_bin": 0.011588275391956374
+            },
+            "Actual_exchange_off": {
+              "draws": 24,
+              "fraction_of_draws_in_bin": 0.016359918200409
+            },
+            "Uniform_exchange_on": {
+              "draws": 24,
+              "fraction_of_draws_in_bin": 0.016359918200409
+            },
+            "Uniform_exchange_off": {
+              "draws": 22,
+              "fraction_of_draws_in_bin": 0.014996591683708248
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            100.0,
+            1000.0
+          ],
+          "draws": 263,
+          "bin_share_of_design_weighted_nuclei": 0.029264058042497487,
+          "bin_share_of_design_weighted_mass": 0.029264058042497487,
+          "any_of_five_unqualified": {
+            "draws": 26,
+            "fraction_of_draws_in_bin": 0.09885931558935361,
+            "fraction_of_weighted_nuclei_in_bin": 0.08080042424787931,
+            "fraction_of_weighted_mass_in_bin": 0.08080042424787932
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 7,
+              "fraction_of_draws_in_bin": 0.026615969581749048
+            },
+            "Source_removed": {
+              "draws": 6,
+              "fraction_of_draws_in_bin": 0.022813688212927757
+            },
+            "Actual_exchange_off": {
+              "draws": 3,
+              "fraction_of_draws_in_bin": 0.011406844106463879
+            },
+            "Uniform_exchange_on": {
+              "draws": 6,
+              "fraction_of_draws_in_bin": 0.022813688212927757
+            },
+            "Uniform_exchange_off": {
+              "draws": 5,
+              "fraction_of_draws_in_bin": 0.019011406844106463
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            1000.0,
+            10000.0
+          ],
+          "draws": 241,
+          "bin_share_of_design_weighted_nuclei": 0.004034300339075117,
+          "bin_share_of_design_weighted_mass": 0.004034300339075116,
+          "any_of_five_unqualified": {
+            "draws": 41,
+            "fraction_of_draws_in_bin": 0.17012448132780084,
+            "fraction_of_weighted_nuclei_in_bin": 0.12527692581439534,
+            "fraction_of_weighted_mass_in_bin": 0.12527692581439534
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 11,
+              "fraction_of_draws_in_bin": 0.04564315352697095
+            },
+            "Source_removed": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.05394190871369295
+            },
+            "Actual_exchange_off": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.05394190871369295
+            },
+            "Uniform_exchange_on": {
+              "draws": 10,
+              "fraction_of_draws_in_bin": 0.04149377593360996
+            },
+            "Uniform_exchange_off": {
+              "draws": 8,
+              "fraction_of_draws_in_bin": 0.03319502074688797
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            10000.0,
+            null
+          ],
+          "draws": 77,
+          "bin_share_of_design_weighted_nuclei": 0.0011919019746074776,
+          "bin_share_of_design_weighted_mass": 0.0011919019746074778,
+          "any_of_five_unqualified": {
+            "draws": 30,
+            "fraction_of_draws_in_bin": 0.38961038961038963,
+            "fraction_of_weighted_nuclei_in_bin": 0.4077247207567852,
+            "fraction_of_weighted_mass_in_bin": 0.40772472075678506
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 12,
+              "fraction_of_draws_in_bin": 0.15584415584415584
+            },
+            "Source_removed": {
+              "draws": 14,
+              "fraction_of_draws_in_bin": 0.18181818181818182
+            },
+            "Actual_exchange_off": {
+              "draws": 12,
+              "fraction_of_draws_in_bin": 0.15584415584415584
+            },
+            "Uniform_exchange_on": {
+              "draws": 11,
+              "fraction_of_draws_in_bin": 0.14285714285714285
+            },
+            "Uniform_exchange_off": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.16883116883116883
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            0.0,
+            null
+          ],
+          "draws": 2048,
+          "bin_share_of_design_weighted_nuclei": 1.0,
+          "bin_share_of_design_weighted_mass": 1.0,
+          "any_of_five_unqualified": {
+            "draws": 144,
+            "fraction_of_draws_in_bin": 0.0703125,
+            "fraction_of_weighted_nuclei_in_bin": 0.01864557385939765,
+            "fraction_of_weighted_mass_in_bin": 0.018645573859397642
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 50,
+              "fraction_of_draws_in_bin": 0.0244140625
+            },
+            "Source_removed": {
+              "draws": 50,
+              "fraction_of_draws_in_bin": 0.0244140625
+            },
+            "Actual_exchange_off": {
+              "draws": 52,
+              "fraction_of_draws_in_bin": 0.025390625
+            },
+            "Uniform_exchange_on": {
+              "draws": 51,
+              "fraction_of_draws_in_bin": 0.02490234375
+            },
+            "Uniform_exchange_off": {
+              "draws": 48,
+              "fraction_of_draws_in_bin": 0.0234375
+            }
+          }
+        }
+      ]
+    },
+    "outer": {
+      "draws": 2048,
+      "five_state_common": 1911,
+      "per_branch_qualified": [
+        2005,
+        2007,
+        2008,
+        2007,
+        2012
+      ],
+      "rows": [
+        {
+          "n_H_range_cm3": [
+            0.0,
+            100.0
+          ],
+          "draws": 1436,
+          "bin_share_of_design_weighted_nuclei": 0.9652588397930356,
+          "bin_share_of_design_weighted_mass": 0.9652588397930355,
+          "any_of_five_unqualified": {
+            "draws": 25,
+            "fraction_of_draws_in_bin": 0.017409470752089137,
+            "fraction_of_weighted_nuclei_in_bin": 0.011292206334848943,
+            "fraction_of_weighted_mass_in_bin": 0.011292206334848943
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 8,
+              "fraction_of_draws_in_bin": 0.005571030640668524
+            },
+            "Source_removed": {
+              "draws": 5,
+              "fraction_of_draws_in_bin": 0.003481894150417827
+            },
+            "Actual_exchange_off": {
+              "draws": 7,
+              "fraction_of_draws_in_bin": 0.004874651810584958
+            },
+            "Uniform_exchange_on": {
+              "draws": 9,
+              "fraction_of_draws_in_bin": 0.006267409470752089
+            },
+            "Uniform_exchange_off": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.009052924791086351
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            100.0,
+            1000.0
+          ],
+          "draws": 258,
+          "bin_share_of_design_weighted_nuclei": 0.02924168815846388,
+          "bin_share_of_design_weighted_mass": 0.02924168815846388,
+          "any_of_five_unqualified": {
+            "draws": 34,
+            "fraction_of_draws_in_bin": 0.13178294573643412,
+            "fraction_of_weighted_nuclei_in_bin": 0.12491374730876571,
+            "fraction_of_weighted_mass_in_bin": 0.12491374730876573
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 12,
+              "fraction_of_draws_in_bin": 0.046511627906976744
+            },
+            "Source_removed": {
+              "draws": 12,
+              "fraction_of_draws_in_bin": 0.046511627906976744
+            },
+            "Actual_exchange_off": {
+              "draws": 5,
+              "fraction_of_draws_in_bin": 0.01937984496124031
+            },
+            "Uniform_exchange_on": {
+              "draws": 10,
+              "fraction_of_draws_in_bin": 0.03875968992248062
+            },
+            "Uniform_exchange_off": {
+              "draws": 4,
+              "fraction_of_draws_in_bin": 0.015503875968992248
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            1000.0,
+            10000.0
+          ],
+          "draws": 273,
+          "bin_share_of_design_weighted_nuclei": 0.004911512213069826,
+          "bin_share_of_design_weighted_mass": 0.004911512213069826,
+          "any_of_five_unqualified": {
+            "draws": 41,
+            "fraction_of_draws_in_bin": 0.15018315018315018,
+            "fraction_of_weighted_nuclei_in_bin": 0.11218774968074986,
+            "fraction_of_weighted_mass_in_bin": 0.11218774968074989
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 10,
+              "fraction_of_draws_in_bin": 0.03663003663003663
+            },
+            "Source_removed": {
+              "draws": 9,
+              "fraction_of_draws_in_bin": 0.03296703296703297
+            },
+            "Actual_exchange_off": {
+              "draws": 15,
+              "fraction_of_draws_in_bin": 0.054945054945054944
+            },
+            "Uniform_exchange_on": {
+              "draws": 9,
+              "fraction_of_draws_in_bin": 0.03296703296703297
+            },
+            "Uniform_exchange_off": {
+              "draws": 6,
+              "fraction_of_draws_in_bin": 0.02197802197802198
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            10000.0,
+            null
+          ],
+          "draws": 81,
+          "bin_share_of_design_weighted_nuclei": 0.0005879598354308099,
+          "bin_share_of_design_weighted_mass": 0.0005879598354308097,
+          "any_of_five_unqualified": {
+            "draws": 37,
+            "fraction_of_draws_in_bin": 0.4567901234567901,
+            "fraction_of_weighted_nuclei_in_bin": 0.4333889697996107,
+            "fraction_of_weighted_mass_in_bin": 0.4333889697996109
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.16049382716049382
+            },
+            "Source_removed": {
+              "draws": 15,
+              "fraction_of_draws_in_bin": 0.18518518518518517
+            },
+            "Actual_exchange_off": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.16049382716049382
+            },
+            "Uniform_exchange_on": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.16049382716049382
+            },
+            "Uniform_exchange_off": {
+              "draws": 13,
+              "fraction_of_draws_in_bin": 0.16049382716049382
+            }
+          }
+        },
+        {
+          "n_H_range_cm3": [
+            0.0,
+            null
+          ],
+          "draws": 2048,
+          "bin_share_of_design_weighted_nuclei": 1.0,
+          "bin_share_of_design_weighted_mass": 1.0,
+          "any_of_five_unqualified": {
+            "draws": 137,
+            "fraction_of_draws_in_bin": 0.06689453125,
+            "fraction_of_weighted_nuclei_in_bin": 0.01535841764106267,
+            "fraction_of_weighted_mass_in_bin": 0.015358417641062671
+          },
+          "per_branch_unqualified": {
+            "Full": {
+              "draws": 43,
+              "fraction_of_draws_in_bin": 0.02099609375
+            },
+            "Source_removed": {
+              "draws": 41,
+              "fraction_of_draws_in_bin": 0.02001953125
+            },
+            "Actual_exchange_off": {
+              "draws": 40,
+              "fraction_of_draws_in_bin": 0.01953125
+            },
+            "Uniform_exchange_on": {
+              "draws": 41,
+              "fraction_of_draws_in_bin": 0.02001953125
+            },
+            "Uniform_exchange_off": {
+              "draws": 36,
+              "fraction_of_draws_in_bin": 0.017578125
+            }
+          }
+        }
+      ]
+    }
+  },
+  "B_isotope_inputs": {
+    "definition": "Ratio of design-weighted projected element number totals sum(w k x_a)/sum(w k x_b), w=nuclei/pi; not a mean of particle ratios. Aperture rows use the same sky aperture, 33 arcsec beam, inclination and orientation operator as the model column of the disk table.",
+    "input_columns": [
+      "n_H",
+      "N_H",
+      "dVdr",
+      "x12C",
+      "x13C",
+      "x16O",
+      "x18O"
+    ],
+    "rows": [
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "all_2048_draws",
+        "composition": "Full",
+        "N12C_over_N13C": 98.37385293609711,
+        "N16O_over_N18O": 845.0575256604448,
+        "R_avail": 8.590265608579829
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "all_2048_draws",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 156.95183066900805,
+        "N16O_over_N18O": 843.6289735957829,
+        "R_avail": 5.375082087286333
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "all_2048_draws",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319037,
+        "N16O_over_N18O": 847.4802053451895,
+        "R_avail": 8.222188148129586
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "disk_common_1875",
+        "composition": "Full",
+        "N12C_over_N13C": 93.59246080427965,
+        "N16O_over_N18O": 830.9739582581894,
+        "R_avail": 8.878642052119137
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "disk_common_1875",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 147.58610761217986,
+        "N16O_over_N18O": 826.0010465143413,
+        "R_avail": 5.596739827876414
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "disk_common_1875",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319035,
+        "N16O_over_N18O": 847.4802053451895,
+        "R_avail": 8.222188148129591
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "five_state_common_1904",
+        "composition": "Full",
+        "N12C_over_N13C": 96.36048655024615,
+        "N16O_over_N18O": 840.7970977705988,
+        "R_avail": 8.725538110812403
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "five_state_common_1904",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 152.91825709482217,
+        "N16O_over_N18O": 838.23418845039,
+        "R_avail": 5.481583457563307
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation0",
+        "domain": "five_state_common_1904",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.0723440131904,
+        "N16O_over_N18O": 847.4802053451889,
+        "R_avail": 8.222188148129579
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "all_2048_draws",
+        "composition": "Full",
+        "N12C_over_N13C": 98.58012784229344,
+        "N16O_over_N18O": 845.3618681706065,
+        "R_avail": 8.57537808758982
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "all_2048_draws",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 157.39742372240147,
+        "N16O_over_N18O": 843.9842820498124,
+        "R_avail": 5.362122594448113
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "all_2048_draws",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319036,
+        "N16O_over_N18O": 847.4802053451903,
+        "R_avail": 8.222188148129597
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "disk_common_1875",
+        "composition": "Full",
+        "N12C_over_N13C": 93.7664895454934,
+        "N16O_over_N18O": 831.2746467231327,
+        "R_avail": 8.865370248502444
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "disk_common_1875",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 147.96706996763632,
+        "N16O_over_N18O": 826.3564825778844,
+        "R_avail": 5.5847323513172675
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "disk_common_1875",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319049,
+        "N16O_over_N18O": 847.4802053451905,
+        "R_avail": 8.222188148129588
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "five_state_common_1904",
+        "composition": "Full",
+        "N12C_over_N13C": 96.53484210923074,
+        "N16O_over_N18O": 841.0024393574862,
+        "R_avail": 8.711905680706229
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "five_state_common_1904",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 153.2945141538348,
+        "N16O_over_N18O": 838.4661744030867,
+        "R_avail": 5.469642400651503
+      },
+      {
+        "region": "aperture_2_6kpc_33arcsec_rotation90",
+        "domain": "five_state_common_1904",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319043,
+        "N16O_over_N18O": 847.4802053451903,
+        "R_avail": 8.22218814812959
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "all_2048_draws",
+        "composition": "Full",
+        "N12C_over_N13C": 103.54546570205453,
+        "N16O_over_N18O": 890.4749074724998,
+        "R_avail": 8.599844536261825
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "all_2048_draws",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 158.44053625930644,
+        "N16O_over_N18O": 898.5542287295742,
+        "R_avail": 5.67123950690867
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "all_2048_draws",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319042,
+        "N16O_over_N18O": 847.4802053451888,
+        "R_avail": 8.222188148129577
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "disk_common_1875",
+        "composition": "Full",
+        "N12C_over_N13C": 94.14990111420408,
+        "N16O_over_N18O": 865.4245255854928,
+        "R_avail": 9.191985496997289
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "disk_common_1875",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 141.4477285896631,
+        "N16O_over_N18O": 868.056634410068,
+        "R_avail": 6.13694290509452
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "disk_common_1875",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319029,
+        "N16O_over_N18O": 847.4802053451888,
+        "R_avail": 8.222188148129588
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "five_state_common_1904",
+        "composition": "Full",
+        "N12C_over_N13C": 101.4672628310077,
+        "N16O_over_N18O": 885.9269743709087,
+        "R_avail": 8.731160668504558
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "five_state_common_1904",
+        "composition": "Source_removed",
+        "N12C_over_N13C": 154.530881710002,
+        "N16O_over_N18O": 892.8534576709452,
+        "R_avail": 5.777831898652496
+      },
+      {
+        "region": "whole_field_125pc",
+        "domain": "five_state_common_1904",
+        "composition": "Uniform",
+        "N12C_over_N13C": 103.07234401319025,
+        "N16O_over_N18O": 847.480205345189,
+        "R_avail": 8.222188148129593
+      }
+    ]
+  },
+  "C_observational_replay": {
+    "observed_100km_s_affine": [
+      10.315239823279871,
+      1.1083429074016986,
+      0.19901642264278058
+    ],
+    "model_clump_sigma2_rotation0": [
+      0.646714885696263,
+      0.06323845583948132,
+      0.00707757128381014
+    ],
+    "observed_over_model": [
+      15.950212452855988,
+      17.526406878356017,
+      28.119310235423313
+    ],
+    "window_sensitivity_affine": {
+      "28.0": {
+        "mean_W_CO12_CO13_C18O": [
+          6.2601493313489485,
+          0.6823084677252825,
+          0.12732332389758055
+        ],
+        "CO13_to_18": 5.3588647141676455,
+        "CO12_to_13": 9.174954771145343
+      },
+      "60.0": {
+        "mean_W_CO12_CO13_C18O": [
+          9.411192340421978,
+          1.013378477261089,
+          0.18456641732583728
+        ],
+        "CO13_to_18": 5.490589739692732,
+        "CO12_to_13": 9.286947129426016
+      },
+      "100.0": {
+        "mean_W_CO12_CO13_C18O": [
+          10.315239823279871,
+          1.1083429074016986,
+          0.19901642264278058
+        ],
+        "CO13_to_18": 5.569102753852079,
+        "CO12_to_13": 9.306902903779129
+      },
+      "164.0": {
+        "mean_W_CO12_CO13_C18O": [
+          10.478432839877819,
+          1.1042377374962722,
+          0.17802682015644047
+        ],
+        "CO13_to_18": 6.202648210679307,
+        "CO12_to_13": 9.489290651881197
+      }
+    },
+    "window_note": "Point ratios for different integrated widths; a sensitivity range, not a systematic-error confidence interval.",
+    "model_gas_decomposition_keys": [
+      "common_draws",
+      "identity",
+      "independent_previous_point_replays",
+      "interpretation",
+      "mean_surface_units",
+      "observational_independent_molecular_mass_available",
+      "raw_draws",
+      "rows",
+      "uncertainties"
+    ]
+  }
+}

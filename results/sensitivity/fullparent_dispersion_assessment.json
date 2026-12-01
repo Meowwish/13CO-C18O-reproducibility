@@ -1,0 +1,270 @@
+{
+  "client_date": "2026-11-24",
+  "cloud_integrations_scheduled": 0,
+  "common_operator_conclusion": "Full positive nominal slope at all3sigmas. Uniform/off not established across all3:sigma1 interval includes0,sigma2 lower bound~-4.07e-5,sigma4 lower bound+.00116. Do not call it uniformly significant or uniformly zero. Joint-control slope decrease is nominally established only at sigma1. First-stage normal coverage,unknown light and physical errors remain outside this statement.",
+  "common_operator_outer_slopes": [
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.020646534621520385,
+          0.08182202456450878
+        ],
+        "point": 0.05123427959301458,
+        "standard_error": 0.015605992332395
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          -0.00606518984743579,
+          0.028099264148286823
+        ],
+        "point": 0.011017037150425516,
+        "standard_error": 0.008715421937684341
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.013972959151085158,
+          0.06701711270658975
+        ],
+        "point": 0.04049503592883745,
+        "standard_error": 0.013531671825383822
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          -4.0731266289527335e-05,
+          0.04329772558281656
+        ],
+        "point": 0.021628497158263517,
+        "standard_error": 0.011055728788037268
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.004679576840125807,
+          0.05189416415083299
+        ],
+        "point": 0.0282868704954794,
+        "standard_error": 0.012044537579262037
+      },
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          0.0011584985181045983,
+          0.042104318536191454
+        ],
+        "point": 0.021631408527148024,
+        "standard_error": 0.010445362249511952
+      },
+      "sigma_km_s": 4.0
+    }
+  ],
+  "definitions": "Ravail=(13C/12C)*(16O/18O) is not literal13C/18O. The matched Full inner values are8.6127 and4.3770,respectively. Molecular and line ratios are further distinct. Historical direct-survey luminosity-key units corrected in derived interpretation,not overwritten.",
+  "diagnostic_figures_visually_inspected": 6,
+  "domain_conclusion": "Most checked parent current-minus-native domain contrasts include0;Full10MyrNH shift+.01350 has a marginal positive nominal interval. This shift is far smaller than512-to2048 slope differences. Earlier statements that every domain contrast includes0 must not be generalized.",
+  "estimates_replayed": 1974,
+  "exit_status": 0,
+  "exposure_rows": 12,
+  "fixed_sigma2_domain_counts": {
+    "native_four_branch": 1940,
+    "native_two_branch": 1977,
+    "three_sigma_two_branch": 1852
+  },
+  "interpretation": "Clumping strongly improves emitted brightness but only modestly reduces molecular-number ratio. Normal-looking alphaCO alone does not validate gas phase or match observations. High abundance-definedCO-poorH2 fraction is not a measured observationalCO-dark fraction.",
+  "job": "185021046.gadi-pbs",
+  "joint_control_slope_contrasts": [
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.07195576980433743,
+          -0.00847871508084077
+        ],
+        "point": -0.0402172424425891,
+        "standard_error": 0.016193126204973637
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.04868342136013773,
+          0.010950343818989877
+        ],
+        "point": -0.018866538770573926,
+        "standard_error": 0.015212695198757042
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.03407558504244883,
+          0.020764661105786182
+        ],
+        "point": -0.006655461968331323,
+        "standard_error": 0.013989858711284442
+      },
+      "sigma_km_s": 4.0
+    }
+  ],
+  "matched_clumping_comparison": {
+    "brightness_ratio_change_percent": 31.144650423387056,
+    "clump": {
+      "CO_poor_H2_fraction_xCO_over_x12C_lt_0p1": 0.7895538686677733,
+      "R_W": 8.697586055604704,
+      "R_avail": 8.612703419348579,
+      "R_molecular": 11.630151777821535,
+      "alpha_CO_with_model_He": 3.486228422886674,
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1966,
+      "domain": "clump_pair_sigma2",
+      "elemental_13C_to_18O": 4.377038419657133,
+      "known_Sigma_H2_Msun_pc2": 1.3170565422218052,
+      "lattice_points": 58489,
+      "lattice_quadrature_Lprime_CO_13CO_C18O": [
+        98355771.85941982,
+        9367422.141326122,
+        1077014.0222170947
+      ],
+      "lattice_quadrature_area_pc2": 197863124.3826095,
+      "lattice_quadrature_luminosity_CO_13CO_C18O_erg_s": [
+        1.847244738173246e+37,
+        1.5372447244764774e+36,
+        1.7473461802734463e+35
+      ],
+      "log_alpha_CO_H2_only": {
+        "interval_95": [
+          0.3687756624787087,
+          0.4775632007399416
+        ],
+        "point": 0.42316943160932513,
+        "standard_error": 0.02775192302582471
+      },
+      "mean_W_CO_13CO_C18O_K_km_s": [
+        {
+          "interval_95": [
+            0.43864439386579795,
+            0.5555355188017942
+          ],
+          "point": 0.4970899563337961,
+          "standard_error": 0.02981916452448884
+        },
+        {
+          "interval_95": [
+            0.043391651500875976,
+            0.05129422966627129
+          ],
+          "point": 0.047342940583573634,
+          "standard_error": 0.0020159638177028867
+        },
+        {
+          "interval_95": [
+            0.004963106971471158,
+            0.005923348254359241
+          ],
+          "point": 0.0054432276129152,
+          "standard_error": 0.00024495951094083754
+        }
+      ],
+      "operator": 0,
+      "region": "inner_1_8",
+      "variant": "clump_sigma2"
+    },
+    "line_mean_gains_CO_13CO_C18O": [
+      7.817907313441792,
+      5.285628364991637,
+      4.030380459993998
+    ],
+    "molecular_ratio_change_percent": -7.026383781763812,
+    "no_clump": {
+      "CO_poor_H2_fraction_xCO_over_x12C_lt_0p1": 0.9052569561697301,
+      "R_W": 6.6320555413624875,
+      "R_avail": 8.612703419348579,
+      "R_molecular": 12.509088331599555,
+      "alpha_CO_with_model_He": 17.134348945562714,
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1966,
+      "domain": "clump_pair_sigma2",
+      "elemental_13C_to_18O": 4.377038419657133,
+      "known_Sigma_H2_Msun_pc2": 0.8279911036333522,
+      "lattice_points": 58489,
+      "lattice_quadrature_Lprime_CO_13CO_C18O": [
+        12580831.150340056,
+        1772243.8080152355,
+        267223.9092332982
+      ],
+      "lattice_quadrature_area_pc2": 197863124.3826095,
+      "lattice_quadrature_luminosity_CO_13CO_C18O_erg_s": [
+        2.362837859432241e+36,
+        2.9083481060797385e+35,
+        4.335437305777452e+34
+      ],
+      "log_alpha_CO_H2_only": {
+        "interval_95": [
+          1.0485958515891638,
+          1.1807665473269178
+        ],
+        "point": 1.1146811994580408,
+        "standard_error": 0.03371701421881475
+      },
+      "mean_W_CO_13CO_C18O_K_km_s": [
+        {
+          "interval_95": [
+            0.053981422333622575,
+            0.07318558960552382
+          ],
+          "point": 0.0635835059695732,
+          "standard_error": 0.004899022263240113
+        },
+        {
+          "interval_95": [
+            0.008144537010540808,
+            0.009769299269414354
+          ],
+          "point": 0.008956918139977581,
+          "standard_error": 0.00041448016807998575
+        },
+        {
+          "interval_95": [
+            0.00121543101806825,
+            0.0014856676335083339
+          ],
+          "point": 0.001350549325788292,
+          "standard_error": 6.893791210206225e-05
+        }
+      ],
+      "operator": 0,
+      "region": "inner_1_8",
+      "variant": "no_clump_sigma2"
+    }
+  },
+  "max_scaled_point_error": 1.7199783264310042e-13,
+  "max_scaled_standard_error": 3.3029134982598407e-15,
+  "native_and_reused_states_bitwise_identical": true,
+  "next_job": "185022525.gadi-pbs",
+  "next_operation": "Independent linear-statistic CLAWS benchmark with matched beam/spatial support/apertures and explicit spectral/noise/model limitations.",
+  "output_hashes_verified": 17,
+  "paper_changed": false,
+  "production_approved": false,
+  "surrogate_training": false,
+  "timezone": "Australia/Sydney"
+}

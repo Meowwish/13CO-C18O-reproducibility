@@ -1,0 +1,3535 @@
+{
+  "interpretation": "Joint isotope-homogenization+exchange-off comparison,not a decomposition of the two interventions. First-stage sampling intervals remain provisional;unknown light and physical errors excluded.",
+  "joint_control_slope_contrasts": [
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.07195576980433743,
+          -0.00847871508084077
+        ],
+        "point": -0.0402172424425891,
+        "standard_error": 0.016193126204973637
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.04868342136013773,
+          0.010950343818989877
+        ],
+        "point": -0.018866538770573926,
+        "standard_error": 0.015212695198757042
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "Uniform_off_minus_Full_outer_slope": {
+        "interval_95": [
+          -0.03407558504244883,
+          0.020764661105786182
+        ],
+        "point": -0.006655461968331323,
+        "standard_error": 0.013989858711284442
+      },
+      "sigma_km_s": 4.0
+    }
+  ],
+  "operator": "Same unnormalized boundary operator1 for both branches;common two-branch/three-sigma successful domain. Published own-operator profiles are independently replayed separately.",
+  "outer_slopes": [
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.020646534621520385,
+          0.08182202456450878
+        ],
+        "point": 0.05123427959301458,
+        "standard_error": 0.015605992332395
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          -0.00606518984743579,
+          0.028099264148286823
+        ],
+        "point": 0.011017037150425516,
+        "standard_error": 0.008715421937684341
+      },
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.013972959151085158,
+          0.06701711270658975
+        ],
+        "point": 0.04049503592883745,
+        "standard_error": 0.013531671825383822
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          -4.0731266289527335e-05,
+          0.04329772558281656
+        ],
+        "point": 0.021628497158263517,
+        "standard_error": 0.011055728788037268
+      },
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "outer_slope": {
+        "interval_95": [
+          0.004679576840125807,
+          0.05189416415083299
+        ],
+        "point": 0.0282868704954794,
+        "standard_error": 0.012044537579262037
+      },
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "outer_slope": {
+        "interval_95": [
+          0.0011584985181045983,
+          0.042104318536191454
+        ],
+        "point": 0.021631408527148024,
+        "standard_error": 0.010445362249511952
+      },
+      "sigma_km_s": 4.0
+    }
+  ],
+  "profiles": [
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8672922218815593,
+          1.021234295450379
+        ],
+        "point": 0.9442632586659692,
+        "standard_error": 0.039270937134903004
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8109890057168224,
+          0.9456133164304316
+        ],
+        "point": 0.878301161073627,
+        "standard_error": 0.03434293640653293
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8070381607540648,
+          0.9241626233971784
+        ],
+        "point": 0.8656003920756216,
+        "standard_error": 0.029878689449773878
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8681914447619118,
+          1.1333472906097994
+        ],
+        "point": 1.0007693676858556,
+        "standard_error": 0.06764179741017541
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8819647852377489,
+          1.0182933304053272
+        ],
+        "point": 0.950129057821538,
+        "standard_error": 0.03477769009376996
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8238407058547871,
+          0.9614081496097963
+        ],
+        "point": 0.8926244277322917,
+        "standard_error": 0.035093735651788076
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9022356361620436,
+          1.0921068210362377
+        ],
+        "point": 0.9971712285991406,
+        "standard_error": 0.048436526753620916
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7693350334122923,
+          0.9609076921944867
+        ],
+        "point": 0.8651213628033895,
+        "standard_error": 0.04887057621994755
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.6725602549369202,
+          1.202939196905409
+        ],
+        "point": 0.9377497259211647,
+        "standard_error": 0.13530075050216556
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.4310497810695974,
+          0.9058558244150712
+        ],
+        "point": 0.6684528027423343,
+        "standard_error": 0.12112399064935557
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          1.0375740419781019,
+          1.9450953535699516
+        ],
+        "point": 1.4913346977740267,
+        "standard_error": 0.2315105386713902
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7407956898569177,
+          0.9662486259878784
+        ],
+        "point": 0.853522157922398,
+        "standard_error": 0.05751350411504098
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8737302561993595,
+          0.9289240832167328
+        ],
+        "point": 0.9013271697080462,
+        "standard_error": 0.014080057912595213
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7712471873586182,
+          1.3236145339878482
+        ],
+        "point": 1.0474308606732332,
+        "standard_error": 0.14091003740541583
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          1.3762760890584032,
+          1.3766590140654675
+        ],
+        "point": 1.3764675515619353,
+        "standard_error": 9.768495078177029e-05
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8756030103505354,
+          0.9436471076255348
+        ],
+        "point": 0.9096250589880351,
+        "standard_error": 0.01735818808035699
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7805118532932003,
+          1.2496638851938129
+        ],
+        "point": 1.0150878692435066,
+        "standard_error": 0.1196816407909726
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8762044322619961,
+          0.9875158074624243
+        ],
+        "point": 0.9318601198622102,
+        "standard_error": 0.02839575897970109
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8762044322619961,
+          0.9875158074624243
+        ],
+        "point": 0.9318601198622102,
+        "standard_error": 0.02839575897970109
+      },
+      "region": "full_field",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7776667126855491,
+          0.8605119206596811
+        ],
+        "point": 0.8190893166726151,
+        "standard_error": 0.021133981626054076
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.6551790226969316,
+          0.8085243565975828
+        ],
+        "point": 0.7318516896472572,
+        "standard_error": 0.039118707627717166
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7372180614036665,
+          0.8572533617799882
+        ],
+        "point": 0.7972357115918274,
+        "standard_error": 0.030621250096000408
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7945124488581417,
+          0.9409259996366401
+        ],
+        "point": 0.8677192242473909,
+        "standard_error": 0.037350395606759845
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7690021299080401,
+          0.8347867190087455
+        ],
+        "point": 0.8018944244583928,
+        "standard_error": 0.016781782933853406
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.6872064545757509,
+          0.8151007227089847
+        ],
+        "point": 0.7511535886423678,
+        "standard_error": 0.032626088809498396
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7599963022109747,
+          0.8520497205753049
+        ],
+        "point": 0.8060230113931398,
+        "standard_error": 0.023483014888859732
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7206267772682206,
+          0.7938155838469944
+        ],
+        "point": 0.7572211805576075,
+        "standard_error": 0.01867061392315656
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.646098678234297,
+          0.911076327903229
+        ],
+        "point": 0.778587503068763,
+        "standard_error": 0.06759633920125818
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7824238824373468,
+          0.8734867915435001
+        ],
+        "point": 0.8279553369904235,
+        "standard_error": 0.023230333955651303
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8755294570539836,
+          0.953892590273949
+        ],
+        "point": 0.9147110236639663,
+        "standard_error": 0.019990595209174882
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.6764600073212625,
+          0.8895741551230221
+        ],
+        "point": 0.7830170812221423,
+        "standard_error": 0.05436585403106112
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8585109701741921,
+          0.9314206309654537
+        ],
+        "point": 0.8949658005698229,
+        "standard_error": 0.018599403263076963
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.4305153259193034,
+          0.7312461035464809
+        ],
+        "point": 0.5808807147328922,
+        "standard_error": 0.07671703510897385
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9510614860623419,
+          0.9510784193357804
+        ],
+        "point": 0.9510699526990611,
+        "standard_error": 4.319712611880907e-06
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7630526224674863,
+          0.8171995836042907
+        ],
+        "point": 0.7901261030358885,
+        "standard_error": 0.013813000290001107
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7498810621019185,
+          0.8662092550619533
+        ],
+        "point": 0.8080451585819359,
+        "standard_error": 0.029675559428580325
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7707911163825057,
+          0.8184541477396104
+        ],
+        "point": 0.7946226320610581,
+        "standard_error": 0.012158936570689992
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7707911163825057,
+          0.8184541477396104
+        ],
+        "point": 0.7946226320610581,
+        "standard_error": 0.012158936570689992
+      },
+      "region": "full_field",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9065619603137773,
+          1.1321407911185632
+        ],
+        "point": 1.0193513757161703,
+        "standard_error": 0.05754562010326173
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8385930085732897,
+          0.9788653044059662
+        ],
+        "point": 0.9087291564896279,
+        "standard_error": 0.03578374893690728
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8401047042280463,
+          0.9698679964518837
+        ],
+        "point": 0.904986350339965,
+        "standard_error": 0.033102880669346274
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8900856325636635,
+          1.1048187624753458
+        ],
+        "point": 0.9974521975195046,
+        "standard_error": 0.05477885967134752
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.916638825688683,
+          1.0653345797297424
+        ],
+        "point": 0.9909867027092127,
+        "standard_error": 0.037932590316596806
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8749549632424514,
+          1.01857259417181
+        ],
+        "point": 0.9467637787071307,
+        "standard_error": 0.036637150747285366
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9401796450995916,
+          1.0843620149892392
+        ],
+        "point": 1.0122708300444154,
+        "standard_error": 0.03678121680858357
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7973231425873575,
+          1.0333602867868483
+        ],
+        "point": 0.9153417146871029,
+        "standard_error": 0.06021355719374768
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.794160480147113,
+          1.2006392547050737
+        ],
+        "point": 0.9973998674260934,
+        "standard_error": 0.10369356493825528
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.3445130950816447,
+          1.038258393808239
+        ],
+        "point": 0.6913857444449418,
+        "standard_error": 0.1769758415118863
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9525101868099045,
+          1.664581295166966
+        ],
+        "point": 1.3085457409884353,
+        "standard_error": 0.18165079294823003
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7767320723838973,
+          1.0268504815956023
+        ],
+        "point": 0.9017912769897498,
+        "standard_error": 0.06380571663563904
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8128284280194458,
+          0.9036108284418889
+        ],
+        "point": 0.8582196282306673,
+        "standard_error": 0.02315877561797018
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9161521344468037,
+          1.4500781552687694
+        ],
+        "point": 1.1831151448577866,
+        "standard_error": 0.13620561755662394
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          1.3682136461193166,
+          1.3687368240475646
+        ],
+        "point": 1.3684752350834406,
+        "standard_error": 0.00013346375720616654
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9112491885342585,
+          0.978580542677198
+        ],
+        "point": 0.9449148656057282,
+        "standard_error": 0.017176365852790653
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8417574074285638,
+          1.2052816948427898
+        ],
+        "point": 1.0235195511356767,
+        "standard_error": 0.0927357876056699
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9188582217003459,
+          1.0090513533407297
+        ],
+        "point": 0.9639547875205379,
+        "standard_error": 0.0230084519490775
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9188582217003459,
+          1.0090513533407297
+        ],
+        "point": 0.9639547875205379,
+        "standard_error": 0.0230084519490775
+      },
+      "region": "full_field",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8163363157369816,
+          0.894220280116276
+        ],
+        "point": 0.8552782979266288,
+        "standard_error": 0.01986835826002406
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7146927614642331,
+          0.8378560034068665
+        ],
+        "point": 0.7762743824355498,
+        "standard_error": 0.031419194373120775
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7814950521801568,
+          0.8752319406267132
+        ],
+        "point": 0.828363496403435,
+        "standard_error": 0.02391247154248886
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8231340076011076,
+          0.9684063148195838
+        ],
+        "point": 0.8957701612103457,
+        "standard_error": 0.037059262045529694
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8042859255995313,
+          0.876689503102417
+        ],
+        "point": 0.8404877143509741,
+        "standard_error": 0.018470300383389197
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7491528818116799,
+          0.854422217833581
+        ],
+        "point": 0.8017875498226305,
+        "standard_error": 0.02685442245456656
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8118571621834554,
+          0.894345922486802
+        ],
+        "point": 0.8531015423351287,
+        "standard_error": 0.021043051097792486
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7349788520185699,
+          0.822457446680826
+        ],
+        "point": 0.778718149349698,
+        "standard_error": 0.022315968026085743
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7110819029244496,
+          0.975258413402916
+        ],
+        "point": 0.8431701581636828,
+        "standard_error": 0.06739196695879245
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7223512566559847,
+          0.8830382636279042
+        ],
+        "point": 0.8026947601419444,
+        "standard_error": 0.040991583411203965
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8986562798648529,
+          1.0097769499245084
+        ],
+        "point": 0.9542166148946807,
+        "standard_error": 0.028347109709095826
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7194613062492604,
+          0.9458468895565734
+        ],
+        "point": 0.8326540979029169,
+        "standard_error": 0.05775142431309002
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8850545134021168,
+          0.918544877906164
+        ],
+        "point": 0.9017996956541404,
+        "standard_error": 0.008543460332665107
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.4147979065060686,
+          0.880215825904029
+        ],
+        "point": 0.6475068662050488,
+        "standard_error": 0.11872906107090828
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9379814226132135,
+          0.9379952468236135
+        ],
+        "point": 0.9379883347184135,
+        "standard_error": 3.526584285731518e-06
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8044824304570694,
+          0.8485611539950985
+        ],
+        "point": 0.8265217922260839,
+        "standard_error": 0.011244572331129897
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7996161185539751,
+          0.9269740979182591
+        ],
+        "point": 0.8632951082361171,
+        "standard_error": 0.032489280450072454
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8135540165529911,
+          0.8569402246181441
+        ],
+        "point": 0.8352471205855676,
+        "standard_error": 0.01106791022070229
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8135540165529911,
+          0.8569402246181441
+        ],
+        "point": 0.8352471205855676,
+        "standard_error": 0.01106791022070229
+      },
+      "region": "full_field",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9840466432726027,
+          1.1613439787630118
+        ],
+        "point": 1.0726953110178072,
+        "standard_error": 0.04522891211490029
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8604106489711748,
+          1.0127637502685518
+        ],
+        "point": 0.9365871996198633,
+        "standard_error": 0.03886558706565737
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8635247201110233,
+          0.9902046791835654
+        ],
+        "point": 0.9268646996472943,
+        "standard_error": 0.03231631608993417
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.926849852487724,
+          1.0970991720427563
+        ],
+        "point": 1.0119745122652402,
+        "standard_error": 0.043430948866079684
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9747854831990438,
+          1.120594200448788
+        ],
+        "point": 1.047689841823916,
+        "standard_error": 0.0371961013392205
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9247478784641173,
+          1.0640277962797875
+        ],
+        "point": 0.9943878373719524,
+        "standard_error": 0.035530591279507674
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9640841503440933,
+          1.0752063191493382
+        ],
+        "point": 1.0196452347467158,
+        "standard_error": 0.02834749204215429
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8409173457643353,
+          1.0736780997584612
+        ],
+        "point": 0.9572977227613982,
+        "standard_error": 0.05937774336584844
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9287887804369731,
+          1.341311195552872
+        ],
+        "point": 1.1350499879949225,
+        "standard_error": 0.10523530997854563
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.45305748878732754,
+          1.2891037702232742
+        ],
+        "point": 0.8710806295053009,
+        "standard_error": 0.21327711261121088
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9295626421772416,
+          1.4515258007666245
+        ],
+        "point": 1.190544221471933,
+        "standard_error": 0.13315386698708745
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7758600247905403,
+          1.2734005275166107
+        ],
+        "point": 1.0246302761535755,
+        "standard_error": 0.12692359763420163
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7221007520125239,
+          0.9303836867175014
+        ],
+        "point": 0.8262422193650126,
+        "standard_error": 0.053133401710453464
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          1.0862008117979767,
+          1.426893343158946
+        ],
+        "point": 1.2565470774784613,
+        "standard_error": 0.08691136004106356
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          1.322993948875022,
+          1.3275658574542883
+        ],
+        "point": 1.3252799031646552,
+        "standard_error": 0.0011663032089964736
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9440970287288554,
+          1.007135892094853
+        ],
+        "point": 0.9756164604118541,
+        "standard_error": 0.01608134269540753
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9394753619077433,
+          1.2337637292936459
+        ],
+        "point": 1.0866195456006946,
+        "standard_error": 0.07507356310864863
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9637849051604961,
+          1.0444950656067642
+        ],
+        "point": 1.0041399853836301,
+        "standard_error": 0.02058932664445616
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9637849051604961,
+          1.0444950656067642
+        ],
+        "point": 1.0041399853836301,
+        "standard_error": 0.02058932664445616
+      },
+      "region": "full_field",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8492244623729053,
+          0.9334303362803296
+        ],
+        "point": 0.8913273993266174,
+        "standard_error": 0.021481090282506183
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.750682989198755,
+          0.8583308613900531
+        ],
+        "point": 0.804506925294404,
+        "standard_error": 0.027461191885535214
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8174555387621318,
+          0.8945108800450574
+        ],
+        "point": 0.8559832094035946,
+        "standard_error": 0.01965697481707283
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8499960170462579,
+          0.974951994209061
+        ],
+        "point": 0.9124740056276595,
+        "standard_error": 0.03187652478642933
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8454976025119719,
+          0.9232124455932958
+        ],
+        "point": 0.8843550240526339,
+        "standard_error": 0.01982521507176632
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8074186571572385,
+          0.8986842996040042
+        ],
+        "point": 0.8530514783806213,
+        "standard_error": 0.023282051644583097
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8540455275083418,
+          0.9179677485920972
+        ],
+        "point": 0.8860066380502195,
+        "standard_error": 0.016306689051978428
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7402241894932873,
+          0.8735749000806192
+        ],
+        "point": 0.8068995447869532,
+        "standard_error": 0.034018038415135725
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7996347437100586,
+          1.011120820373593
+        ],
+        "point": 0.9053777820418258,
+        "standard_error": 0.053950529761105745
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.6940402424275696,
+          0.9929010157526268
+        ],
+        "point": 0.8434706290900982,
+        "standard_error": 0.07623999319516764
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8219696764139012,
+          0.9224941989780057
+        ],
+        "point": 0.8722319376959534,
+        "standard_error": 0.025644010858189913
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.7807271757852512,
+          1.002364331135697
+        ],
+        "point": 0.891545753460474,
+        "standard_error": 0.05654009065062393
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8928995090982899,
+          0.9159993711267658
+        ],
+        "point": 0.9044494401125278,
+        "standard_error": 0.005892821946039748
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.48622650237239556,
+          0.9989077355361056
+        ],
+        "point": 0.7425671189542505,
+        "standard_error": 0.13078602886829335
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.9461886045338305,
+          0.9464315119796315
+        ],
+        "point": 0.946310058256731,
+        "standard_error": 6.19661851533477e-05
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8400788004841869,
+          0.8786059420317854
+        ],
+        "point": 0.8593423712579862,
+        "standard_error": 0.009828352435611877
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8300544991100178,
+          0.9290502200426074
+        ],
+        "point": 0.8795523595763126,
+        "standard_error": 0.025254010441987114
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8473554973758864,
+          0.8834225905703524
+        ],
+        "point": 0.8653890439731194,
+        "standard_error": 0.00920078908022093
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "global",
+      "common_qualified_draws": 1852,
+      "log_R_W": {
+        "interval_95": [
+          0.8473554973758864,
+          0.8834225905703524
+        ],
+        "point": 0.8653890439731194,
+        "standard_error": 0.00920078908022093
+      },
+      "region": "full_field",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.3088638214033985,
+          0.8169335548773431
+        ],
+        "point": 0.5628986881403708,
+        "standard_error": 0.12960962588621036
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.818283399785455,
+          1.1825419494762346
+        ],
+        "point": 1.0004126746308448,
+        "standard_error": 0.0929230994109132
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7423417214172603,
+          1.04026946627347
+        ],
+        "point": 0.8913055938453651,
+        "standard_error": 0.07600197572862488
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.744932922658753,
+          0.913410402301689
+        ],
+        "point": 0.829171662480221,
+        "standard_error": 0.0429789488885041
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6142408782841033,
+          0.9803611467933047
+        ],
+        "point": 0.797301012538704,
+        "standard_error": 0.09339802768091869
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6502381211874936,
+          0.9259083554023652
+        ],
+        "point": 0.7880732382949294,
+        "standard_error": 0.07032403934052847
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6455235721845795,
+          0.9429682880931488
+        ],
+        "point": 0.7942459301388641,
+        "standard_error": 0.0758787540583085
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7273285200682035,
+          0.9112818369474335
+        ],
+        "point": 0.8193051785078185,
+        "standard_error": 0.04692686655082396
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7344143189332197,
+          0.9416430650855141
+        ],
+        "point": 0.8380286920093669,
+        "standard_error": 0.05286447605925876
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7255955799207612,
+          0.8942026287213896
+        ],
+        "point": 0.8098991043210754,
+        "standard_error": 0.04301200224505823
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7987006842764428,
+          0.9858192281410472
+        ],
+        "point": 0.892259956208745,
+        "standard_error": 0.04773432241443988
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7147997332063981,
+          1.0142243545159737
+        ],
+        "point": 0.8645120438611859,
+        "standard_error": 0.07638383196672846
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8914269451110024,
+          1.2756972893372551
+        ],
+        "point": 1.0835621172241288,
+        "standard_error": 0.09802814903730936
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          1.0039055883217582,
+          1.1778809622654405
+        ],
+        "point": 1.0908932752935994,
+        "standard_error": 0.044381472944816855
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8237240261768048,
+          1.3065129082712466
+        ],
+        "point": 1.0651184672240257,
+        "standard_error": 0.12316042910572493
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7800384408523965,
+          0.9376833587539221
+        ],
+        "point": 0.8588608998031593,
+        "standard_error": 0.04021554028100144
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8105451658250582,
+          0.9288989556164005
+        ],
+        "point": 0.8697220607207293,
+        "standard_error": 0.030192293314117893
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6946108176180453,
+          0.9181896596376765
+        ],
+        "point": 0.8064002386278609,
+        "standard_error": 0.057035418882558954
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6946108176184062,
+          0.9181896596379823
+        ],
+        "point": 0.8064002386281942,
+        "standard_error": 0.05703541888254494
+      },
+      "region": "full_field",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.2992337759068068,
+          0.7669708654710429
+        ],
+        "point": 0.5331023206889248,
+        "standard_error": 0.11932068611332552
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7236624900787326,
+          0.8998153942615611
+        ],
+        "point": 0.8117389421701469,
+        "standard_error": 0.044936965352762384
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6949481914026789,
+          0.815799688513734
+        ],
+        "point": 0.7553739399582065,
+        "standard_error": 0.030829463548738525
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6434270027095071,
+          0.848616310705446
+        ],
+        "point": 0.7460216567074766,
+        "standard_error": 0.05234421122345378
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.5630560733947598,
+          0.8371352683293283
+        ],
+        "point": 0.700095670862044,
+        "standard_error": 0.06991816197310421
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.5802946445334829,
+          0.869439558348889
+        ],
+        "point": 0.7248671014411859,
+        "standard_error": 0.07376145760597091
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6658495474665677,
+          0.8582324595514911
+        ],
+        "point": 0.7620410035090294,
+        "standard_error": 0.04907727349105188
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6738450826688749,
+          0.8584847545447136
+        ],
+        "point": 0.7661649186067943,
+        "standard_error": 0.04710195711118334
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7029422193075541,
+          0.8310362248994556
+        ],
+        "point": 0.7669892221035048,
+        "standard_error": 0.032677042242831994
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6533587237920983,
+          0.8015130734587269
+        ],
+        "point": 0.7274358986254126,
+        "standard_error": 0.03779447695577263
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7200308698582311,
+          0.8483301461581404
+        ],
+        "point": 0.7841805080081857,
+        "standard_error": 0.03272940721936462
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.5649573653359159,
+          0.838790548324154
+        ],
+        "point": 0.701873956830035,
+        "standard_error": 0.06985540382353016
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6122577891888876,
+          0.9432181316004806
+        ],
+        "point": 0.7777379603946841,
+        "standard_error": 0.08442865877846757
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7183601113614302,
+          0.8915644224481474
+        ],
+        "point": 0.8049622669047888,
+        "standard_error": 0.04418477323640742
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7173969304038417,
+          0.9231594146476101
+        ],
+        "point": 0.8202781725257259,
+        "standard_error": 0.05249042965402254
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7114709447092421,
+          0.7935113505049859
+        ],
+        "point": 0.752491147607114,
+        "standard_error": 0.020928674947893817
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6982610470613726,
+          0.7998142346788046
+        ],
+        "point": 0.7490376408700886,
+        "standard_error": 0.025906425412610214
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6200038157801213,
+          0.7985060163819759
+        ],
+        "point": 0.7092549160810486,
+        "standard_error": 0.0455362756637384
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6200038157802376,
+          0.7985060163820573
+        ],
+        "point": 0.7092549160811474,
+        "standard_error": 0.04553627566372955
+      },
+      "region": "full_field",
+      "sigma_km_s": 1.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.2858805335274625,
+          0.8481192802608954
+        ],
+        "point": 0.566999906894179,
+        "standard_error": 0.1434282517177125
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.884988100286428,
+          1.1721835459684922
+        ],
+        "point": 1.02858582312746,
+        "standard_error": 0.073264144306649
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7886864144375386,
+          1.090519434870886
+        ],
+        "point": 0.9396029246542124,
+        "standard_error": 0.07699821949830293
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7519531215975724,
+          0.9422837971848731
+        ],
+        "point": 0.8471184593912228,
+        "standard_error": 0.048553743772270556
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6954006221444577,
+          1.0386326850968062
+        ],
+        "point": 0.867016653620632,
+        "standard_error": 0.08755919973274193
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7122203439498127,
+          0.9401251915271756
+        ],
+        "point": 0.8261727677384941,
+        "standard_error": 0.058138991728919086
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7236930705059353,
+          1.000365997568346
+        ],
+        "point": 0.8620295340371408,
+        "standard_error": 0.07057982833224767
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7908133249712174,
+          0.9845700987272742
+        ],
+        "point": 0.8876917118492458,
+        "standard_error": 0.049427748407157336
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7849632314368226,
+          0.9614038386438518
+        ],
+        "point": 0.8731835350403372,
+        "standard_error": 0.04501035898138502
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7950099786485012,
+          0.9551424662259815
+        ],
+        "point": 0.8750762224372414,
+        "standard_error": 0.040850124382010314
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8604595257888968,
+          1.1850800731484303
+        ],
+        "point": 1.0227697994686635,
+        "standard_error": 0.08281136412232996
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.775114568707018,
+          1.0426297688822952
+        ],
+        "point": 0.9088721687946566,
+        "standard_error": 0.0682436735141013
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.893193108441356,
+          1.214190733569994
+        ],
+        "point": 1.053691921005675,
+        "standard_error": 0.08188714926750969
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          1.011285180941895,
+          1.1994762477473018
+        ],
+        "point": 1.1053807143445984,
+        "standard_error": 0.04800792520546092
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8874472517317571,
+          1.287139752119399
+        ],
+        "point": 1.087293501925578,
+        "standard_error": 0.10196237254786786
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8303723374757842,
+          0.9859426459503343
+        ],
+        "point": 0.9081574917130593,
+        "standard_error": 0.03968630318228318
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8683288326366407,
+          0.9848612753257331
+        ],
+        "point": 0.9265950539811869,
+        "standard_error": 0.029727663951299044
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7468668898238969,
+          0.9653045546678535
+        ],
+        "point": 0.8560857222458752,
+        "standard_error": 0.05572389409284605
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.746866889824961,
+          0.9653045546686408
+        ],
+        "point": 0.8560857222468009,
+        "standard_error": 0.05572389409277548
+      },
+      "region": "full_field",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.2505196116533239,
+          0.7979186061124002
+        ],
+        "point": 0.524219108882862,
+        "standard_error": 0.13964260062731537
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7918628453880631,
+          0.9418786118751153
+        ],
+        "point": 0.8668707286315892,
+        "standard_error": 0.038269328185472525
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7176516763278012,
+          0.8589530330092271
+        ],
+        "point": 0.7883023546685142,
+        "standard_error": 0.03604626445954742
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6829164733279278,
+          0.8700089146598711
+        ],
+        "point": 0.7764626939938994,
+        "standard_error": 0.04772766360508758
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6362434531644587,
+          0.8919843968844496
+        ],
+        "point": 0.7641139250244542,
+        "standard_error": 0.06524003666326299
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6340645433814478,
+          0.8758307021341443
+        ],
+        "point": 0.754947622757796,
+        "standard_error": 0.06167504049813685
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7153886991393521,
+          0.8575440428052259
+        ],
+        "point": 0.786466370972289,
+        "standard_error": 0.036264118282110666
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7665747219862113,
+          0.8602292262139224
+        ],
+        "point": 0.8134019741000669,
+        "standard_error": 0.023891455160130394
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.751656109634014,
+          0.8541628384143694
+        ],
+        "point": 0.8029094740241917,
+        "standard_error": 0.026149675709274338
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6752619750711071,
+          0.7942767278358474
+        ],
+        "point": 0.7347693514534772,
+        "standard_error": 0.03036090631753576
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7515896640661556,
+          0.8621752724897628
+        ],
+        "point": 0.8068824682779592,
+        "standard_error": 0.028210614393777367
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.5982801110060018,
+          0.8603263757795961
+        ],
+        "point": 0.729303243392799,
+        "standard_error": 0.06684853693203939
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.687934653277,
+          1.0323877759678328
+        ],
+        "point": 0.8601612146224163,
+        "standard_error": 0.08787069456398795
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7613447691704145,
+          0.9585909407819591
+        ],
+        "point": 0.8599678549761868,
+        "standard_error": 0.050317900921312414
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7654599032099495,
+          1.0416404895327687
+        ],
+        "point": 0.9035501963713591,
+        "standard_error": 0.07045423120480084
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.75029017270355,
+          0.8303869336668614
+        ],
+        "point": 0.7903385531852057,
+        "standard_error": 0.02043284718451823
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7376447681217172,
+          0.826804895013593
+        ],
+        "point": 0.7822248315676551,
+        "standard_error": 0.02274493032956017
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.654945179889846,
+          0.8335933506936983
+        ],
+        "point": 0.7442692652917722,
+        "standard_error": 0.04557351296016641
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.654945179890221,
+          0.8335933506939035
+        ],
+        "point": 0.7442692652920623,
+        "standard_error": 0.045573512960123075
+      },
+      "region": "full_field",
+      "sigma_km_s": 2.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.2988986318147389,
+          0.8830353459408622
+        ],
+        "point": 0.5909669888778005,
+        "standard_error": 0.14901446788931716
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.9275088307833993,
+          1.1529055463278657
+        ],
+        "point": 1.0402071885556325,
+        "standard_error": 0.05749916212869041
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8088173506302963,
+          1.0617036790817866
+        ],
+        "point": 0.9352605148560414,
+        "standard_error": 0.06451181848252305
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.805781094286328,
+          0.9828695950948741
+        ],
+        "point": 0.8943253446906011,
+        "standard_error": 0.045175637961363806
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7827254521626369,
+          1.1538358155775112
+        ],
+        "point": 0.9682806338700741,
+        "standard_error": 0.09467101107522308
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7767906469170918,
+          1.0619027692701062
+        ],
+        "point": 0.919346708093599,
+        "standard_error": 0.0727326842737282
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7894425769094137,
+          1.1020224237301415
+        ],
+        "point": 0.9457325003197776,
+        "standard_error": 0.07973975684202243
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.825022724851269,
+          1.118236527475502
+        ],
+        "point": 0.9716296261633856,
+        "standard_error": 0.0747994394449574
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8574002126010293,
+          1.0700476247956532
+        ],
+        "point": 0.9637239186983413,
+        "standard_error": 0.05424678882515919
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8647105886778481,
+          1.0293732481697773
+        ],
+        "point": 0.9470419184238127,
+        "standard_error": 0.04200578048263499
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.9506506904350417,
+          1.2284484588706213
+        ],
+        "point": 1.0895495746528314,
+        "standard_error": 0.07086677766213763
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8683465862256013,
+          1.1635670473959372
+        ],
+        "point": 1.0159568168107693,
+        "standard_error": 0.07531134213528977
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.9383210703227789,
+          1.2070075172779702
+        ],
+        "point": 1.0726642938003745,
+        "standard_error": 0.06854246095795696
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          1.0419960893136522,
+          1.251746183870838
+        ],
+        "point": 1.146871136592245,
+        "standard_error": 0.05350767718295554
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.9431379706576872,
+          1.2571493456650047
+        ],
+        "point": 1.100143658161346,
+        "standard_error": 0.08010494260390755
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8823720997104344,
+          1.014720371940283
+        ],
+        "point": 0.9485462358253587,
+        "standard_error": 0.03376231434434913
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.9486906372992889,
+          1.0698751797861554
+        ],
+        "point": 1.0092829085427222,
+        "standard_error": 0.030914424103792495
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8163512295497894,
+          1.0048758920775844
+        ],
+        "point": 0.9106135608136869,
+        "standard_error": 0.04809302615504976
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Full",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8163512295649454,
+          1.0048758920887444
+        ],
+        "point": 0.910613560826845,
+        "standard_error": 0.048093026154030355
+      },
+      "region": "full_field",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.2450597146531569,
+          0.8193109776719999
+        ],
+        "point": 0.5321853461625784,
+        "standard_error": 0.14649266913745995
+      },
+      "region": "annulus_0_1",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8161984742511971,
+          0.9643967559885623
+        ],
+        "point": 0.8902976151198797,
+        "standard_error": 0.03780568411667481
+      },
+      "region": "annulus_1_2",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7486067338687937,
+          0.8899655080819663
+        ],
+        "point": 0.81928612097538,
+        "standard_error": 0.03606091178907461
+      },
+      "region": "annulus_2_3",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7251683539720153,
+          0.8883074248554657
+        ],
+        "point": 0.8067378894137405,
+        "standard_error": 0.041617109919247545
+      },
+      "region": "annulus_3_4",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7061575699451279,
+          0.937826114856747
+        ],
+        "point": 0.8219918424009375,
+        "standard_error": 0.05909911859990284
+      },
+      "region": "annulus_4_5",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6969605617902828,
+          0.896643147366359
+        ],
+        "point": 0.7968018545783209,
+        "standard_error": 0.050939435095937825
+      },
+      "region": "annulus_5_6",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7756009087960306,
+          0.8934184512716538
+        ],
+        "point": 0.8345096800338422,
+        "standard_error": 0.030055495529495723
+      },
+      "region": "annulus_6_7",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8355618577225837,
+          0.8862471154289765
+        ],
+        "point": 0.8609044865757801,
+        "standard_error": 0.012929912680202245
+      },
+      "region": "annulus_7_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8081435614801062,
+          0.9121188800790949
+        ],
+        "point": 0.8601312207796006,
+        "standard_error": 0.02652431596912979
+      },
+      "region": "annulus_8_9",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6912622502567747,
+          0.8162334948385264
+        ],
+        "point": 0.7537478725476505,
+        "standard_error": 0.03188041953616113
+      },
+      "region": "annulus_9_10",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8179353380378538,
+          0.9182991658278303
+        ],
+        "point": 0.8681172519328421,
+        "standard_error": 0.02560301729336139
+      },
+      "region": "annulus_10_11",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.6690445254653707,
+          0.8933246683158627
+        ],
+        "point": 0.7811845968906167,
+        "standard_error": 0.05721432215573774
+      },
+      "region": "annulus_11_12",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7514332075093252,
+          1.0270213864174789
+        ],
+        "point": 0.8892272969634021,
+        "standard_error": 0.07030310686432494
+      },
+      "region": "annulus_12_13",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.8268883851898736,
+          1.0011274145125335
+        ],
+        "point": 0.9140078998512036,
+        "standard_error": 0.044448731970066296
+      },
+      "region": "annulus_13_14",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.817490276686821,
+          1.0788050576206996
+        ],
+        "point": 0.9481476671537603,
+        "standard_error": 0.06666193391170375
+      },
+      "region": "annulus_14_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7911294237446779,
+          0.8650167505495837
+        ],
+        "point": 0.8280730871471308,
+        "standard_error": 0.018848807858394368
+      },
+      "region": "inner_1_8",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.793856263701877,
+          0.8723185097282437
+        ],
+        "point": 0.8330873867150603,
+        "standard_error": 0.020015879088358855
+      },
+      "region": "outer_8_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.7103462576869262,
+          0.8668396513956789
+        ],
+        "point": 0.7885929545413025,
+        "standard_error": 0.039921784109375684
+      },
+      "region": "disc_0_15",
+      "sigma_km_s": 4.0
+    },
+    {
+      "branch": "Uniform_off",
+      "cohort": "outer",
+      "common_qualified_draws": 1850,
+      "log_R_W": {
+        "interval_95": [
+          0.710346257691381,
+          0.8668396513976178
+        ],
+        "point": 0.7885929545444994,
+        "standard_error": 0.03992178410873384
+      },
+      "region": "full_field",
+      "sigma_km_s": 4.0
+    }
+  ]
+}

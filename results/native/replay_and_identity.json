@@ -1,0 +1,38 @@
+{
+  "cloud_integrations": 0,
+  "existing_shared_operator_estimates_replayed": 76,
+  "identities": {
+    "global": {
+      "draws": 2048,
+      "five_branch_common": 1904,
+      "original_pi_preserved": true,
+      "parent_row_sha256": "8320b24fac71f04447f4be368f8c126232b2cba2ed99fce9ee597a66de95f4fa",
+      "particle_ID_is_not_primary_identity": true,
+      "strict_per_branch": [
+        1998,
+        1998,
+        1996,
+        1997,
+        2000
+      ]
+    },
+    "outer": {
+      "draws": 2048,
+      "five_branch_common": 1911,
+      "original_pi_preserved": true,
+      "parent_row_sha256": "7170183f0b747722489266aa8cbbb5543631da8a756b90fd5df2a88ce7418cb8",
+      "particle_ID_is_not_primary_identity": true,
+      "strict_per_branch": [
+        2005,
+        2007,
+        2008,
+        2007,
+        2012
+      ]
+    }
+  },
+  "maximum_point_replay_error": 0.0,
+  "native_masks_bitwise_identical": true,
+  "native_states_bitwise_identical": true,
+  "no_parent_frame_pooling": true
+}
