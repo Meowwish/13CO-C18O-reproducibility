@@ -1,0 +1,205 @@
+{
+ "definition": "Concentration of estimated line luminosity among sampled particles.\n\nFor the whole 30 kpc field and the five-state common domain: share of the\nestimated 13CO and C18O luminosity carried by the 1, 10 and 50 largest\ncontributions, and the effective number of particles (sum y)^2 / sum y^2,\nwith y_i = luminosity per H x nuclei / pi x geometric weight.\nDirect probability samples only; no independent-test data.",
+ "rows": [
+  {
+   "cohort": "global",
+   "state": "Full",
+   "line": "13CO",
+   "common_particles": 1904,
+   "top1_share": 0.03352360530785038,
+   "top10_share": 0.1598992753473706,
+   "top50_share": 0.4460422910535039,
+   "effective_particles": 156.58501770766046
+  },
+  {
+   "cohort": "global",
+   "state": "Full",
+   "line": "C18O",
+   "common_particles": 1904,
+   "top1_share": 0.029941398221350973,
+   "top10_share": 0.1429223397162011,
+   "top50_share": 0.4006972489551665,
+   "effective_particles": 187.10836092331795
+  },
+  {
+   "cohort": "global",
+   "state": "Source_removed",
+   "line": "13CO",
+   "common_particles": 1904,
+   "top1_share": 0.0562875432200175,
+   "top10_share": 0.1893919174493979,
+   "top50_share": 0.4754497571621513,
+   "effective_particles": 115.2154985134732
+  },
+  {
+   "cohort": "global",
+   "state": "Source_removed",
+   "line": "C18O",
+   "common_particles": 1904,
+   "top1_share": 0.03520747595424116,
+   "top10_share": 0.16047362344972757,
+   "top50_share": 0.4199766145962556,
+   "effective_particles": 164.53802304065897
+  },
+  {
+   "cohort": "global",
+   "state": "Actual_exchange_off",
+   "line": "13CO",
+   "common_particles": 1904,
+   "top1_share": 0.040148429306143284,
+   "top10_share": 0.17643037420592614,
+   "top50_share": 0.4656267996991721,
+   "effective_particles": 138.09499666226287
+  },
+  {
+   "cohort": "global",
+   "state": "Actual_exchange_off",
+   "line": "C18O",
+   "common_particles": 1904,
+   "top1_share": 0.029972319528483,
+   "top10_share": 0.14294116805437213,
+   "top50_share": 0.40053963017920385,
+   "effective_particles": 187.13397695763973
+  },
+  {
+   "cohort": "global",
+   "state": "Uniform_exchange_on",
+   "line": "13CO",
+   "common_particles": 1904,
+   "top1_share": 0.053567582204996946,
+   "top10_share": 0.17592654179802517,
+   "top50_share": 0.42284956441220334,
+   "effective_particles": 132.01408292241692
+  },
+  {
+   "cohort": "global",
+   "state": "Uniform_exchange_on",
+   "line": "C18O",
+   "common_particles": 1904,
+   "top1_share": 0.024175307603889532,
+   "top10_share": 0.13896464947083884,
+   "top50_share": 0.38342761842637,
+   "effective_particles": 201.2815523964277
+  },
+  {
+   "cohort": "global",
+   "state": "Uniform_exchange_off",
+   "line": "13CO",
+   "common_particles": 1904,
+   "top1_share": 0.03276150710164872,
+   "top10_share": 0.16550919903861008,
+   "top50_share": 0.42890620379557093,
+   "effective_particles": 157.0184462792285
+  },
+  {
+   "cohort": "global",
+   "state": "Uniform_exchange_off",
+   "line": "C18O",
+   "common_particles": 1904,
+   "top1_share": 0.024132869457400112,
+   "top10_share": 0.1392505958168805,
+   "top50_share": 0.383341808657812,
+   "effective_particles": 201.0128619486447
+  },
+  {
+   "cohort": "outer",
+   "state": "Full",
+   "line": "13CO",
+   "common_particles": 1911,
+   "top1_share": 0.05402646913390232,
+   "top10_share": 0.3141531280893546,
+   "top50_share": 0.6628960901565679,
+   "effective_particles": 65.37439667655086
+  },
+  {
+   "cohort": "outer",
+   "state": "Full",
+   "line": "C18O",
+   "common_particles": 1911,
+   "top1_share": 0.15534851010967818,
+   "top10_share": 0.41038627001314,
+   "top50_share": 0.7176789971236126,
+   "effective_particles": 27.489087270865582
+  },
+  {
+   "cohort": "outer",
+   "state": "Source_removed",
+   "line": "13CO",
+   "common_particles": 1911,
+   "top1_share": 0.07599024737494942,
+   "top10_share": 0.33987250325688434,
+   "top50_share": 0.6768561153887342,
+   "effective_particles": 54.83758291805388
+  },
+  {
+   "cohort": "outer",
+   "state": "Source_removed",
+   "line": "C18O",
+   "common_particles": 1911,
+   "top1_share": 0.18637513755515914,
+   "top10_share": 0.446114388760295,
+   "top50_share": 0.7350339212621213,
+   "effective_particles": 21.234740414376223
+  },
+  {
+   "cohort": "outer",
+   "state": "Actual_exchange_off",
+   "line": "13CO",
+   "common_particles": 1911,
+   "top1_share": 0.06337847331937248,
+   "top10_share": 0.34375335575951915,
+   "top50_share": 0.7100352863794817,
+   "effective_particles": 54.69351687952484
+  },
+  {
+   "cohort": "outer",
+   "state": "Actual_exchange_off",
+   "line": "C18O",
+   "common_particles": 1911,
+   "top1_share": 0.15572127094003455,
+   "top10_share": 0.4105322635815894,
+   "top50_share": 0.7176127670533385,
+   "effective_particles": 27.41513785978372
+  },
+  {
+   "cohort": "outer",
+   "state": "Uniform_exchange_on",
+   "line": "13CO",
+   "common_particles": 1911,
+   "top1_share": 0.050688777720984714,
+   "top10_share": 0.3091871364592672,
+   "top50_share": 0.6355847217305711,
+   "effective_particles": 68.10204016422313
+  },
+  {
+   "cohort": "outer",
+   "state": "Uniform_exchange_on",
+   "line": "C18O",
+   "common_particles": 1911,
+   "top1_share": 0.1569423823845841,
+   "top10_share": 0.39480953372607447,
+   "top50_share": 0.692737293530412,
+   "effective_particles": 28.566714064453194
+  },
+  {
+   "cohort": "outer",
+   "state": "Uniform_exchange_off",
+   "line": "13CO",
+   "common_particles": 1911,
+   "top1_share": 0.06035304285320197,
+   "top10_share": 0.33484751058829965,
+   "top50_share": 0.6733126895075942,
+   "effective_particles": 60.29857395841106
+  },
+  {
+   "cohort": "outer",
+   "state": "Uniform_exchange_off",
+   "line": "C18O",
+   "common_particles": 1911,
+   "top1_share": 0.1570549863942806,
+   "top10_share": 0.3947394800630175,
+   "top50_share": 0.6924418221478985,
+   "effective_particles": 28.554927390509466
+  }
+ ]
+}

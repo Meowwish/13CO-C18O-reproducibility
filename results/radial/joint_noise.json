@@ -1,0 +1,246 @@
+{
+ "definition": "Joint moving-block noise for the observed annular contrast.\n\nAll three coarse annuli and all three lines share the same resampled block\nindices, so the cross-annulus covariance of the off-line residual noise is\nretained instead of being assumed zero. Conditional spectral noise only: no\nbaseline-model, window, calibration, velocity-prior or spatial-noise-field term.",
+ "repeats": 4000,
+ "seed": 2026120102,
+ "annuli": [
+  "0.5-2",
+  "2-4",
+  "4-6"
+ ],
+ "rows": [
+  {
+   "integrated_width_km_s": 60,
+   "block_channels": 1,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6244488533942787,
+    0.688261918284993,
+    0.8024696734719745
+   ],
+   "contrast_4_6_minus_0p5_2": 0.17802082007769582,
+   "joint_noise_se": 0.016875707106592315,
+   "independent_annuli_se": 0.016185671295671035,
+   "correlation_inner_outer": -0.26939740223446534,
+   "percentile_95": [
+    0.14650556191642666,
+    0.2122892241406753
+   ],
+   "middle_minus_inner": {
+    "point": 0.06381306489071426,
+    "joint_noise_se": 0.0074666773694544095
+   },
+   "outer_minus_middle": {
+    "point": 0.11420775518698156,
+    "joint_noise_se": 0.021610307453456455
+   }
+  },
+  {
+   "integrated_width_km_s": 60,
+   "block_channels": 2,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6244488533942787,
+    0.688261918284993,
+    0.8024696734719745
+   ],
+   "contrast_4_6_minus_0p5_2": 0.17802082007769582,
+   "joint_noise_se": 0.021155000641875716,
+   "independent_annuli_se": 0.02022015143772881,
+   "correlation_inner_outer": -0.2923288198731775,
+   "percentile_95": [
+    0.13854856438059263,
+    0.2217480099068028
+   ],
+   "middle_minus_inner": {
+    "point": 0.06381306489071426,
+    "joint_noise_se": 0.00926314351193168
+   },
+   "outer_minus_middle": {
+    "point": 0.11420775518698156,
+    "joint_noise_se": 0.027716308708752142
+   }
+  },
+  {
+   "integrated_width_km_s": 60,
+   "block_channels": 4,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6244488533942787,
+    0.688261918284993,
+    0.8024696734719745
+   ],
+   "contrast_4_6_minus_0p5_2": 0.17802082007769582,
+   "joint_noise_se": 0.02200523793361272,
+   "independent_annuli_se": 0.020847995766287413,
+   "correlation_inner_outer": -0.3346237910861067,
+   "percentile_95": [
+    0.13694047677768492,
+    0.2218384549667519
+   ],
+   "middle_minus_inner": {
+    "point": 0.06381306489071426,
+    "joint_noise_se": 0.0101681510121915
+   },
+   "outer_minus_middle": {
+    "point": 0.11420775518698156,
+    "joint_noise_se": 0.03067279203759948
+   }
+  },
+  {
+   "integrated_width_km_s": 100,
+   "block_channels": 1,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222734867199586,
+    0.6794519104681326,
+    0.834518695333655
+   ],
+   "contrast_4_6_minus_0p5_2": 0.21224520861369633,
+   "joint_noise_se": 0.023843145342274618,
+   "independent_annuli_se": 0.023092141709881747,
+   "correlation_inner_outer": -0.26343696388843374,
+   "percentile_95": [
+    0.1675278699954243,
+    0.2611489024034197
+   ],
+   "middle_minus_inner": {
+    "point": 0.057178423748173945,
+    "joint_noise_se": 0.009336161965592981
+   },
+   "outer_minus_middle": {
+    "point": 0.1550667848655224,
+    "joint_noise_se": 0.029806505054660655
+   }
+  },
+  {
+   "integrated_width_km_s": 100,
+   "block_channels": 2,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222734867199586,
+    0.6794519104681326,
+    0.834518695333655
+   ],
+   "contrast_4_6_minus_0p5_2": 0.21224520861369633,
+   "joint_noise_se": 0.030395133242802862,
+   "independent_annuli_se": 0.02932708845903486,
+   "correlation_inner_outer": -0.2993830416395511,
+   "percentile_95": [
+    0.1586679091292373,
+    0.27853252060758166
+   ],
+   "middle_minus_inner": {
+    "point": 0.057178423748173945,
+    "joint_noise_se": 0.011843904357467936
+   },
+   "outer_minus_middle": {
+    "point": 0.1550667848655224,
+    "joint_noise_se": 0.0388036039975727
+   }
+  },
+  {
+   "integrated_width_km_s": 100,
+   "block_channels": 4,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222734867199586,
+    0.6794519104681326,
+    0.834518695333655
+   ],
+   "contrast_4_6_minus_0p5_2": 0.21224520861369633,
+   "joint_noise_se": 0.03036148776523246,
+   "independent_annuli_se": 0.02908415903262299,
+   "correlation_inner_outer": -0.3237723017670818,
+   "percentile_95": [
+    0.15635975988591566,
+    0.27405741084118507
+   ],
+   "middle_minus_inner": {
+    "point": 0.057178423748173945,
+    "joint_noise_se": 0.012817039405846832
+   },
+   "outer_minus_middle": {
+    "point": 0.1550667848655224,
+    "joint_noise_se": 0.04148792921163123
+   }
+  },
+  {
+   "integrated_width_km_s": 164,
+   "block_channels": 1,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222893616131925,
+    0.688136647416055,
+    0.9539133608566133
+   ],
+   "contrast_4_6_minus_0p5_2": 0.3316239992434208,
+   "joint_noise_se": 0.04647051118680477,
+   "independent_annuli_se": 0.045432172019416,
+   "correlation_inner_outer": -0.2720751748186602,
+   "percentile_95": [
+    0.2502417669041365,
+    0.4343294267907528
+   ],
+   "middle_minus_inner": {
+    "point": 0.06584728580286248,
+    "joint_noise_se": 0.013883847137051875
+   },
+   "outer_minus_middle": {
+    "point": 0.2657767134405583,
+    "joint_noise_se": 0.054843224005963385
+   }
+  },
+  {
+   "integrated_width_km_s": 164,
+   "block_channels": 2,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222893616131925,
+    0.688136647416055,
+    0.9539133608566133
+   ],
+   "contrast_4_6_minus_0p5_2": 0.3316239992434208,
+   "joint_noise_se": 0.056863710297983844,
+   "independent_annuli_se": 0.055387857563005335,
+   "correlation_inner_outer": -0.3070063863814765,
+   "percentile_95": [
+    0.23486920346025786,
+    0.4550572264463199
+   ],
+   "middle_minus_inner": {
+    "point": 0.06584728580286248,
+    "joint_noise_se": 0.017580562621535012
+   },
+   "outer_minus_middle": {
+    "point": 0.2657767134405583,
+    "joint_noise_se": 0.06894368939058532
+   }
+  },
+  {
+   "integrated_width_km_s": 164,
+   "block_channels": 4,
+   "valid_fraction": 1.0,
+   "log_R13_18": [
+    0.6222893616131925,
+    0.688136647416055,
+    0.9539133608566133
+   ],
+   "contrast_4_6_minus_0p5_2": 0.3316239992434208,
+   "joint_noise_se": 0.060096843967036594,
+   "independent_annuli_se": 0.05831077277261278,
+   "correlation_inner_outer": -0.3389989554855443,
+   "percentile_95": [
+    0.22904583999868602,
+    0.4654391424082763
+   ],
+   "middle_minus_inner": {
+    "point": 0.06584728580286248,
+    "joint_noise_se": 0.01919999397535466
+   },
+   "outer_minus_middle": {
+    "point": 0.2657767134405583,
+    "joint_noise_se": 0.07651792329439418
+   }
+  }
+ ]
+}

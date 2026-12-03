@@ -1,11 +1,11 @@
 {
   "bundle_payload_files_verified": 15,
-  "inventory": "Verified 194 candidate files.",
-  "inventory_sha256": "e15cc0923e0ad8d3ef1e3ec99cb67a423d995a0906fc5ea26660c8ecd4bc7fea",
+  "inventory": "Verified 212 candidate files.",
+  "inventory_sha256": "d248c325d76c6ca1c85a014b51b0b7e0955c5b219353f991feaa76b21bd4d2db",
   "level_1": {
     "PNGs_byte_identical": 4,
     "current_velocity_aligned_observations": true,
-    "files_verified": 194,
+    "files_verified": 212,
     "independent_chemistry_recomputed": false,
     "passed": true,
     "physical_accuracy_claim": false,
@@ -26,12 +26,43 @@
     "scope": "Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.",
     "surrogate_predictions": 0
   },
+  "level_2_joint_annular_noise": {
+    "passed": true,
+    "values_compared": 144
+  },
+  "level_2_luminosity_concentration": {
+    "passed": true,
+    "values_compared": 160
+  },
+  "level_2_sensitivity_probes": {
+    "passed": true,
+    "values_compared": 725
+  },
   "level_2_submission_diagnostics": {
     "passed": true,
     "values_compared": 420
   },
   "levels_3_and_4": "not executed: source provided, portable rerun not verified",
   "physical_accuracy_claim": false,
-  "python_sources_parsed": 101,
-  "release": "direct-reference-20261201-r2"
+  "python_sources_parsed": 108,
+  "release": "direct-reference-20261203",
+  "verification_scope": {
+    "carried_over_from_r2_and_rerun_here": [
+      "inventory",
+      "level_1",
+      "level_1_annular_figure_PNG_byte_identical",
+      "level_2_independent_replay",
+      "level_2_submission_diagnostics",
+      "level_2_annular_comparison"
+    ],
+    "new_in_this_release": [
+      "level_2_joint_annular_noise",
+      "level_2_sensitivity_probes",
+      "level_2_luminosity_concentration"
+    ],
+    "not_verified": [
+      "chemical solutions (reference and probes) on an independent system",
+      "observational reduction from the public cubes on an independent system"
+    ]
+  }
 }

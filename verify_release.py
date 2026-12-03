@@ -99,6 +99,31 @@ def main():
         compared = sum(close(new[k], old[k], k) for k in
                        ('pixel_counts_nested', 'observed', 'observed_contrast_4_6_minus_0p5_2', 'model'))
         report['level_2_annular_comparison'] = dict(passed=True, values_compared=compared)
+    if args.bundle:
+        run('scripts/joint_noise.py', '--workflow', workflow, '--results', ROOT / 'results',
+            '--output', args.output / 'joint_noise.json')
+        new = json.loads((args.output / 'joint_noise.json').read_text())
+        old = json.loads((ROOT / 'results/radial/joint_noise.json').read_text())
+        report['level_2_joint_annular_noise'] = dict(passed=True, values_compared=close(new['rows'], old['rows'], 'rows'))
+        run('scripts/luminosity_concentration.py', '--workflow', workflow, '--output', args.output / 'luminosity_concentration.json')
+        new = json.loads((args.output / 'luminosity_concentration.json').read_text())
+        old = json.loads((ROOT / 'results/diagnostics/luminosity_concentration.json').read_text())
+        report['level_2_luminosity_concentration'] = dict(passed=True, values_compared=close(new['rows'], old['rows'], 'rows'))
+        run('scripts/variants_common.py', '--workflow', workflow, '--results', ROOT / 'results',
+            '--output', args.output / 'common_domain.json')
+        new = json.loads((args.output / 'common_domain.json').read_text())
+        old = json.loads((ROOT / 'results/variants/common_domain.json').read_text())
+        compared = sum(close(new[k], old[k], k) for k in
+                       ('common_draws', 'attempted_draws', 'per_variant_qualified', 'annuli_and_apertures',
+                        'contrast_4_6_minus_0p5_2', 'known_fiducial_light_domain_loss'))
+        report['level_2_sensitivity_probes'] = dict(passed=True, values_compared=compared)
+        report['verification_scope'] = dict(
+            carried_over_from_r2_and_rerun_here=['inventory', 'level_1', 'level_1_annular_figure_PNG_byte_identical',
+                                                 'level_2_independent_replay', 'level_2_submission_diagnostics',
+                                                 'level_2_annular_comparison'],
+            new_in_this_release=['level_2_joint_annular_noise', 'level_2_sensitivity_probes', 'level_2_luminosity_concentration'],
+            not_verified=['chemical solutions (reference and probes) on an independent system',
+                          'observational reduction from the public cubes on an independent system'])
     report['levels_3_and_4'] = 'not executed: source provided, portable rerun not verified'
     report['physical_accuracy_claim'] = False
     (args.output / 'verify_report.json').write_text(json.dumps(report, indent=2, sort_keys=True) + '\n')

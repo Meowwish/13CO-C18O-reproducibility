@@ -39,6 +39,10 @@
   {10.3847/1538-4357/aa7561}, \href
   {https://ui.adsabs.harvard.edu/abs/2017ApJ...843...38G} {843, 38}
 
+\bibitem[\protect\citeauthoryear{{Grudi{\'c}}}{{Grudi{\'c}}}{2021}]{Grudic_meshoid_2021}
+{Grudi{\'c}} M.~Y.,  2021, {meshoid}, \url
+  {https://github.com/mikegrudic/meshoid}
+
 \bibitem[\protect\citeauthoryear{{Henkel} \& {Mauersberger}}{{Henkel} \&
   {Mauersberger}}{1993}]{Henkel1993}
 {Henkel} C.,  {Mauersberger} R.,  1993, \aap, \href
@@ -47,6 +51,11 @@
 \bibitem[\protect\citeauthoryear{{Hopkins}}{{Hopkins}}{2015}]{gizmo}
 {Hopkins} P.~F.,  2015, \mn@doi [\mnras] {10.1093/mnras/stv195}, \href
   {https://ui.adsabs.harvard.edu/abs/2015MNRAS.450...53H} {450, 53}
+
+\bibitem[\protect\citeauthoryear{{Horvitz} \& {Thompson}}{{Horvitz} \&
+  {Thompson}}{1952}]{Horvitz1952}
+{Horvitz} D.~G.,  {Thompson} D.~J.,  1952, \mn@doi [Journal of the American
+  Statistical Association] {10.1080/01621459.1952.10483446}, 47, 663
 
 \bibitem[\protect\citeauthoryear{{Jim{\'e}nez-Donaire}
   et~al.,}{{Jim{\'e}nez-Donaire} et~al.}{2017}]{jimenez2017}
@@ -59,6 +68,10 @@
 {Karakas} A.~I.,  {Lugaro} M.,  2016, \mn@doi [\apj]
   {10.3847/0004-637X/825/1/26}, \href
   {https://ui.adsabs.harvard.edu/abs/2016ApJ...825...26K} {825, 26}
+
+\bibitem[\protect\citeauthoryear{{Kim} et~al.,}{{Kim} et~al.}{2016}]{Kim16b}
+{Kim} J.-h.,  et~al., 2016, \mn@doi [\apj] {10.3847/1538-4357/833/2/202}, \href
+  {https://ui.adsabs.harvard.edu/abs/2016ApJ...833..202K} {833, 202}
 
 \bibitem[\protect\citeauthoryear{{Krumholz}}{{Krumholz}}{2014}]{despotic}
 {Krumholz} M.~R.,  2014, \mn@doi [\mnras] {10.1093/mnras/stt2000}, \href
@@ -91,6 +104,16 @@
 Schinnerer E.,  Meidt S.~E.,  Pety J.,  Hughes A.,  Colombo D.,  Garcia-Burillo
   S.,   et~al., 2013, \mn@doi [\apj] {10.1088/0004-637X/779/1/42}, 779, 42
 
+\bibitem[\protect\citeauthoryear{{Sch{\"o}ier}, {van der Tak}, {van Dishoeck}
+  \& {Black}}{{Sch{\"o}ier} et~al.}{2005}]{Schoier2005}
+{Sch{\"o}ier} F.~L.,  {van der Tak} F.~F.~S.,  {van Dishoeck} E.~F.,   {Black}
+  J.~H.,  2005, \mn@doi [\aap] {10.1051/0004-6361:20041729}, 432, 369
+
+\bibitem[\protect\citeauthoryear{{Smith} et~al.,}{{Smith}
+  et~al.}{2017}]{Smith17a}
+{Smith} B.~D.,  et~al., 2017, \mn@doi [\mnras] {10.1093/mnras/stw3291}, \href
+  {http://adsabs.harvard.edu/abs/2017MNRAS.466.2217S} {466, 2217}
+
 \bibitem[\protect\citeauthoryear{{Sukhbold}, {Ertl}, {Woosley}, {Brown}  \&
   {Janka}}{{Sukhbold} et~al.}{2016}]{Sukhbold2016}
 {Sukhbold} T.,  {Ertl} T.,  {Woosley} S.~E.,  {Brown} J.~M.,   {Janka} H.~T.,
@@ -102,6 +125,12 @@ Schinnerer E.,  Meidt S.~E.,  Pety J.,  Hughes A.,  Colombo D.,  Garcia-Burillo
 {Sz{\H{u}}cs} L.,  {Glover} S. C.~O.,   {Klessen} R.~S.,  2014, \mn@doi
   [\mnras] {10.1093/mnras/stu2013}, \href
   {https://ui.adsabs.harvard.edu/abs/2014MNRAS.445.4055S} {445, 4055}
+
+\bibitem[\protect\citeauthoryear{{Tielens} \& {Hollenbach}}{{Tielens} \&
+  {Hollenbach}}{1985}]{TH1985}
+{Tielens} A.~G.~G.~M.,  {Hollenbach} D.,  1985, \mn@doi [\apj]
+  {10.1086/163111}, \href
+  {https://ui.adsabs.harvard.edu/abs/1985ApJ...291..722T} {291, 722}
 
 \bibitem[\protect\citeauthoryear{{Visser}, {van Dishoeck}  \& {Black}}{{Visser}
   et~al.}{2009}]{visser2009}
@@ -115,11 +144,11 @@ Schinnerer E.,  Meidt S.~E.,  Pety J.,  Hughes A.,  Colombo D.,  Garcia-Burillo
   [\apjl] {10.1086/182115}, \href
   {https://ui.adsabs.harvard.edu/abs/1976ApJ...205L.165W} {205, L165}
 
-\bibitem[\protect\citeauthoryear{{Wilson} \& {Rood}}{{Wilson} \&
-  {Rood}}{1994}]{Wilson1994}
-{Wilson} T.~L.,  {Rood} R.,  1994, \mn@doi [\araa]
-  {10.1146/annurev.aa.32.090194.001203}, \href
-  {https://ui.adsabs.harvard.edu/abs/1994ARA&A..32..191W} {32, 191}
+\bibitem[\protect\citeauthoryear{{Wibking} \& {Krumholz}}{{Wibking} \&
+  {Krumholz}}{2023}]{WK23}
+{Wibking} B.~D.,  {Krumholz} M.~R.,  2023, \mn@doi [\mnras]
+  {10.1093/mnras/stac2648}, \href
+  {https://ui.adsabs.harvard.edu/abs/2023MNRAS.521.5972W} {521, 5972}
 
 \bibitem[\protect\citeauthoryear{{Yang}, {Stancil}, {Balakrishnan}  \&
   {Forrey}}{{Yang} et~al.}{2010}]{Yang2010}

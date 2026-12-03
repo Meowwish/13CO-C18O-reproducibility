@@ -1,0 +1,151 @@
+{
+ "passed": true,
+ "calls": 16,
+ "max_dex_vs_stored_reference": 5.601881432634087e-10,
+ "rows": [
+  {
+   "sample_index": 0,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 212.95005388790742,
+   "error": ""
+  },
+  {
+   "sample_index": 0,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 169.44353787810542,
+   "error": ""
+  },
+  {
+   "sample_index": 1,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 262.7250499341171,
+   "error": ""
+  },
+  {
+   "sample_index": 1,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 132.97360379598103,
+   "error": ""
+  },
+  {
+   "sample_index": 2,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 277.68317038496025,
+   "error": ""
+  },
+  {
+   "sample_index": 2,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 281.0508376790676,
+   "error": ""
+  },
+  {
+   "sample_index": 4,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 317.3139993639197,
+   "error": ""
+  },
+  {
+   "sample_index": 4,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 155.4976511958521,
+   "error": ""
+  },
+  {
+   "sample_index": 6,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 497.2585627429653,
+   "error": ""
+  },
+  {
+   "sample_index": 6,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 258.40152359590866,
+   "error": ""
+  },
+  {
+   "sample_index": 7,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 283.62766565801576,
+   "error": ""
+  },
+  {
+   "sample_index": 7,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 279.24270915798843,
+   "error": ""
+  },
+  {
+   "sample_index": 10,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 347.4938810460735,
+   "error": ""
+  },
+  {
+   "sample_index": 10,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 163.52034614491276,
+   "error": ""
+  },
+  {
+   "sample_index": 11,
+   "backend": 0,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 438.114987910958,
+   "error": ""
+  },
+  {
+   "sample_index": 11,
+   "backend": 1,
+   "strict": true,
+   "agrees": true,
+   "clouds_modified": 1,
+   "seconds": 222.21223300904967,
+   "error": ""
+  }
+ ]
+}

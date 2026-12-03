@@ -35,7 +35,12 @@ This checks the archive hash, unpacks it, and runs
   `results/diagnostics/submission_diagnostics.json`;
 - `scripts/radial_annuli.py`: annular means of the aligned M51 spectra and of
   the model from pixel-count-weighted differences of the nested apertures,
-  compared with `results/radial/annular_comparison.json`.
+  compared with `results/radial/annular_comparison.json`;
+- `scripts/joint_noise.py`: joint moving-block noise of the observed annular
+  contrast, compared with `results/radial/joint_noise.json`;
+- `scripts/variants_common.py`: the sensitivity-probe contrasts on the
+  four-state common domain, from `results/variants/variants.npz` and the
+  bundle, compared with `results/variants/common_domain.json`.
 
 Without `--bundle`, `verify_release.py` runs level 1 and a syntax check of all
 released Python sources only.
@@ -65,3 +70,14 @@ model comparison; `workflow/paws_CO12_benchmark_20261124/paws_headers.py`
 reconstructs the PAWS velocity axis. The scripts expect the public PAWS and
 CLAWS cubes at the paths of the original working tree. The aligned spectra
 themselves are in the data bundle and are used at level 2.
+
+## Sensitivity probes (level 3 provenance)
+
+`workflow/physics_variants_20261201/` holds the code that solved the probes:
+`campaign.py` (selection of particles, factors, tasks, control gate, review),
+`variant_worker.py` (the wrapper that scales the radiation field, cosmic-ray
+rate and dust properties on top of the reference solver) and `analyze.py`.
+`results/variants/prepared.json` records the factors and task counts and
+`results/variants/control_gate.json` the unit-factor control. Re-solving the
+probes requires the same environment as level 3 and has not been repeated on
+an independent system.

@@ -1,0 +1,17 @@
+{
+ "complete": true,
+ "states_attempted": 5508,
+ "states_missing_output": 0,
+ "qualified_by_variant": {
+  "rad": 1790,
+  "dust": 1782,
+  "rad_dust": 1772
+ },
+ "call_status_counts": {
+  "1": 10776,
+  "-2": 112,
+  "-1": 128
+ },
+ "variants_sha256": "eec20344b1b497dbf4440393febdc10df6566696e3af07cdc9cdf22e7ebc7aaf",
+ "note": "Unqualified states stay unknown; no retries or imputation."
+}

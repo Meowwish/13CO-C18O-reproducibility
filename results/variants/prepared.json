@@ -1,0 +1,56 @@
+{
+ "selected_draws": 1836,
+ "fiducial_qualified_among_selected": 1790,
+ "tasks": 11032,
+ "partitions": 27,
+ "control_draws": [
+  0,
+  1,
+  2,
+  4,
+  6,
+  7,
+  10,
+  11
+ ],
+ "SFR_surface_density_relative_to_7_8kpc": {
+  "1": 2.976962955145354,
+  "2": 3.058687513527678,
+  "3": 1.2186220235288314,
+  "4": 1.1803043311435422,
+  "5": 1.262602389097965,
+  "6": 1.267333100656294,
+  "7": 1.0
+ },
+ "dust_reference_x12C_plus_x16O": 0.0005998397767315913,
+ "weighted_quantiles_selected": {
+  "radius_kpc": [
+   0.6095138693150904,
+   3.6512914676062165,
+   5.997353643470246
+  ],
+  "rad_factor": [
+   1.1803043311435422,
+   1.262602389097965,
+   3.058687513527678
+  ],
+  "dust_factor": [
+   0.8236498294552477,
+   1.3684714750582854,
+   4.00579141974288
+  ]
+ },
+ "clipped": {
+  "rad": 0,
+  "dust": 110
+ },
+ "inputs_sha256": {
+  "sample.h5": "9ec134db1f3cb80654f53b540ecacd6bb0451a8675660ef5ebafe820a0f7bdb4",
+  "population_sigma.npz": "6c51197fb90182aec722ebf73a346e7c782c82115b084ea6ab7a993451a3c914",
+  "geometry.npz": "97255a18d42103350ebc7c9395dc784daffc65f53fca4c1d19e774e4da0577af"
+ },
+ "code_sha256": {
+  "campaign.py": "6b65ef9b34fac1aa560900605821af7b5f4686a3affff300f7ba5ae4177f9434",
+  "variant_worker.py": "33eeb83e0ad9e91d5f09156218a484d6d5a47e1539ab71612da40a35bcbfe26c"
+ }
+}
