@@ -1,19 +1,23 @@
 # Reproduction materials: stellar enrichment and 13CO/C18O emission
 
-Unpublished review candidate direct-reference-20261220-r9-candidate. It accompanies *How stellar enrichment and carbon exchange shape 13CO/C18O emission in a simulated galactic disc* (Zhang & Krumholz). See verification/verify_report.json for completed checks. The matching source
+Release `direct-reference-20261220`. It accompanies *How stellar enrichment and carbon exchange shape 13CO/C18O emission in a simulated galactic disc* (Zhang & Krumholz). See verification/verify_report.json for completed checks. The matching source
 and PDF are in `paper/`. The manuscript repository is
 https://github.com/Meowwish/13CO-C18O.
 
-All results use direct chemical and radiative solutions of probability-sampled
-particles (subgrid clumping on, nonthermal dispersion 2 km/s) in the mass-refined
-RoSE output 575. No surrogate model enters any result.
+The simulated emission comes from direct chemical and radiative solutions for
+probability samples of mass-refined RoSE output 575. The reference model uses
+subgrid clumping and a nonthermal dispersion of 2 km/s. An earlier emulator
+helped define sampling strata. All reported model line intensities use direct
+solutions. The sensitivity tests vary selected physical assumptions.
+
+The [verified build](https://github.com/Meowwish/13CO-C18O-reproducibility/tree/5ea1a574e3c96ab2e9a41b08ecbd3e1afb9953ba) preserves the exact manifest used by [the verification report](verification/verify_report.json). Its R9 identifier and manifest hash refer to that build. Only documentation, version metadata and archive locations changed for release. The manuscript, code, results and verification outputs are identical. The earlier tag mentioned in the PDF identifies the baseline available when the text was written.
 
 ## What can be reproduced
 
 | Level | Content | Needs | Status |
 |---|---|---|---|
-| 1 | Rebuild the three original TeX files, paired.tex, shielding.tex, extraction.tex, gas.tex, inventory.tex and empire_table.tex and five figures from the result tables in `results/` | this repository | verified, byte-identical |
-| 2 | Recompute the statistical estimates (profiles, paired responses, radial and SFR slopes, matched-disc intensities, matched annular M51 comparison and its joint noise, submission diagnostics, sensitivity-probe contrasts) from cached direct solutions, inclusion probabilities and projection kernels | the data bundle in `DATA_CATALOGUE.json` | verified |
+| 1 | Rebuild the three original TeX files, paired.tex, shielding.tex, extraction.tex, gas.tex, inventory.tex and empire_table.tex and five figures from the result tables in `results/` | this repository | verified for TeX and PNG outputs |
+| 2 | Recompute the statistical estimates (profiles, paired responses, radial and SFR slopes, matched-disc intensities, matched annular M51 comparison and its joint noise, submission diagnostics, sensitivity-probe contrasts) from cached direct solutions, inclusion probabilities and projection kernels | the three archives in `DATA_CATALOGUE.json` and public CLAWS files for the map check | verified |
 | 3 | Repeat the chemical and radiative solutions | bundle inputs, DESPOTIC build, sources in `workflow/` | source provided; portable rerun **not verified** |
 | 4 | Repeat the PAWS/CLAWS reduction from the public cubes | public cubes, sources in `workflow/` | source provided; portable rerun **not verified** |
 
@@ -46,10 +50,10 @@ calibrate the nominal sampling intervals.
 
 ## Data not in this repository
 
-Cached direct solutions and projection operators (about 50 MB) are held on NCI
-Gadi; see `DATA_CATALOGUE.json`. Request them from chuhan.zhang@anu.edu.au,
+The three archives of direct solutions, projection operators and aligned spectra (about 59 MB in total) are held on NCI
+Gadi. See `DATA_CATALOGUE.json`. Request them from chuhan.zhang@anu.edu.au,
 quoting the release and bundle identifiers. Upstream RoSE simulation code and
-raw snapshots are not distributed. PAWS and CLAWS cubes are available from the
+raw snapshots are not distributed. PAWS, CLAWS and EMPIRE cubes are available from the
 IRAM archives.
 
 ## Statement-to-evidence table
@@ -73,7 +77,7 @@ provenance from the working system and are not needed for levels 1 and 2.
 
 ## Outer-disc shielding experiment
 
-For Table 4, request both entries in DATA_CATALOGUE.json. The original archive supplies survey weights, masks and geometry. The separate matched.npz file holds the radiative and chemical states. Use a fresh output directory and pass both files to the verifier.
+For Table 4, request `direct-states-and-operators` and `radial-shielding` from `DATA_CATALOGUE.json`. The original archive supplies survey weights, masks and geometry. The separate matched.npz file holds the radiative and chemical states. Use a fresh output directory and pass both files to the verifier.
 
 ```
 python3 verify_release.py --bundle /path/to/direct-states-and-operators.tar --matched /path/to/matched.npz --output /path/to/new-output

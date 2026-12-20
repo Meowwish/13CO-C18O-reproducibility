@@ -5,13 +5,18 @@
   "level_3_chemical_solutions": "source provided; portable rerun not verified",
   "level_4_observational_reduction": "source provided; portable rerun not verified",
   "physical_accuracy_claim": false,
-  "published": false,
+  "promotion": "Documentation, version metadata and data locations only. All paper, code, results and verification files match the tested commit.",
+  "publication_scope": "GitHub reproduction materials",
+  "published": true,
   "raw_RoSE_included": false,
-  "release": "direct-reference-20261220-r9-candidate",
-  "supersedes": "Based on direct-reference-20261203 and the unpublished 4 December revision",
+  "release": "direct-reference-20261220",
+  "supersedes": "direct-reference-20261203",
   "supersedes_candidates": [
     "direct-reference-20261125-candidate",
     "direct-reference-20261126-candidate"
   ],
-  "surrogate_models_used": false
+  "surrogate_models_used": false,
+  "verified_build": "direct-reference-20261220-r9-candidate",
+  "verified_commit": "5ea1a574e3c96ab2e9a41b08ecbd3e1afb9953ba",
+  "verified_inventory_sha256": "b6ce489740180658edd7c3340ab481d7dc3a61d3f337abf05c03e7aef81fa8b7"
 }

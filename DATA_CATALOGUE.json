@@ -15,7 +15,7 @@
       "bytes": 8584589,
       "content": "Accepted flags, abundances, temperatures and radiative diagnostics for two shielding choices on the two probability samples.",
       "id": "radial-shielding",
-      "path": "/g/data/jh2/cz4203/13CO_C18O_reproducibility/direct-reference-20261220-r3-candidate/matched.npz",
+      "path": "/g/data/jh2/cz4203/13CO_C18O_reproducibility/direct-reference-20261220/matched.npz",
       "sha256": "a28c77c7a265d77d8480eb3f09986eae98dc4ed26c66d5a3d5498546e3ec002f",
       "supports": "Level 2 radial mechanism tests"
     },
@@ -23,13 +23,13 @@
       "bytes": 728754,
       "content": "EMPIRE aligned spectra, matching model projection kernels, draw indices, pixel counts and geometry for eight targets.",
       "id": "empire",
-      "path": "/g/data/jh2/cz4203/13CO_C18O_reproducibility/direct-reference-20261220-r5-candidate/empire.npz",
+      "path": "/g/data/jh2/cz4203/13CO_C18O_reproducibility/direct-reference-20261220/empire.npz",
       "sha256": "582b442676ffbf7517503a6ddd82d1e723cb0051a468d2471aedb03f6555c0fa",
       "supports": "Level 2, together with direct-states-and-operators"
     }
   ],
   "contact": "chuhan.zhang@anu.edu.au",
   "not_distributed": "Upstream RoSE simulation code and raw snapshots. PAWS/CLAWS cubes are public at the IRAM archives. EMPIRE cubes are public at IRAM.",
-  "release": "direct-reference-20261220-r9-candidate",
+  "release": "direct-reference-20261220",
   "request": "Email the contact with the release and bundle identifiers. Archives are held on NCI Gadi /g/data and are not on scratch."
 }

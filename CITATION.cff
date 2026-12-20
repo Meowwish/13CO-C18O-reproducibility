@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Please cite the associated manuscript when using these reproduction materials."
 title: "Reproduction materials for How stellar enrichment and carbon exchange shape 13CO/C18O emission in a simulated galactic disc"
 type: software
-version: "direct-reference-20261220-r9-candidate"
+date-released: 2026-12-20
+version: "direct-reference-20261220"
 authors:
   - family-names: Zhang
     given-names: Chuhan

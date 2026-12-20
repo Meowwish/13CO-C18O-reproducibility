@@ -1,6 +1,6 @@
 # Statement-to-evidence table
 
-Release `direct-reference-20261220-r9-candidate`. Each row links a quantitative statement of
+Release `direct-reference-20261220`. Each row links a quantitative statement of
 the manuscript (`paper/main.tex`) to the file that holds the number, the script
 that produces it, the inputs that script needs, and the check that
 `verify_release.py` applies. "Bundle" is the data archive listed in
@@ -18,7 +18,7 @@ that produces it, the inputs that script needs, and the check that
 | Outer-sample whole-field value 7.04 (5.1) | `results/native/profiles.json` (cohort `outer`, region `full_field`) | `independent_replay.py` | bundle | replayed independently | rerun |
 | Annular profiles; Figures 1 and 2 (5.2) | `results/native/profiles.json` | `reproduce.py --plots`; `independent_replay.py` | result tables; bundle | figures rebuilt byte-identical (PNG); estimates replayed | rerun |
 | Outer slopes, all states (5.2) | `results/native/radial_covariance_and_shapes.json` | `independent_replay.py` | bundle | replayed independently | rerun |
-| Full shielding and transfer experiment, outer sample, Table 4 (5.2) | results/native/shielding.json | scripts/shielding.py, scripts/mechanisms.py and crosscheck.py | both files in DATA_CATALOGUE.json | two implementations of slopes, paired changes and SE | new |
+| Full shielding and transfer experiment, outer sample, Table 4 (5.2) | results/native/shielding.json | scripts/shielding.py, scripts/mechanisms.py and crosscheck.py | bundle and matched.npz | two implementations of slopes, paired changes and SE | new |
 | Four-state interaction in both samples and annulus omission check (5.1, 5.2) | results/native/paired_science.json | scripts/paired_science.py | bundle | script rerun | new |
 | Line responses, inner and outer exchange, exposure, excluded known light and disk-only contrast (5-7) | results/native/paired_science.json and results/radial/joint_noise.json | scripts/paired_science.py and scripts/joint_noise.py | bundle, archived tables | rerun | new |
 | Outer slope differences, uniform/off minus Full and five paired interventions, 1911 draws (5.2) | results/native/paired_science.json | scripts/paired_science.py and independent_replay.py | bundle | two implementations of point and SE | new |

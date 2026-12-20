@@ -3,6 +3,16 @@
 Python 3.11 with the versions in `requirements.txt`. On NCI Gadi run
 `module load python3/3.11.0` and use a PBS job for everything below.
 
+## Replaying the full set of verified checks
+
+Use the three files listed in `DATA_CATALOGUE.json`. The map comparison additionally needs the uncompressed CLAWS files listed under Annular extraction in M51, Astropy and SciPy. Use an output directory that does not exist yet.
+
+```sh
+python3 verify_release.py --bundle /path/direct-states-and-operators.tar --matched /path/matched.npz --empire /path/empire.npz --maps /path/to/CLAWS --output /fresh/full-check
+```
+
+Omit `--maps` to skip only the remeasurement of the CLAWS maps. The archived report records the R9 build before release metadata changed. See `RELEASE_STATUS.json` for its commit and inventory checksum.
+
 ## Level 1: tables and figures
 
 ```
@@ -10,9 +20,9 @@ python reproduce.py --verify-only
 python reproduce.py --plots --output /fresh/output
 ```
 
-The first command checks every file against `FILE_SHA256.json`. The second
+The first command checks all listed files against `FILE_SHA256.json`. The second
 rebuilds `numbers.tex`, `global_table.tex`, `disk_table.tex` and the four
-figures and requires them to be byte-identical to those in `paper/`. The fifth
+figures and checks the TeX and PNG files for byte identity with those in `paper/`. The fifth
 figure is rebuilt by
 `python scripts/plot_annuli.py --results results/radial/annular_comparison.json --output /fresh/output`.
 
@@ -86,7 +96,7 @@ The verification program also regenerates paper/paired.tex from results/native/p
 
 ## Outer-disc shielding experiment
 
-For Table 4, request both entries in DATA_CATALOGUE.json. The original archive supplies survey weights, masks and geometry. The separate matched.npz file holds the radiative and chemical states. Use a fresh output directory and pass both files to the verifier.
+For Table 4, request `direct-states-and-operators` and `radial-shielding` from `DATA_CATALOGUE.json`. The original archive supplies survey weights, masks and geometry. The separate matched.npz file holds the radiative and chemical states. Use a fresh output directory and pass both files to the verifier.
 
 ```
 python3 verify_release.py --bundle /path/to/direct-states-and-operators.tar --matched /path/to/matched.npz --output /path/to/new-output
