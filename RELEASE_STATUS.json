@@ -1,13 +1,17 @@
 {
-  "release": "direct-reference-20261203",
-  "supersedes": "direct-reference-20261201-r2 (same results; adds the joint annular noise estimate, the radiation/dust sensitivity probes, the statement-to-evidence table and the completeness-revised manuscript)",
-  "supersedes_candidates": ["direct-reference-20261125-candidate", "direct-reference-20261126-candidate"],
   "historical_tag": "paper-e9e9d9e-20261109",
-  "level_1_tables_and_figures": "verified in PBS; see verification/verify_report.json",
-  "level_2_cached_state_statistics": "verified in PBS against the Gadi bundle; see verification/verify_report.json",
+  "level_1_tables_and_figures": "See verification/verify_report.json",
+  "level_2_cached_state_statistics": "See verification/verify_report.json",
   "level_3_chemical_solutions": "source provided; portable rerun not verified",
   "level_4_observational_reduction": "source provided; portable rerun not verified",
-  "surrogate_models_used": false,
+  "physical_accuracy_claim": false,
+  "published": false,
   "raw_RoSE_included": false,
-  "physical_accuracy_claim": false
+  "release": "direct-reference-20261220-r9-candidate",
+  "supersedes": "Based on direct-reference-20261203 and the unpublished 4 December revision",
+  "supersedes_candidates": [
+    "direct-reference-20261125-candidate",
+    "direct-reference-20261126-candidate"
+  ],
+  "surrogate_models_used": false
 }

@@ -24,6 +24,7 @@ def main():
     if os.uname().nodename.startswith('gadi-'):
         assert os.environ.get('PBS_JOBID'), 'plot under PBS on Gadi'
     d = json.loads(args.results.read_text())
+    moments=json.loads(args.results.with_name('extraction.json').read_text())['regions']
     plt.rcParams.update({'font.size': 10, 'axes.labelsize': 10, 'axes.titlesize': 11, 'legend.fontsize': 8})
     fig, axes = plt.subplots(1, 2, figsize=(8.4, 4.0), constrained_layout=True)
     for ax, key, se_key, title in ((axes[0], 'R13_18', 'log_R13_18_sampling_se', r'$W_{13}/W_{18}$'),
@@ -42,7 +43,10 @@ def main():
             assert r['bounded']
             lo, hi = r['interval_95']
             ax.errorbar(X[j], r['point'], yerr=[[r['point'] - lo], [hi - r['point']]], color='k', marker='s', capsize=3,
-                        label='M51 aligned; conditional noise 95%' if j == 0 else None)
+                        label='M51 aligned (noise 95%)' if j == 0 else None)
+        if key=='R13_18':
+            ax.plot(X, [moments[k]['moments_R'] for k in ANNULI], ls='none',marker='D',
+                    ms=7,mfc='none',mec='#743897',mew=1.5,zorder=6,label='M51 CLAWS moments')
         ax.set(title=title, xlabel='Annulus [kpc]', ylabel='Ratio of annular mean intensities', xticks=X,
                xticklabels=['0.5–2', '2–4', '4–6'], xlim=(.5, 5.75))
         ax.grid(alpha=.2)

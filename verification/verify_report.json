@@ -1,31 +1,180 @@
 {
   "bundle_payload_files_verified": 15,
-  "inventory": "Verified 212 candidate files.",
-  "inventory_sha256": "d248c325d76c6ca1c85a014b51b0b7e0955c5b219353f991feaa76b21bd4d2db",
+  "inventory": "Verified 245 candidate files.",
+  "inventory_sha256": "b6ce489740180658edd7c3340ab481d7dc3a61d3f337abf05c03e7aef81fa8b7",
   "level_1": {
     "PNGs_byte_identical": 4,
     "current_velocity_aligned_observations": true,
-    "files_verified": 212,
+    "files_verified": 245,
     "independent_chemistry_recomputed": false,
     "passed": true,
     "physical_accuracy_claim": false,
     "tables_byte_identical": 3
   },
   "level_1_annular_figure_PNG_byte_identical": true,
+  "level_1_empire_table": true,
+  "level_1_extraction_tex": true,
+  "level_1_gas_tex": true,
+  "level_1_mass_budget": {
+    "reprojected_raw_snapshot": false,
+    "values_checked": 369
+  },
+  "level_1_paired_tex_byte_identical": true,
+  "level_1_shielding_tex_byte_identical": true,
+  "level_2_additional_paired_outer_slopes": 5,
   "level_2_annular_comparison": {
     "passed": true,
     "values_compared": 656
   },
+  "level_2_empire": {
+    "galaxies": 8,
+    "values_checked": 1405
+  },
+  "level_2_gas": {
+    "targets": 9,
+    "values_checked": 189
+  },
   "level_2_independent_replay": {
     "chemistry_calls": 0,
-    "independent_scalar_estimates": 2075,
+    "common_outer_delta": {
+      "draws": 1911,
+      "point": -0.018043201675016274,
+      "standard_error": 0.015962598376443968
+    },
+    "independent_scalar_estimates": 2095,
     "inputs": "Archived direct labels,original inverse probabilities,strata,kernels and fixed SFR predictors.",
     "maximum_absolute_difference": 1.4682699500667695e-14,
     "old_statistical_code_imported": false,
+    "paired_outer_slopes": {
+      "actual_minus_uniform_off": {
+        "point": 0.01715086532196564,
+        "standard_error": 0.015991941943583523
+      },
+      "actual_minus_uniform_on": {
+        "point": -0.007414528068356046,
+        "standard_error": 0.027197242982167743
+      },
+      "exchange_actual": {
+        "point": 0.0008923363530506354,
+        "standard_error": 0.006706421986526432
+      },
+      "exchange_uniform": {
+        "point": 0.02545772974337232,
+        "standard_error": 0.01650468361239114
+      },
+      "remove_old_population": {
+        "point": 0.004739800024958072,
+        "standard_error": 0.007586637409883178
+      }
+    },
+    "paired_sfr_keys": [
+      [
+        "actual_minus_uniform_off",
+        1,
+        "NH_125pc"
+      ],
+      [
+        "actual_minus_uniform_off",
+        1,
+        "radius_only"
+      ],
+      [
+        "actual_minus_uniform_off",
+        10,
+        "NH_125pc"
+      ],
+      [
+        "actual_minus_uniform_off",
+        10,
+        "radius_only"
+      ],
+      [
+        "actual_minus_uniform_on",
+        1,
+        "NH_125pc"
+      ],
+      [
+        "actual_minus_uniform_on",
+        1,
+        "radius_only"
+      ],
+      [
+        "actual_minus_uniform_on",
+        10,
+        "NH_125pc"
+      ],
+      [
+        "actual_minus_uniform_on",
+        10,
+        "radius_only"
+      ],
+      [
+        "exchange_actual",
+        1,
+        "NH_125pc"
+      ],
+      [
+        "exchange_actual",
+        1,
+        "radius_only"
+      ],
+      [
+        "exchange_actual",
+        10,
+        "NH_125pc"
+      ],
+      [
+        "exchange_actual",
+        10,
+        "radius_only"
+      ],
+      [
+        "exchange_uniform",
+        1,
+        "NH_125pc"
+      ],
+      [
+        "exchange_uniform",
+        1,
+        "radius_only"
+      ],
+      [
+        "exchange_uniform",
+        10,
+        "NH_125pc"
+      ],
+      [
+        "exchange_uniform",
+        10,
+        "radius_only"
+      ],
+      [
+        "remove_old_population",
+        1,
+        "NH_125pc"
+      ],
+      [
+        "remove_old_population",
+        1,
+        "radius_only"
+      ],
+      [
+        "remove_old_population",
+        10,
+        "NH_125pc"
+      ],
+      [
+        "remove_old_population",
+        10,
+        "radius_only"
+      ]
+    ],
+    "paired_sfr_slopes_checked": 20,
     "passed": true,
     "scope": "Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.",
     "surrogate_predictions": 0
   },
+  "level_2_integrate_spectra": true,
   "level_2_joint_annular_noise": {
     "passed": true,
     "values_compared": 144
@@ -34,9 +183,21 @@
     "passed": true,
     "values_compared": 160
   },
+  "level_2_mass_budget": {
+    "reprojected_raw_snapshot": false,
+    "values_checked": 369
+  },
+  "level_2_paired_science": {
+    "common_outer_delta_independently_checked": true,
+    "rerun_values": 1898
+  },
   "level_2_sensitivity_probes": {
     "passed": true,
     "values_compared": 725
+  },
+  "level_2_shielding_range": {
+    "passed": true,
+    "values_compared": 84
   },
   "level_2_submission_diagnostics": {
     "passed": true,
@@ -44,21 +205,51 @@
   },
   "levels_3_and_4": "not executed: source provided, portable rerun not verified",
   "physical_accuracy_claim": false,
-  "python_sources_parsed": 108,
-  "release": "direct-reference-20261203",
+  "python_sources_parsed": 122,
+  "release": "direct-reference-20261220-r9-candidate",
+  "remeasured_CLAWS_maps": true,
+  "shielding_crosscheck": {
+    "independent_chemistry": false,
+    "known_light_check": true,
+    "matched_counts": [
+      1911,
+      1831,
+      1988
+    ],
+    "median_checks": 84,
+    "paired_and_single_slope_checks": 45,
+    "passed": true
+  },
+  "shielding_replay_values": 498,
+  "shielding_replayed": true,
   "verification_scope": {
-    "carried_over_from_r2_and_rerun_here": [
+    "carried_over_and_rerun_here": [
       "inventory",
       "level_1",
       "level_1_annular_figure_PNG_byte_identical",
       "level_2_independent_replay",
       "level_2_submission_diagnostics",
-      "level_2_annular_comparison"
-    ],
-    "new_in_this_release": [
+      "level_2_annular_comparison",
       "level_2_joint_annular_noise",
       "level_2_sensitivity_probes",
       "level_2_luminosity_concentration"
+    ],
+    "new_in_this_release": [
+      "level_1_mass_budget",
+      "level_2_mass_budget with --empire",
+      "level_1_gas_tex",
+      "level_2_gas with --empire",
+      "level_1_empire_table",
+      "level_2_empire with --empire",
+      "level_1_extraction_tex",
+      "level_2_integrate_spectra",
+      "remeasured_CLAWS_maps when --maps is supplied",
+      "level_1_shielding_tex_byte_identical",
+      "shielding_crosscheck when --matched is supplied",
+      "level_2_shielding_range",
+      "level_2_paired_science",
+      "level_1_paired_tex_byte_identical",
+      "20 paired SFR checks within independent replay"
     ],
     "not_verified": [
       "chemical solutions (reference and probes) on an independent system",

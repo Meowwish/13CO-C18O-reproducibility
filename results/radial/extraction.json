@@ -1,0 +1,233 @@
+{
+  "regions": {
+    "0.5-2": {
+      "pixels": 395,
+      "W_stack": [
+        4.1040746729678785,
+        0.9793586587312813
+      ],
+      "W_maps": [
+        4.682678772757818,
+        1.068755046944616
+      ],
+      "stack_R": 4.190573735555203,
+      "moments_R": 4.381433132077157,
+      "delta_logW_stack_minus_map": [
+        -0.05727911252902789,
+        -0.037936411221925995
+      ]
+    },
+    "2-4": {
+      "pixels": 1261,
+      "W_stack": [
+        1.5587017146462108,
+        0.3260701946148864
+      ],
+      "W_maps": [
+        1.629145977224232,
+        0.30349654221236394
+      ],
+      "stack_R": 4.780264312373462,
+      "moments_R": 5.36792269641174,
+      "delta_logW_stack_minus_map": [
+        -0.019196987218438422,
+        0.031157355233763315
+      ]
+    },
+    "4-6": {
+      "pixels": 2096,
+      "W_stack": [
+        0.8373970791882759,
+        0.12257806078360817
+      ],
+      "W_maps": [
+        0.8578312297329922,
+        0.14921221156426065
+      ],
+      "stack_R": 6.831541254895242,
+      "moments_R": 5.749068529579119,
+      "delta_logW_stack_minus_map": [
+        -0.010470411123546514,
+        -0.08539162093860948
+      ]
+    },
+    "2-6": {
+      "pixels": 3357,
+      "W_stack": [
+        1.1083429074016984,
+        0.19901642264278063
+      ],
+      "W_maps": [
+        1.147562506642868,
+        0.20716649841182047
+      ],
+      "stack_R": 5.569102753852077,
+      "moments_R": 5.539324724027824,
+      "delta_logW_stack_minus_map": [
+        -0.015102204011995397,
+        -0.017430610087106682
+      ]
+    }
+  },
+  "headers": [
+    {
+      "BUNIT": "K km s-1",
+      "BMAJ": "0.009166666666666667",
+      "BMIN": "0.009166666666666667",
+      "OBJECT": "None",
+      "LINE": "TCO10",
+      "beam_arcsec": 33.0
+    },
+    {
+      "BUNIT": "K km s-1",
+      "BMAJ": "0.009166666666666667",
+      "BMIN": "0.009166666666666667",
+      "OBJECT": "None",
+      "LINE": "C18O10",
+      "beam_arcsec": 33.0
+    }
+  ],
+  "no_additional_baseline": {
+    "0.5-2": {
+      "W": [
+        4.1513741055290865,
+        0.9490768476480745
+      ],
+      "ratio": 4.374117981928109,
+      "n": 395,
+      "mean_width": 100.0,
+      "empty": 0
+    },
+    "2-4": {
+      "W": [
+        1.5995824947157293,
+        0.3037128952683635
+      ],
+      "ratio": 5.26675857244166,
+      "n": 1261,
+      "mean_width": 100.0,
+      "empty": 0
+    },
+    "4-6": {
+      "W": [
+        0.8555987085334517,
+        0.14322068895561543
+      ],
+      "ratio": 5.973988218968871,
+      "n": 2096,
+      "mean_width": 100.0,
+      "empty": 0
+    },
+    "dex": [
+      -0.2717365223543027,
+      -0.3264574733621262,
+      0.05472095100782354
+    ]
+  },
+  "reference": "33 arcsec. W in K km/s, ordered 13CO then C18O. No additional baseline means integrating the released cube after alignment without a further baseline subtraction.",
+  "checks": {
+    "calibration": {
+      "oxygen_factor": 2.064941241015376,
+      "gas_mass_Msun": 5386451631.506765,
+      "valid_oxygen_mass_Msun": 5385778404.126975
+    },
+    "negative_tau": {
+      "draws": 4,
+      "removed_from_native": 4,
+      "removed_from_joint": 2,
+      "change_source_exchange_slope_shield": [
+        4.492162208546979e-06,
+        -3.1174118477750312e-06,
+        -0.0002618041448932962,
+        3.427059176359937e-05
+      ]
+    },
+    "common": {
+      "n": 1831,
+      "standard": {
+        "point": 0.027215569340422067,
+        "resampled_q025_q50_q975": [
+          -0.004174303042413138,
+          0.025439248940186072,
+          0.05155885269872916
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          0.014703621412725727,
+          0.035623655659405964
+        ]
+      },
+      "equal": {
+        "point": 0.005567467606945994,
+        "resampled_q025_q50_q975": [
+          -0.01926308835459505,
+          0.004755168426719921,
+          0.02647369521202472
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          -0.004001346376280436,
+          0.010805095797098112
+        ]
+      },
+      "shift": {
+        "point": -0.021648101733476074,
+        "resampled_q025_q50_q975": [
+          -0.03224317504695285,
+          -0.020358142640295264,
+          -0.009915363246907545
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          -0.024818559862307854,
+          -0.018704967789006162
+        ]
+      },
+      "mol_shift": {
+        "point": -0.020945386063255356,
+        "resampled_q025_q50_q975": [
+          -0.029937501405932824,
+          -0.020091779511266315,
+          -0.011414002008115265
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          -0.022582974467935238,
+          -0.018294825846423123
+        ]
+      },
+      "line_minus_mol_shift": {
+        "point": -0.0007027156702207188,
+        "resampled_q025_q50_q975": [
+          -0.004904870708037138,
+          -0.0005205520688963405,
+          0.004299467925939966
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          -0.002235585394372616,
+          0.00040620292438276265
+        ]
+      },
+      "net_transfer": {
+        "point": 0.0023632854343859575,
+        "resampled_q025_q50_q975": [
+          -0.01849798864211782,
+          0.002229873960473458,
+          0.0204800493279522
+        ],
+        "nonfinite_draws": 0,
+        "single_draw_removal_range": [
+          -0.002374937148574046,
+          0.010815866794108096
+        ]
+      }
+    },
+    "light_14_15": 0.40513589133318834,
+    "clip_8_15": {
+      "13CO": 0.7545981669287257,
+      "C18O": 0.8550495583162027
+    },
+    "scope": "3000 stratified finite-population rescaled replicates plus every single draw removed with remaining weights fixed. Outer row indices 8 to 14 denote 1 kpc annuli. 15 and 16 are 1-8 and 8-15. 18 is the whole field. Standard shielding evaluated on its own Full solutions."
+  }
+}

@@ -63,6 +63,11 @@
   {10.3847/2041-8213/836/2/L29}, \href
   {https://ui.adsabs.harvard.edu/abs/2017ApJ...836L..29J} {836, L29}
 
+\bibitem[\protect\citeauthoryear{{Jim{\'e}nez-Donaire}
+  et~al.,}{{Jim{\'e}nez-Donaire} et~al.}{2019}]{empire2019}
+{Jim{\'e}nez-Donaire} M.~J.,  et~al., 2019, \mn@doi [ApJ]
+  {10.3847/1538-4357/ab2b95}, 880, 127
+
 \bibitem[\protect\citeauthoryear{{Karakas} \& {Lugaro}}{{Karakas} \&
   {Lugaro}}{2016}]{Karakas2016}
 {Karakas} A.~I.,  {Lugaro} M.,  2016, \mn@doi [\apj]
@@ -98,6 +103,10 @@
 {Milam} S.~N.,  {Savage} C.,  {Brewster} M.~A.,  {Ziurys} L.~M.,   {Wyckoff}
   S.,  2005, \mn@doi [\apj] {10.1086/497123}, \href
   {https://ui.adsabs.harvard.edu/abs/2005ApJ...634.1126M} {634, 1126}
+
+\bibitem[\protect\citeauthoryear{{Pety} et~al.,}{{Pety}
+  et~al.}{2013}]{Pety2013}
+{Pety} J.,  et~al., 2013, \mn@doi [\apj] {10.1088/0004-637X/779/1/43}, 779, 43
 
 \bibitem[\protect\citeauthoryear{Schinnerer, Meidt, Pety, Hughes, Colombo,
   Garcia-Burillo  et~al.}{Schinnerer et~al.}{2013}]{PAWS2013}
@@ -165,7 +174,7 @@ Schinnerer E.,  Meidt S.~E.,  Pety J.,  Hughes A.,  Colombo D.,  Garcia-Burillo
   {Hu}}{{Zhang} et~al.}{2026}]{RoSE}
 {Zhang} C.,  {Krumholz} M.~R.,  {Ness} M.~K.,  {Ting} Y.-s.,  {Li} Z.,   {Hu}
   Z.,  2026, \mn@doi [\mnras] {10.1093/mnras/stag1687}, \href
-  {https://ui.adsabs.harvard.edu/abs/2026arXiv260329242Z} {552}
+  {https://ui.adsabs.harvard.edu/abs/2026arXiv260329242Z} {552, stag1687}
 
 \bibitem[\protect\citeauthoryear{{da Silva}, {Fumagalli}  \& {Krumholz}}{{da
   Silva} et~al.}{2012}]{slug1}

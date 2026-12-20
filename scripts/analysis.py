@@ -97,7 +97,7 @@ def manuscript_numbers(profiles,controls,slopes,sfr,observed,models):
     (ROOT/'numbers.tex').write_text(macros)
     save('CLAIM_EVIDENCE.json',dict(numeric_macros=evidence,
         scope='Nativeglobalfive-common1904/outer1911andobservationalFull1875areseparateestimands. Cross-bin/pairedcovariance retained. No literal13C/18O versusavailability confusion.',
-        all_NH_and_Uniform_off_SFR_intervals_contain_zero=True,
+        single_state_NH_and_Uniform_off_SFR_intervals_contain_zero=True,
         observed_disk_C18O_Fieller_reference_bounded=True,
         observational_systematic_uncertainties_included=False,
         exact_observation_model_footprints_verified=True))
@@ -153,7 +153,8 @@ def plot_reference(profiles,sfr):
             ax.fill_between(x,lo,hi,color=color,alpha=.09)
         ax.set(xlabel='Radius [kpc]',ylabel=r'$R_{13/18}$',title='Inner disc' if cohort=='global' else 'Outer disc')
         ax.grid(alpha=.15)
-    axes[0].legend()
+    handles,labels=axes[0].get_legend_handles_labels()
+    fig.legend(handles,labels,loc='outside lower center',ncols=3,fontsize=10.5,frameon=False)
     store(fig,'radial')
     fig,axes=plt.subplots(2,2,figsize=(10,6.4),constrained_layout=True)
     for i,(branch,label) in enumerate((('Full','Full'),('Uniform_exchange_off','Uniform isotopes, exchange off'))):

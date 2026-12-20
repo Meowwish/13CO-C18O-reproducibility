@@ -131,6 +131,18 @@ def main():
             if cohort == 'outer':
                 radii = np.arange(8.5, 15.)
                 coefficient = (radii-radii.mean())/np.sum((radii-radii.mean())**2)
+                outer_delta = dict(draws=int(common.sum()),
+                    point=float(coefficient @ (spatial[4][0]-spatial[0][0])[8:15]),
+                    standard_error=float(np.sqrt(variance((spatial[4][1]-spatial[0][1])[:,8:15] @ coefficient, strata, population))))
+                assert outer_delta['draws']==1911
+                paired_slopes={}
+                for key,pair in controls['definitions'].items():
+                    plus,minus=(spatial[BRANCHES.index(pair[side])] for side in ('numerator','denominator'))
+                    y=plus[0][8:15]-minus[0][8:15]
+                    u=plus[1][:,8:15]-minus[1][:,8:15]
+                    paired_slopes[key]=dict(point=float(y@coefficient),
+                        standard_error=float(np.sqrt(variance(u@coefficient,strata,population))))
+                assert len(paired_slopes)==5
                 for row in radial['outer_slopes']:
                     b = BRANCHES.index(row['branch'])
                     point, score, _ = spatial[b]
@@ -142,6 +154,21 @@ def main():
                     point, score, _ = star[BRANCHES.index(row['branch'])]
                     p = float(point[use]@coefficient[use]) if np.isfinite(point[use]).all() else None
                     compare(row['slope_dex_per_dex'], p, score[:, use]@coefficient[use], strata, population)
+                tested = set()
+                for row in sfr['paired_slope_differences']:
+                    key = row['window_Myr'], row['conditioning']
+                    pair = controls['definitions'][row['effect']]
+                    a,b = [star[BRANCHES.index(pair[k])] for k in ('numerator','denominator')]
+                    c = coefs[key]
+                    use = c != 0
+                    p = float((a[0][use] - b[0][use]) @ c[use])
+                    influence = (a[1][:,use] - b[1][:,use]) @ c[use]
+                    assert np.isfinite(p) and row['slope_difference']['point'] is not None
+                    compare(row['slope_difference'], p, influence, strata, population)
+                    assert (row['effect'], *key) not in tested
+                    tested.add((row['effect'], *key))
+                assert tested == {(effect, *key) for effect in controls['definitions'] for key in coefs}
+                assert len(tested) == 20
     # Matched33arcsec disk intensities/H2/alpha from the archived2048draw states.
     with np.load(workflow/'sigmaNT_fullparent_20261124/population_sigma.npz') as f:
         values, good = f['values'][:2048].copy(), f['qualified'][:2048].copy()
@@ -174,6 +201,9 @@ def main():
     report = dict(passed=True, independent_scalar_estimates=checks, maximum_absolute_difference=maximum_error,
         inputs='Archived direct labels,original inverse probabilities,strata,kernels and fixed SFR predictors.',
         old_statistical_code_imported=False, chemistry_calls=0, surrogate_predictions=0,
+        paired_sfr_slopes_checked=len(tested), paired_sfr_keys=sorted(tested),
+        common_outer_delta=outer_delta,
+        paired_outer_slopes=paired_slopes,
         scope='Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.')
     args.report.write_text(json.dumps(report, indent=2, sort_keys=True)+'\n')
     print(json.dumps(report), flush=True)

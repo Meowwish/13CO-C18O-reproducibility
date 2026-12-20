@@ -7,9 +7,9 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 STYLES = {'no_clump_sigma2': ('.5', 'No clumping'),
-          'clump_sigma1': ('#2166ac', 'Clumping; 1 km/s'),
-          'clump_sigma2': ('#1b7837', 'Clumping; 2 km/s'),
-          'clump_sigma4': ('#b2182b', 'Clumping; 4 km/s')}
+          'clump_sigma1': ('#2166ac', 'Clumping, 1 km/s'),
+          'clump_sigma2': ('#1b7837', 'Clumping, 2 km/s'),
+          'clump_sigma4': ('#b2182b', 'Clumping, 4 km/s')}
 
 
 def draw(observed, models):
@@ -24,7 +24,7 @@ def draw(observed, models):
             y = row['mean_W'][line]
             err = 1.96*row['noise_by_block_length']['4']['line_standard_errors'][line]
             ax.errorbar(x[j], y, yerr=err, color='k', marker='s', mfc='none' if x[j] < 2 else 'k',
-                        capsize=3, label='Aligned; conditional noise 95%' if j == 2 else None)
+                        capsize=3, label='Aligned spectra (noise 95%)' if j == 2 else None)
         for model, (color, label) in STYLES.items():
             for angle in (0., 90.):
                 rows = [next(r for r in models if r['model'] == model and r['rotation_deg'] == angle and r['region_kpc'] == region) for region in regions]
@@ -67,16 +67,16 @@ def draw(observed, models):
                             marker='o', ms=3, linestyle='-' if angle == 0 else ':')
     axes[1, 2].set(title='Model molecular mass / CO emission',
                    ylabel=r'$\alpha_{\rm CO}$ [M$_\odot$ pc$^{-2}$ / (K km s$^{-1}$)]')
-    axes[1, 2].text(.05, .96, 'Model component with known chemistry\nHe included; no observed mass estimate',
-                    transform=axes[1, 2].transAxes, ha='left', va='top', fontsize=8)
     for ax in axes.ravel():
         ax.axvline(2., color='k', ls='--', lw=.7, alpha=.4)
         ax.set_xlabel('Inner radius [kpc]')
         ax.grid(alpha=.17)
     axes[0, 0].text(2.04, .98, 'Primary aperture', transform=axes[0, 0].get_xaxis_transform(),
                     ha='left', va='top', fontsize=8)
-    axes[0, 0].legend(fontsize=7.7, loc='lower left')
-    axes[1, 1].legend(fontsize=8)
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    window, window_label = axes[1, 1].get_legend_handles_labels()
+    fig.legend(handles + window, labels + window_label, loc='outside lower center',
+               ncols=3, fontsize=9.5, frameon=False)
     for extension in ('png', 'pdf'):
         fig.savefig(ROOT/f'disk_inner_boundary.{extension}', dpi=180)
     plt.close(fig)

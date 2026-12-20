@@ -1,0 +1,28 @@
+{
+  "verified": {
+    "thin_transfer_population_20261121/radiative_diagnostic.npz": "dc46749bba63d3f83085ca80994adfde8e96a1d89158ce87aa6231c7c5b25fcd",
+    "thin_transfer_population_20261121/manifest.json": "b02a23f55e01372bab70ac11fda4bb6ed67c739e075700db294b6874f2e27776",
+    "thin_transfer_population_20261121/thin_worker.py": "896cd677f9abe04d724c66fc36467d7e3f8f22bdc31f4a8d2bd2efe76f53bf4c",
+    "thin_transfer_population_20261121/workflow.json": "8625c89be221397b272e8b5cef0c9c0a2f67080404db1376069eff50cccfd154",
+    "equal_CO_population_20261121/physical_patch.py": "133bc627432aea4bc9765404621872ed6f94cea3195e7a0d8bb7fc0cb7abd97b",
+    "derived_cache_population_20261120/population_diagnostic.npz": "f3b3502dce296fe2fbdaef863f57b2ef77500ef543a870d3969e0628998b2c9d",
+    "equal_CO_population_20261121/population_diagnostic.npz": "77c69f464309d03ba24d14f78d922db7edee1802bf4f9e7f238758b99e43dcc4",
+    "physical_model_radau_gate_20261119/cases.npz": "9890c31bac259633b3f4846dd3d3e1f986faefa3106d9632aabda05f73d2f579",
+    "chemTable_v4_full_direct/despotic_runtime/despotic/emitter.py": "9949da2af9a1da24c57e72c64466a733a0c4d63e808433385713763ba220481b",
+    "chemTable_v4_full_direct/despotic_runtime/despotic/chemistry/GOW.py": "f2b4417f7aed580d4e9aaf7790d7166d2cb07d3598b7771442bd3d0b3cf8024d",
+    "sigmaNT_fullparent_20261124/population_sigma.npz": "6c51197fb90182aec722ebf73a346e7c782c82115b084ea6ab7a993451a3c914",
+    "sigmaNT_fullparent_20261124/sample.h5": "9ec134db1f3cb80654f53b540ecacd6bb0451a8675660ef5ebafe820a0f7bdb4",
+    "disk_only_benchmark_envfix_20261124/geometry.npz": "97255a18d42103350ebc7c9395dc784daffc65f53fca4c1d19e774e4da0577af"
+  },
+  "axes": "shielding,draw,branch,field",
+  "source_counts": [
+    20028,
+    20082
+  ],
+  "common_counts": [
+    1835,
+    1831
+  ],
+  "native_replay_max_dex": 1.6255573932054312e-07,
+  "thin_level_residual": 3.1507851991205133e-15
+}

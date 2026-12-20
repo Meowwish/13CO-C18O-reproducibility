@@ -1,0 +1,12 @@
+{
+  "paired_and_single_slope_checks": 45,
+  "matched_counts": [
+    1911,
+    1831,
+    1988
+  ],
+  "known_light_check": true,
+  "median_checks": 84,
+  "independent_chemistry": false,
+  "passed": true
+}

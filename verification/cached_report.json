@@ -1,9 +1,139 @@
 {
   "chemistry_calls": 0,
-  "independent_scalar_estimates": 2075,
+  "common_outer_delta": {
+    "draws": 1911,
+    "point": -0.018043201675016274,
+    "standard_error": 0.015962598376443968
+  },
+  "independent_scalar_estimates": 2095,
   "inputs": "Archived direct labels,original inverse probabilities,strata,kernels and fixed SFR predictors.",
   "maximum_absolute_difference": 1.4682699500667695e-14,
   "old_statistical_code_imported": false,
+  "paired_outer_slopes": {
+    "actual_minus_uniform_off": {
+      "point": 0.01715086532196564,
+      "standard_error": 0.015991941943583523
+    },
+    "actual_minus_uniform_on": {
+      "point": -0.007414528068356046,
+      "standard_error": 0.027197242982167743
+    },
+    "exchange_actual": {
+      "point": 0.0008923363530506354,
+      "standard_error": 0.006706421986526432
+    },
+    "exchange_uniform": {
+      "point": 0.02545772974337232,
+      "standard_error": 0.01650468361239114
+    },
+    "remove_old_population": {
+      "point": 0.004739800024958072,
+      "standard_error": 0.007586637409883178
+    }
+  },
+  "paired_sfr_keys": [
+    [
+      "actual_minus_uniform_off",
+      1,
+      "NH_125pc"
+    ],
+    [
+      "actual_minus_uniform_off",
+      1,
+      "radius_only"
+    ],
+    [
+      "actual_minus_uniform_off",
+      10,
+      "NH_125pc"
+    ],
+    [
+      "actual_minus_uniform_off",
+      10,
+      "radius_only"
+    ],
+    [
+      "actual_minus_uniform_on",
+      1,
+      "NH_125pc"
+    ],
+    [
+      "actual_minus_uniform_on",
+      1,
+      "radius_only"
+    ],
+    [
+      "actual_minus_uniform_on",
+      10,
+      "NH_125pc"
+    ],
+    [
+      "actual_minus_uniform_on",
+      10,
+      "radius_only"
+    ],
+    [
+      "exchange_actual",
+      1,
+      "NH_125pc"
+    ],
+    [
+      "exchange_actual",
+      1,
+      "radius_only"
+    ],
+    [
+      "exchange_actual",
+      10,
+      "NH_125pc"
+    ],
+    [
+      "exchange_actual",
+      10,
+      "radius_only"
+    ],
+    [
+      "exchange_uniform",
+      1,
+      "NH_125pc"
+    ],
+    [
+      "exchange_uniform",
+      1,
+      "radius_only"
+    ],
+    [
+      "exchange_uniform",
+      10,
+      "NH_125pc"
+    ],
+    [
+      "exchange_uniform",
+      10,
+      "radius_only"
+    ],
+    [
+      "remove_old_population",
+      1,
+      "NH_125pc"
+    ],
+    [
+      "remove_old_population",
+      1,
+      "radius_only"
+    ],
+    [
+      "remove_old_population",
+      10,
+      "NH_125pc"
+    ],
+    [
+      "remove_old_population",
+      10,
+      "radius_only"
+    ]
+  ],
+  "paired_sfr_slopes_checked": 20,
   "passed": true,
   "scope": "Cached-state point/FPC-interval replay for native profiles,paired controls,adjacent contrasts,outer/SFR slopes,and matched-disk line/H2/alpha. Not physical validation or a fresh chemical solve.",
   "surrogate_predictions": 0

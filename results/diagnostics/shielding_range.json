@@ -1,0 +1,125 @@
+{
+ "definition": "Share of sampled gas whose 12C/13C lies inside the tabulated shielding range.\n\nThe CO shielding tables exist for 12C/13C = 35 and 69 and assume 16O/18O = 557.\nFor each sample and composition this gives the design-weighted fraction of\nhydrogen nuclei (weight nuclei/pi, all 2,048 sampled particles) with 12C/13C\nbelow 35, within 35-69 and above 69, and weighted quantiles of 16O/18O.\nGas-weighted, not emission-weighted. Direct probability samples only.",
+ "rows": [
+  {
+   "cohort": "global",
+   "composition": "Full",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.04622217562352687,
+   "C_ratio_35_to_69": 0.4569678250556391,
+   "C_ratio_above_69": 0.49680999932083414,
+   "C_ratio_quantiles_5_50_95": [
+    36.4409501902262,
+    68.11615883460064,
+    441.04353230639504
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    577.8999226842883,
+    757.9880891844068,
+    1756.820997730227
+   ],
+   "O_ratio_above_557": 0.9595818102369326
+  },
+  {
+   "cohort": "global",
+   "composition": "Source_removed",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.055849541337063,
+   "C_ratio_35_to_69": 0.11561235488465653,
+   "C_ratio_above_69": 0.8285381037782806,
+   "C_ratio_quantiles_5_50_95": [
+    34.51877314104339,
+    114.95200526642692,
+    733.0069868119414
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    478.1750698792454,
+    729.5379974429925,
+    1804.7037701459753
+   ],
+   "O_ratio_above_557": 0.9130119289840669
+  },
+  {
+   "cohort": "global",
+   "composition": "Uniform",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.0,
+   "C_ratio_35_to_69": 0.0,
+   "C_ratio_above_69": 1.0,
+   "C_ratio_quantiles_5_50_95": [
+    103.07234401319035,
+    103.07234401319036,
+    103.07234401319037
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    847.480205345189,
+    847.4802053451891,
+    847.4802053451892
+   ],
+   "O_ratio_above_557": 1.0
+  },
+  {
+   "cohort": "outer",
+   "composition": "Full",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.03672237837246201,
+   "C_ratio_35_to_69": 0.3617393082745049,
+   "C_ratio_above_69": 0.6015383133530332,
+   "C_ratio_quantiles_5_50_95": [
+    39.497267372616406,
+    77.71998765594235,
+    314.6077544630212
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    516.9393357102618,
+    748.3988492219205,
+    1360.5796185518886
+   ],
+   "O_ratio_above_557": 0.9040669411139562
+  },
+  {
+   "cohort": "outer",
+   "composition": "Source_removed",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.04130700995223534,
+   "C_ratio_35_to_69": 0.10054126082490798,
+   "C_ratio_above_69": 0.8581517292228567,
+   "C_ratio_quantiles_5_50_95": [
+    39.62561972900125,
+    122.0648338909996,
+    495.9128641022381
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    446.36355422425856,
+    721.4543653588642,
+    1488.0665350453057
+   ],
+   "O_ratio_above_557": 0.8659100643847797
+  },
+  {
+   "cohort": "outer",
+   "composition": "Uniform",
+   "particles": 2048,
+   "weight_share_without_rare_isotope": 0.0,
+   "C_ratio_below_35": 0.0,
+   "C_ratio_35_to_69": 0.0,
+   "C_ratio_above_69": 1.0,
+   "C_ratio_quantiles_5_50_95": [
+    103.07234401319035,
+    103.07234401319036,
+    103.07234401319037
+   ],
+   "O_ratio_quantiles_5_50_95": [
+    847.480205345189,
+    847.4802053451891,
+    847.4802053451892
+   ],
+   "O_ratio_above_557": 1.0
+  }
+ ]
+}

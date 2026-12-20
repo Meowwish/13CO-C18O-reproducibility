@@ -1,5 +1,5 @@
 {
-  "all_NH_and_Uniform_off_SFR_intervals_contain_zero": true,
+  "single_state_NH_and_Uniform_off_SFR_intervals_contain_zero": true,
   "exact_observation_model_footprints_verified": true,
   "numeric_macros": {
     "CenterEighteen": {
